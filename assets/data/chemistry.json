@@ -744,16 +744,79 @@
             "title": "Chemical Kinetics",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "General Rate of Reaction Expression",
+                    "expression": "Rate = \\frac{\\Delta c}{\\Delta t}",
+                    "Variables": {
+                        "\\Delta c": "Change in concentration of substance",
+                        "\\Delta t": "Change in time"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Rate of Reaction for A -> B",
+                    "expression": "Rate = -\\frac{\\Delta[A]}{\\Delta t} = \\frac{\\Delta[B]}{\\Delta t}",
+                    "Variables": {
+                        "\\Delta[A]": "Change in concentration of reactant A",
+                        "\\Delta[B]": "Change in concentration of product B",
+                        "\\Delta t": "Change in time"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Rate of Reaction for 2A -> B",
+                    "expression": "Rate = -\\frac{1}{2}\\frac{\\Delta[A]}{\\Delta t} = \\frac{\\Delta[B]}{\\Delta t}",
+                    "Variables": {
+                        "\\Delta[A]": "Change in concentration of reactant A",
+                        "\\Delta[B]": "Change in concentration of product B",
+                        "\\Delta t": "Change in time"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
+                },
+                {
+                    "name": "General Stoichiometric Rate Expression",
+                    "expression": "Rate = -\\frac{1}{a}\\frac{\\Delta[A]}{\\Delta t} = -\\frac{1}{b}\\frac{\\Delta[B]}{\\Delta t} = \\frac{1}{c}\\frac{\\Delta[C]}{\\Delta t} = \\frac{1}{d}\\frac{\\Delta[D]}{\\Delta t}",
+                    "Variables": {
+                        "a": "Stoichiometric coefficient of reactant A",
+                        "b": "Stoichiometric coefficient of reactant B",
+                        "c": "Stoichiometric coefficient of product C",
+                        "d": "Stoichiometric coefficient of product D",
+                        "\\Delta[A]": "Change in concentration of reactant A",
+                        "\\Delta[B]": "Change in concentration of reactant B",
+                        "\\Delta[C]": "Change in concentration of product C",
+                        "\\Delta[D]": "Change in concentration of product D",
+                        "\\Delta t": "Change in time"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
+                },
+                {
+                    "name": "Rate of Formation of Oxygen",
+                    "expression": "Rate\\ of\\ formation\\ of\\ O_2 = \\frac{\\Delta[O_2]}{\\Delta t} = \\frac{\\text{Conc. of } O_2 \\text{ at time } t_2 - \\text{Conc. of } O_2 \\text{ at time } t_1}{t_2 - t_1}",
+                    "Variables": {
+                        "\\Delta[O_2]": "Change in concentration of oxygen",
+                        "\\Delta t": "Time interval between t_2 and t_1",
+                        "t_1": "Initial time of interval",
+                        "t_2": "Final time of interval"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
+                },
+                {
+                    "name": "Molarity of Reacted Species",
+                    "expression": "\\text{Molarity of } N_2O_5(g) \\text{ reacted} = [N_2O_5]_0 - [N_2O_5]",
+                    "Variables": {
+                        "[N_2O_5]_0": "Initial molarity of N_2O_5",
+                        "[N_2O_5]": "Molarity of N_2O_5 at time t"
+                    },
+                    "siunit": "mol L^{-1}"
+                },
+                {
+                    "name": "Rate of Collision",
+                    "expression": "\\text{Rate} \\propto \\frac{\\text{number of collisions}}{\\text{second}}",
+                    "Variables": {
+                        "\\text{Rate}": "Reaction rate",
+                        "\\text{number of collisions}": "Number of molecular collisions",
+                        "\\text{second}": "Time interval in seconds"
+                    },
+                    "siunit": "collisions per second"
                 }
             ]
         },
@@ -762,16 +825,157 @@
             "title": "Chemical Equilibrium",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Law of Mass Action Rate Equations, in the reaction aA + bB → cC + dD",
+                    "expression": "r_{f} = k_{f}[A]^{a}[B]^{b}",
+                    "Variables": {
+                        "r_{f}": "Rate of forward reaction",
+                        "k_{f}": "Rate constant for the forward reaction",
+                        "[A]": "Molar concentration of reactant A",
+                        "[B]": "Molar concentration of reactant B",
+                        "a": "Balancing coefficient of reactant A",
+                        "b": "Balancing coefficient of reactant B"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Law of Mass Action Reverse Rate Equation, in the reaction cC + dD → aA + bB",
+                    "expression": "r_{r} = k_{r}[C]^{c}[D]^{d}",
+                    "Variables": {
+                        "r_{r}": "Rate of reverse reaction",
+                        "k_{r}": "Rate constant for the reverse reaction",
+                        "[C]": "Molar concentration of product C",
+                        "[D]": "Molar concentration of product D",
+                        "c": "Balancing coefficient of product C",
+                        "d": "Balancing coefficient of product D"
+                    },
+                    "siunit": "mol L^{-1} s^{-1}"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Equilibrium Constant Expression, in the reaction aA + bB → cC + dD",
+                    "expression": "K_{eq} = \\frac{k_{f}}{k_{r}} = \\frac{[C]^{c}[D]^{d}}{[A]^{a}[B]^{b}}",
+                    "Variables": {
+                        "K_{eq}": "Equilibrium constant",
+                        "k_{f}": "Rate constant for the forward reaction",
+                        "k_{r}": "Rate constant for the reverse reaction",
+                        "[A]": "Equilibrium concentration of reactant A",
+                        "[B]": "Equilibrium concentration of reactant B",
+                        "[C]": "Equilibrium concentration of product C",
+                        "[D]": "Equilibrium concentration of product D",
+                        "a": "Balancing coefficient of reactant A",
+                        "b": "Balancing coefficient of reactant B",
+                        "c": "Balancing coefficient of product C",
+                        "d": "Balancing coefficient of product D"
+                    },
+                    "siunit": "Dimensionless or variable based on stoichiometry"
+                },
+                {
+                    "name": "Equilibrium Constant Expression Involving Concentration, in the reaction aA + bB → cC + dD ",
+                    "expression": "K_{c} = \\frac{[C]^{c}[D]^{d}}{[A]^{a}[B]^{b}} = \\frac{C_C^c C_D^d}{C_A^a C_B^b}",
+                    "Variables": {
+                        "K_{c}": "Equilibrium constant in terms of molar concentration",
+                        "[A]": "Equilibrium molar concentration of reactant A",
+                        "[B]": "Equilibrium molar concentration of reactant B",
+                        "[C]": "Equilibrium molar concentration of product C",
+                        "[D]": "Equilibrium molar concentration of product D",
+                        "C_A, C_B, C_C, C_D": "Molar concentrations of species A, B, C, and D",
+                        "a": "Stoichiometric/Balancing coefficient of reactant A",
+                        "b": "Stoichiometric/Balancing coefficient of reactant B",
+                        "c": "Stoichiometric/Balancing coefficient of product C",
+                        "d": "Stoichiometric/Balancing coefficient of product D"
+                    },
+                    "siunit": "(mol L^{-1})^{(c+d)-(a+b)}",
+                    "specialcases": [
+                        "Molar concentrations of pure solids and pure liquids are omitted from the expression because they are constant at a given temperature."
+                    ]
+                },
+                {
+                    "name": "Equilibrium Constant Expression involving Partial Pressure, in the reaction aA + bB → cC + dD",
+                    "expression": "K_{p} = \\frac{[P_{C}]^{c}[P_{D}]^{d}}{[P_{A}]^{a}[P_{B}]^{b}}",
+                    "Variables": {
+                        "K_{p}": "Equilibrium constant in terms of partial pressure",
+                        "P_{A}": "Partial pressure of gaseous reactant A at equilibrium",
+                        "P_{B}": "Partial pressure of gaseous reactant B at equilibrium",
+                        "P_{C}": "Partial pressure of gaseous product C at equilibrium",
+                        "P_{D}": "Partial pressure of gaseous product D at equilibrium",
+                        "a": "Stoichiometric/Balancing coefficient of reactant A",
+                        "b": "Stoichiometric/Balancing coefficient of reactant B",
+                        "c": "Stoichiometric/Balancing coefficient of product C",
+                        "d": "Stoichiometric/Balancing coefficient of product D"
+                    },
+                    "siunit": "(atm)^{(c+d)-(a+b)} or (kPa)^{(c+d)-(a+b)}",
+                    "specialcases": [
+                        "Applies only to reactions involving gaseous species.",
+                        "Pure solids and pure liquids are excluded from the expression."
+                    ]
+                },
+                {
+                    "name": "Ideal Gas Partial Pressure",
+                    "expression": "P = \\frac{nRT}{V} = CRT , C = \\frac{n}{V}",
+                    "Variables": {
+                        "P": "Partial pressure of a gaseous species",
+                        "n": "Amount of the gaseous species in moles",
+                        "R": "Universal gas constant",
+                        "T": "Temperature in Kelvin",
+                        "V": "Volume of the reaction mixture",
+                        "C": "Molar concentration, C = \\frac{n}{V}"
+                    },
+                    "siunit": "atm (or Pa, kPa)"
+                },
+                {
+                    "name": "Relation Between K_p and K_c",
+                    "expression": "K_p = K_c (RT)^{\\Delta n}",
+                    "Variables": {
+                        "K_p": "Equilibrium constant in terms of partial pressure",
+                        "K_c": "Equilibrium constant in terms of concentration",
+                        "R": "Universal gas constant, R = 0.082 L·atm·K^{-1}·mol^{-1} or R = 8.314 N·m·K^{-1}·mol^{-1}",
+                        "T": "Temperature in Kelvin",
+                        "\\Delta n": "Change in the number of moles of gaseous species, \\Delta n = (c + d) - (a + b)"
+                    },
+                    "siunit": "Dimensionless (or variable depending on stoichiometry)",
+                    "specialcases": [
+                        "When the number of moles of gaseous reactants and products are equal (\\Delta n = 0), K_p = K_c."
+                    ]
+                },
+                {
+                    "name": "Equilibrium Constant of the Overall Reaction",
+                    "expression": "K_{\\text{overall}} = K_1 \\times K_2 \\times K_3 \\dots",
+                    "Variables": {
+                        "K_{\\text{overall}}": "Equilibrium constant for the overall multi-step reaction",
+                        "K_1, K_2, K_3": "Equilibrium constants of the individual component reactions"
+                    },
+                    "siunit": "Dimensionless (or variable depending on overall stoichiometry)"
+                },
+                {
+                    "name": "Reaction Quotient",
+                    "expression": "Q = \\frac{[C]^c[D]^d}{[A]^a[B]^b}",
+                    "Variables": {
+                        "[A]": "Molar concentration of reactant A at any stage during the reaction",
+                        "[B]": "Molar concentration of reactant B at any stage during the reaction",
+                        "[C]": "Molar concentration of product C at any stage during the reaction",
+                        "[D]": "Molar concentration of product D at any stage during the reaction",
+                        "a": "Stoichiometric coefficient of reactant A",
+                        "b": "Stoichiometric coefficient of reactant B",
+                        "c": "Stoichiometric coefficient of product C",
+                        "d": "Stoichiometric coefficient of product D"
+                    },
+                    "siunit": "Dimensionless or (mol/L)^{Δn}",
+                    "specialcases": [
+                        "Used for the general reversible reaction aA + bB ⇌ cC + dD",
+                        "If Q = K_eq, the reaction is at equilibrium",
+                        "If Q < K_eq, the reaction proceeds in the forward direction (to the right) until the equilibrium is reached",
+                        "If Q > K_eq, the reaction proceeds in the reverse direction (to the left) until the equilibrium is reached"
+                    ]
+                },
+                {
+                    "name": "Change in moles of gas",
+                    "expression": "\\Delta n = (c + d) - (a + b)",
+                    "Variables": {
+                        "c": "Coefficient of product C",
+                        "d": "Coefficient of product D",
+                        "a": "Coefficient of reactant A",
+                        "b": "Coefficient of reactant B"
+                    },
+                    "siunit": "mol"
                 }
             ]
         },
@@ -780,16 +984,370 @@
             "title": "Some Important Oxygen-containing Organic Compounds",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "General formula of monohydric alcohols",
+                    "expression": "C_n H_{2n+1} \\text{OH}",
+                    "Variables": {
+                        "n": "Number of carbon atoms (n = 1, 2, 3, ...)"
+                    },
+                    "siunit": "dimensionless"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Acid-catalyzed hydration of alkenes",
+                    "expression": "\\text{Alkene} + \\text{H}_2\\text{O} \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{Alcohol}",
+                    "Variables": {
+                        "\\text{Alkene}": "Alkene reactant",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{H}_3\\text{O}^+": "Hydronium ion (acid catalyst)",
+                        "\\text{Alcohol}": "Alcohol product"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "Hydrogen atom of water attaches to the alkene carbon containing more hydrogen atoms (Markovnikov's rule)."
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Hydrolysis of alkyl halides",
+                    "expression": "\\text{R-CH}_2\\text{X} + \\text{NaOH} \\xrightarrow{\\Delta} \\text{R-CH}_2\\text{OH} + \\text{NaX}",
+                    "Variables": {
+                        "\\text{R}": "Alkyl or hydrogen group",
+                        "\\text{X}": "Halogen atom (Cl, Br, I)",
+                        "\\text{NaOH}": "Sodium hydroxide",
+                        "\\text{R-CH}_2\\text{OH}": "Primary alcohol",
+                        "\\text{NaX}": "Sodium halide salt"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Hydrolysis of esters to produce alcohols",
+                    "expression": "\\text{RCOOR'} + \\text{KOH} \\xrightarrow{\\Delta} \\text{RCOOK} + \\text{R'OH}",
+                    "Variables": {
+                        "\\text{RCOOR'}": "Ester reactant",
+                        "\\text{KOH}": "Potassium hydroxide",
+                        "\\text{RCOOK}": "Potassium carboxylate salt",
+                        "\\text{R'OH}": "Alcohol product"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Fermentation of sucrose",
+                    "expression": "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} + \\text{H}_2\\text{O} \\xrightarrow{\\text{invertase}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + \\text{C}_6\\text{H}_{12}\\text{O}_6",
+                    "Variables": {
+                        "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}": "Sucrose",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{invertase}": "Invertase enzyme",
+                        "\\text{C}_6\\text{H}_{12}\\text{O}_6": "Glucose and Fructose"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Fermentation of glucose to ethanol",
+                    "expression": "\\text{C}_6\\text{H}_{12}\\text{O}_6 \\xrightarrow{\\text{zymase}} 2\\text{CH}_3\\text{CH}_2\\text{OH} + 2\\text{CO}_2",
+                    "Variables": {
+                        "\\text{C}_6\\text{H}_{12}\\text{O}_6": "Glucose",
+                        "\\text{zymase}": "Zymase enzyme",
+                        "\\text{CH}_3\\text{CH}_2\\text{OH}": "Ethanol",
+                        "\\text{CO}_2": "Carbon dioxide"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Enzymatic hydrolysis of starch",
+                    "expression": "2(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n + n\\text{H}_2\\text{O} \\xrightarrow{\\text{Diastase}} n\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}",
+                    "Variables": {
+                        "(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n": "Starch",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{Diastase}": "Diastase enzyme",
+                        "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}": "Maltose",
+                        "n": "Degree of polymerization"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Enzymatic hydrolysis of maltose",
+                    "expression": "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} + \\text{H}_2\\text{O} \\xrightarrow{\\text{Maltase}} 2\\text{C}_6\\text{H}_{12}\\text{O}_6",
+                    "Variables": {
+                        "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}": "Maltose",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{Maltase}": "Maltase enzyme",
+                        "\\text{C}_6\\text{H}_{12}\\text{O}_6": "Glucose"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Catalytic hydration of ethene",
+                    "expression": "\\text{CH}_2=\\text{CH}_2(g) + \\text{H}_2\\text{O}(g) \\xrightarrow[573\\text{ K} / 60\\text{ atm}]{\\text{H}_3\\text{PO}_4} \\text{CH}_3\\text{CH}_2\\text{OH}(g)",
+                    "Variables": {
+                        "\\text{CH}_2=\\text{CH}_2": "Ethene",
+                        "\\text{H}_2\\text{O}": "Steam",
+                        "\\text{H}_3\\text{PO}_4": "Phosphoric acid catalyst",
+                        "\\text{CH}_3\\text{CH}_2\\text{OH}": "Ethanol"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "Reaction requires temperature T = 573 K and pressure P = 60 atm."
+                    ]
+                },
+                {
+                    "name": "Reaction of alcohols with active metals",
+                    "expression": "2\\text{R-CH}_2\\text{-OH} + 2\\text{Na} \\rightarrow 2\\text{R-CH}_2\\text{-O}^-\\text{Na}^+ + \\text{H}_2",
+                    "Variables": {
+                        "\\text{R-CH}_2\\text{-OH}": "Primary alcohol",
+                        "\\text{Na}": "Sodium metal",
+                        "\\text{R-CH}_2\\text{-O}^-\\text{Na}^+": "Sodium alkoxide",
+                        "\\text{H}_2": "Hydrogen gas"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Mild oxidation of primary alcohols",
+                    "expression": "\\text{R-CH}_2\\text{-OH} \\xrightarrow[360^\\circ\\text{C}]{\\text{Cu}} \\text{R-CHO}",
+                    "Variables": {
+                        "\\text{R-CH}_2\\text{-OH}": "Primary alcohol",
+                        "\\text{Cu}": "Copper catalyst",
+                        "\\text{R-CHO}": "Aldehyde"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "Reaction occurs at a temperature T = 360 °C."
+                    ]
+                },
+                {
+                    "name": "Strong oxidation of primary alcohols",
+                    "expression": "\\text{R-CH}_2\\text{-OH} \\xrightarrow{\\text{KMnO}_4 / \\text{H}^+} \\text{R-CHO} \\xrightarrow{\\text{KMnO}_4 / \\text{H}^+} \\text{R-COOH}",
+                    "Variables": {
+                        "\\text{R-CH}_2\\text{-OH}": "Primary alcohol",
+                        "\\text{KMnO}_4 / \\text{H}^+": "Acidified potassium permanganate (oxidizing agent)",
+                        "\\text{R-CHO}": "Aldehyde intermediate",
+                        "\\text{R-COOH}": "Carboxylic acid product"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Oxidation of secondary alcohols",
+                    "expression": "\\text{R-CH(OH)-R'} \\xrightarrow{\\text{[O]}} \\text{R-CO-R'}",
+                    "Variables": {
+                        "\\text{R-CH(OH)-R'}": "Secondary alcohol",
+                        "\\text{[O]}": "Oxidizing agent",
+                        "\\text{R-CO-R'}": "Ketone"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Dehydration of alcohols to alkenes",
+                    "expression": "\\text{R-CH}_2\\text{-CH}_2\\text{-OH} \\xrightarrow{\\text{H}_2\\text{SO}_4} \\text{R-CH=CH}_2 + \\text{H}_2\\text{O}",
+                    "Variables": {
+                        "\\text{R-CH}_2\\text{-CH}_2\\text{-OH}": "Alcohol",
+                        "\\text{H}_2\\text{SO}_4": "Concentrated sulphuric acid catalyst",
+                        "\\text{R-CH=CH}_2": "Alkene",
+                        "\\text{H}_2\\text{O}": "Water"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Reaction of alcohols with hydrogen halides",
+                    "expression": "\\text{R-CH}_2\\text{-OH} + \\text{HX} \\rightarrow \\text{R-CH}_2\\text{-X} + \\text{H}_2\\text{O}",
+                    "Variables": {
+                        "\\text{R-CH}_2\\text{-OH}": "Alcohol",
+                        "\\text{HX}": "Hydrogen halide (X = Cl, Br, I)",
+                        "\\text{R-CH}_2\\text{-X}": "Alkyl halide",
+                        "\\text{H}_2\\text{O}": "Water"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Dehydration of primary alcohols to ethers",
+                    "expression": "2\\text{CH}_3\\text{CH}_2\\text{OH} \\xrightarrow[140^\\circ\\text{C}]{\\text{H}_2\\text{SO}_4} \\text{CH}_3\\text{CH}_2\\text{OCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}",
+                    "Variables": {
+                        "\\text{CH}_3\\text{CH}_2\\text{OH}": "Ethanol",
+                        "\\text{H}_2\\text{SO}_4": "Sulphuric acid catalyst",
+                        "\\text{CH}_3\\text{CH}_2\\text{OCH}_2\\text{CH}_3": "Diethyl ether",
+                        "\\text{H}_2\\text{O}": "Water"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "Limited to primary alcohols and conducted at T = 140 °C."
+                    ]
+                },
+                {
+                    "name": "Williamson ether synthesis",
+                    "expression": "\\text{R-X} + \\text{R'-O}^- \\rightarrow \\text{R-O-R'} + \\text{X}^-",
+                    "Variables": {
+                        "\\text{R-X}": "Alkyl halide",
+                        "\\text{R'-O}^-": "Alkoxide ion",
+                        "\\text{R-O-R'}": "Ether",
+                        "\\text{X}^-": "Halide ion"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Cleavage of ethers by hydrogen halides",
+                    "expression": "\\text{R-O-R'} + 2\\text{HX} \\rightarrow 2\\text{R-X} + \\text{H}_2\\text{O}",
+                    "Variables": {
+                        "\\text{R-O-R'}": "Ether",
+                        "\\text{HX}": "Strong acid (HI, HBr, H2SO4)",
+                        "\\text{R-X}": "Alkyl halide",
+                        "\\text{H}_2\\text{O}": "Water"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "General formula of saturated monocarboxylic acids",
+                    "expression": "\\text{R-COOH}",
+                    "Variables": {
+                        "\\text{R}": "Hydrogen, alkyl group, or aryl group",
+                        "\\text{COOH}": "Carboxyl group"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Ionization of carboxylic acids in water",
+                    "expression": "\\text{R-COOH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{R-COO}^- + \\text{H}_3\\text{O}^+",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{R-COO}^-": "Carboxylate ion",
+                        "\\text{H}_3\\text{O}^+": "Hydronium ion"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Reaction of carboxylic acids with active metals",
+                    "expression": "2\\text{R-COOH} + 2\\text{Na} \\rightarrow 2\\text{R-COO}^-\\text{Na}^+ + \\text{H}_2",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{Na}": "Sodium metal",
+                        "\\text{R-COO}^-\\text{Na}^+": "Sodium carboxylate salt",
+                        "\\text{H}_2": "Hydrogen gas"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Neutralization of carboxylic acids with metal hydroxides",
+                    "expression": "\\text{R-COOH} + \\text{NaOH} \\rightarrow \\text{R-COO}^-\\text{Na}^+ + \\text{H}_2\\text{O}",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{NaOH}": "Sodium hydroxide",
+                        "\\text{R-COO}^-\\text{Na}^+": "Sodium carboxylate salt",
+                        "\\text{H}_2\\text{O}": "Water"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Reaction of carboxylic acids with carbonates",
+                    "expression": "2\\text{R-COOH} + \\text{Na}_2\\text{CO}_3 \\rightarrow 2\\text{R-COO}^-\\text{Na}^+ + \\text{H}_2\\text{O} + \\text{CO}_2",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{Na}_2\\text{CO}_3": "Sodium carbonate",
+                        "\\text{R-COO}^-\\text{Na}^+": "Sodium carboxylate salt",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{CO}_2": "Carbon dioxide"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Reaction of carboxylic acids with bicarbonates",
+                    "expression": "\\text{R-COOH} + \\text{NaHCO}_3 \\rightarrow \\text{R-COO}^-\\text{Na}^+ + \\text{H}_2\\text{O} + \\text{CO}_2",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{NaHCO}_3": "Sodium bicarbonate",
+                        "\\text{R-COO}^-\\text{Na}^+": "Sodium carboxylate salt",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{CO}_2": "Carbon dioxide"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Reaction of carboxylic acids with ammonia",
+                    "expression": "\\text{R-COOH} + \\text{NH}_3 \\rightarrow \\text{R-COO}^-\\text{NH}_4^+",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{NH}_3": "Ammonia",
+                        "\\text{R-COO}^-\\text{NH}_4^+": "Ammonium carboxylate salt"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Esterification reaction",
+                    "expression": "\\text{R-COOH} + \\text{R'-OH} \\xrightarrow{\\text{H}_2\\text{SO}_4} \\text{R-COO-R'} + \\text{H}_2\\text{O}",
+                    "Variables": {
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{R'-OH}": "Alcohol",
+                        "\\text{H}_2\\text{SO}_4": "Concentrated sulphuric acid catalyst",
+                        "\\text{R-COO-R'}": "Ester",
+                        "\\text{H}_2\\text{O}": "Water"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Oxidation of alkylbenzenes to benzoic acid",
+                    "expression": "\\text{C}_6\\text{H}_5\\text{-R} \\xrightarrow[\\Delta]{\\text{KMnO}_4 / \\text{OH}^-} \\text{C}_6\\text{H}_5\\text{-COOH}",
+                    "Variables": {
+                        "\\text{C}_6\\text{H}_5\\text{-R}": "Alkylbenzene (e.g., Toluene, Ethylbenzene)",
+                        "\\text{KMnO}_4 / \\text{OH}^-": "Alkaline potassium permanganate",
+                        "\\text{C}_6\\text{H}_5\\text{-COOH}": "Benzoic acid"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "General formula of esters",
+                    "expression": "\\text{R-COO-R'} = \\text{RCO}_2\\text{R'} = \\text{RCOOR'}",
+                    "Variables": {
+                        "\\text{R}": "Hydrogen, alkyl, or aryl group",
+                        "\\text{R'}": "Alkyl or aryl group"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Acid-catalyzed hydrolysis of esters",
+                    "expression": "\\text{R-COO-R'} + \\text{H}_2\\text{O} \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{R-COOH} + \\text{R'-OH}",
+                    "Variables": {
+                        "\\text{R-COO-R'}": "Ester",
+                        "\\text{H}_2\\text{O}": "Water",
+                        "\\text{H}_3\\text{O}^+": "Acid catalyst",
+                        "\\text{R-COOH}": "Carboxylic acid",
+                        "\\text{R'-OH}": "Alcohol"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Saponification (Base-catalyzed hydrolysis of esters)",
+                    "expression": "\\text{R-COO-R'} + \\text{NaOH} \\rightarrow \\text{R-COO}^-\\text{Na}^+ + \\text{R'-OH}",
+                    "Variables": {
+                        "\\text{R-COO-R'}": "Ester",
+                        "\\text{NaOH}": "Sodium hydroxide",
+                        "\\text{R-COO}^-\\text{Na}^+": "Sodium carboxylate salt (soap)",
+                        "\\text{R'-OH}": "Alcohol"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Reduction of esters to primary alcohols",
+                    "expression": "\\text{R-COO-R'} \\xrightarrow[2.\\text{ H}^+]{1.\\text{ LiAlH}_4} \\text{R-CH}_2\\text{-OH} + \\text{R'-OH}",
+                    "Variables": {
+                        "\\text{R-COO-R'}": "Ester",
+                        "\\text{LiAlH}_4": "Lithium aluminum hydride",
+                        "\\text{R-CH}_2\\text{-OH}": "Primary alcohol derived from carboxylic acid part",
+                        "\\text{R'-OH}": "Alcohol derived from alkoxy part"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "General structural formula for triglycerides",
+                    "expression": "\\begin{array}{l} \\text{CH}_2\\text{-O-CO-R}_1 \\\\ | \\\\ \\text{CH-O-CO-R}_2 \\\\ | \\\\ \\text{CH}_2\\text{-O-CO-R}_3 \\end{array}",
+                    "Variables": {
+                        "\\text{R}_1, \\text{R}_2, \\text{R}_3": "Hydrocarbon chains derived from fatty acids (may be same or different)"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Hardening of oils (Hydrogenation of triglycerides)",
+                    "expression": "\\text{Glyceryl trioleate} + 3\\text{H}_2 \\xrightarrow{\\Delta} \\text{Glyceryl tristearate}",
+                    "Variables": {
+                        "\\text{Glyceryl trioleate}": "Unsaturated triglyceride (oil)",
+                        "\\text{H}_2": "Hydrogen gas",
+                        "\\text{Glyceryl tristearate}": "Saturated triglyceride (hard fat)"
+                    },
+                    "siunit": "dimensionless"
                 }
             ]
         }

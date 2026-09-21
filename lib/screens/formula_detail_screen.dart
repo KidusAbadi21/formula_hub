@@ -4,6 +4,11 @@ import '../models/formula.dart';
 import 'package:flutter_math_fork/flutter_math.dart';
 import '../services/mixed_text_refiner.dart';
 
+bool _containsLatex(String text) {
+  return RegExp(r'\\[A-Za-z]+|[_^](?:\{[^{}]*\}|[A-Za-z0-9])')
+      .hasMatch(text);
+}
+
 class FormulaDetailScreen extends StatelessWidget {
 
   final Formula formula;
@@ -17,6 +22,7 @@ class FormulaDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final formula = this.formula;
+    final siUnitHasLatex = _containsLatex(formula.siUnit);
 
     return Scaffold(
       backgroundColor: AppColors.background,
@@ -125,27 +131,30 @@ class FormulaDetailScreen extends StatelessWidget {
             Container(
               margin: const EdgeInsets.fromLTRB(20, 0, 0, 10),
               child: MixedText(
-                text: formula.specialCases.join(', '),
+                text: formula.specialCases.join('\n - '),
               ),
             ),
           ],
-          Row(
-            children: [
-              Container(
-                margin: const EdgeInsets.fromLTRB(20, 0, 0, 35),
-                child: Text(
+          Container(
+            margin: const EdgeInsets.fromLTRB(20, 0, 20, 35),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
                   'Si unit: ',
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                 ),
-              ),
-              Container(
-                margin: const EdgeInsets.fromLTRB(0, 0, 0, 35),
-                child: Text(formula.siUnit, style: TextStyle(fontSize: 19)),
-              ),
-            ],
+                Expanded(
+                  child: MixedText(
+                    text: formula.siUnit,
+                  ),
+                ),
+              ],
+            ),
           ),
         ],
       )
     );
   }
 }
+
