@@ -1,131 +1,2658 @@
 {
-    "subject": "physics",
-    "chapters": [
+  "subject": "physics",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Physics and Human Society",
+      "formulas": []
+    },
+    {
+      "number": 2,
+      "title": "Vectors",
+      "formulas": [
         {
-            "number": 1,
-            "title": "Physics and Human Society",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "Resultant of vectors in the same direction",
+          "expression": "|\\vec{R}| = |\\vec{A}| + |\\vec{B}|",
+          "Variables": {
+            "|\\vec{R}|": "Magnitude of the resultant vector",
+            "|\\vec{A}|": "Magnitude of the first vector",
+            "|\\vec{B}|": "Magnitude of the second vector"
+          },
+          "siunit": "Depends on the quantities involved",
+          "specialcase": [
+            "The direction of the resultant vector will be as the direction of one of the vectors being added."
+          ]
         },
         {
-            "number": 2,
-            "title": "Vectors",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "Resultant of two antiparallel (opposite in direction) vectors",
+          "expression": "|\\vec{R}| = \\left| |\\vec{A}| - |\\vec{B}| \\right|",
+          "Variables": {
+            "|\\vec{R}|": "Magnitude of the resultant vector",
+            "|\\vec{A}|": "Magnitude of the first vector",
+            "|\\vec{B}|": "Magnitude of the second vector"
+          },
+          "siunit": "Depends on the quantities involved",
+          "specialcase": [
+            "The resultant has the same direction as the vector with the larger magnitude",
+            "If |A| = |B|, the resultant is the zero vector (magnitude 0, no defined direction)"
+          ]
         },
         {
-            "number": 3,
-            "title": "Motion in One and Two Dimensions",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "Subtraction of Vectors",
+          "expression": "\\vec{C} = \\vec{A} - \\vec{B} = \\vec{A} + (-\\vec{B})",
+          "Variables": {
+            "\\vec{C}": "Difference vector",
+            "\\vec{A}": "First vector",
+            "\\vec{B}": "Second vector",
+            "-\\vec{B}": "Negative of vector B"
+          },
+          "siunit": "Dimensionless"
         },
         {
-            "number": 4,
-            "title": "Dynamics",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "Pythagorean theorem",
+          "expression": "c = \\sqrt{a^2 + b^2}",
+          "Variables": {
+            "c": "Hypotenuse of the right-angled triangle",
+            "a": "Adjacent side of the right-angled triangle",
+            "b": "Opposite side of the right-angled triangle"
+          },
+          "siunit": "Depends on the quantities involved"
         },
         {
-            "number": 5,
-            "title": "Heat Conduction and Calorimetry",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "Trigonometric ratios",
+          "expression": "\\begin{aligned}\n\\sin \\theta &= \\frac{\\text{opposite}}{\\text{hypotenuse}} = \\frac{b}{c}\\ ; \\\\\n\\cos \\theta &= \\frac{\\text{adjacent}}{\\text{hypotenuse}} = \\frac{a}{c}\\ ; \\\\\n\\tan \\theta &= \\frac{\\text{opposite}}{\\text{adjacent}} = \\frac{b}{a}\n\\end{aligned}",
+          "Variables": {
+            "\\theta": "Angle",
+            "a": "Adjacent side",
+            "b": "Opposite side",
+            "c": "Hypotenuse"
+          },
+          "siunit": "Dimensionless"
         },
         {
-            "number": 6,
-            "title": "Electrostatics and Electric Circuit",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "Magnitude of resultant displacement for perpendicular vectors",
+          "expression": "|\\vec{S}| = \\sqrt{|\\vec{S}_{1}|^2 + |\\vec{S}_{2}|^2}",
+          "Variables": {
+            "|\\vec{S}|": "Magnitude of the resultant displacement",
+            "|\\vec{S}_{1}|": "Magnitude of the first displacement vector",
+            "|\\vec{S}_{2}|": "Magnitude of the second displacement vector"
+          },
+          "siunit": "m"
         },
         {
-            "number": 7,
-            "title": "Nuclear Physics",
-            "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
-            ]
+          "name": "x-component of a vector with angle relative to x-axis",
+          "expression": "A_{x} = |\\vec{A}| \\cos \\theta",
+          "Variables": {
+            "A_{x}": "x-component of vector A",
+            "|\\vec{A}|": "Magnitude of vector A",
+            "\\theta": "Angle the vector makes with the x-axis"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "y-component of a vector with angle relative to x-axis",
+          "expression": "A_{y} = |\\vec{A}| \\sin \\theta",
+          "Variables": {
+            "A_{y}": "y-component of vector A",
+            "|\\vec{A}|": "Magnitude of vector A",
+            "\\theta": "Angle the vector makes with the x-axis"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "x-component of a vector with angle relative to y-axis",
+          "expression": "A_{x} = |\\vec{A}| \\sin \\alpha",
+          "Variables": {
+            "A_{x}": "x-component of vector A",
+            "|\\vec{A}|": "Magnitude of vector A",
+            "\\alpha": "Angle the vector makes with the y-axis"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "y-component of a vector with angle relative to y-axis",
+          "expression": "A_{y} = |\\vec{A}| \\cos \\alpha",
+          "Variables": {
+            "A_{y}": "y-component of vector A",
+            "|\\vec{A}|": "Magnitude of vector A",
+            "\\alpha": "Angle the vector makes with the y-axis"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "x-component of the resultant vector",
+          "expression": "R_{x} = A_{x} + B_{x}",
+          "Variables": {
+            "R_{x}": "x-component of the resultant vector",
+            "A_{x}": "x-component of vector A",
+            "B_{x}": "x-component of vector B"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "y-component of the resultant vector",
+          "expression": "R_{y} = A_{y} + B_{y}",
+          "Variables": {
+            "R_{y}": "y-component of the resultant vector",
+            "A_{y}": "y-component of vector A",
+            "B_{y}": "y-component of vector B"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "Magnitude of the resultant vector by component method",
+          "expression": "|\\vec{R}| = \\sqrt{R_{x}^2 + R_{y}^2}",
+          "Variables": {
+            "|\\vec{R}|": "Magnitude of the resultant vector",
+            "R_{x}": "x-component of the resultant vector",
+            "R_{y}": "y-component of the resultant vector"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "Direction of the resultant vector",
+          "expression": "\\theta = \\tan^{-1}\\left(\\frac{R_{y}}{R_{x}}\\right)",
+          "Variables": {
+            "\\theta": "Angle the resultant vector makes with the x-axis",
+            "R_{y}": "y-component of the resultant vector",
+            "R_{x}": "x-component of the resultant vector"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Vector in terms of unit vectors (in terms of i and j)",
+          "expression": "\\vec{A} = A_{x}\\hat{i} + A_{y}\\hat{j}",
+          "Variables": {
+            "A_x": "x component of vector A",
+            "A_y": "y component of vector A",
+            "\\hat{i}": "unit vector along the positive x-axis",
+            "\\hat{j}": "unit vector along the positive y-axis"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "Resultant of two vectors using unit vectors (in terms of i and j)",
+          "expression": "\\vec{R} = (A_{x}\\hat{i} + B_{x}\\hat{i}) + (A_{y}\\hat{j} + B_{y}\\hat{j}) = R_{x}\\hat{i} + R_{y}\\hat{j}",
+          "Variables": {
+            "A_x": "x component of vector A",
+            "B_x": "x component of vector B",
+            "A_y": "y component of vector A",
+            "B_y": "y component of vector B",
+            "R_x": "x component of the resultant vector",
+            "R_y": "y component of the resultant vector",
+            "\\hat{i}": "unit vector along the positive x-axis",
+            "\\hat{j}": "unit vector along the positive y-axis"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "Unit vector along a given vector",
+          "expression": "\\vec{U}{A} = \\frac{\\vec{A}}{|\\vec{A}|}",
+          "Variables": {
+            "\\vec{A}": "given non-zero vector (expressed in terms of i and j (for 2D), or i, j and k (for 3D)",
+            "|\\vec{A}|": "magnitude of vector A"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Dot product",
+          "expression": "\\begin{aligned}\n&\\vec{A}\\cdot\\vec{B} = |\\vec{A}||\\vec{B}|\\cos\\theta\\ ; \\\\\n&\\vec{A}\\cdot\\vec{B} = A_{x}B_{x}+A_{y}B_{y}\\ ; \\\\\n&\\theta = \\cos^{-1}\\left(\\frac{\\vec{A}\\cdot\\vec{B}}{|\\vec{A}||\\vec{B}|}\\right)\n\\end{aligned}",
+          "Variables": {
+            "\\vec{A}": "Vector A",
+            "\\vec{B}": "Vector B",
+            "|\\vec{A}|": "Magnitude of vector A",
+            "|\\vec{B}|": "Magnitude of vector B",
+            "\\theta": "Angle between the vectors",
+            "A_{x}": "x-component of vector A",
+            "A_{y}": "y-component of vector A",
+            "B_{x}": "x-component of vector B",
+            "B_{y}": "y-component of vector B"
+          },
+          "siunit": "Depends on the quantities involved"
+        },
+        {
+          "name": "Work done by a force",
+          "expression": "\\begin{aligned}&W = \\vec{F}\\cdot\\vec{S} = |\\vec{F}||\\vec{S}|\\cos\\theta\\ ; \\\\&W = F_{x}S_{x}+F_{y}S_{y}\\ \\text{(in 2D)}\\ ; \\\\&W = F_{x}S_{x}+F_{y}S_{y}+F_{z}S_{z}\\ \\text{(in 3D)}\\end{aligned}",
+          "Variables": {
+            "W": "Work done",
+            "\\vec{F}": "Applied force vector",
+            "\\vec{S}": "Displacement vector",
+            "|\\vec{F}|": "Magnitude of the force vector",
+            "|\\vec{S}|": "Magnitude of the displacement vector",
+            "\\theta": "Angle between the force and displacement vectors",
+            "F_{x}": "x-component of force",
+            "S_{x}": "x-component of displacement",
+            "F_{y}": "y-component of force",
+            "S_{y}": "y-component of displacement",
+            "F_{z}": "z-component of force",
+            "S_{z}": "z-component of displacement"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Power developed by a force",
+          "expression": "\\begin{aligned}&P = \\vec{F}\\cdot\\vec{V} = |\\vec{F}||\\vec{V}|\\cos\\theta\\ ; \\\\&P = F_{x}V_{x}+F_{y}V_{y}\\ \\text{(in 2D)}\\ ; \\\\&P = F_{x}V_{x}+F_{y}V_{y}+F_{z}V_{z}\\ \\text{(in 3D)}\\end{aligned}",
+          "Variables": {
+            "P": "Power",
+            "\\vec{F}": "Force vector",
+            "\\vec{V}": "Average velocity vector",
+            "|\\vec{F}|": "Magnitude of the force vector",
+            "|\\vec{V}|": "Magnitude of the velocity vector",
+            "\\theta": "Angle between the force and velocity vectors",
+            "F_{x}": "x-component of force",
+            "V_{x}": "x-component of velocity",
+            "F_{y}": "y-component of force",
+            "V_{y}": "y-component of velocity",
+            "F_{z}": "z-component of force",
+            "V_{z}": "z-component of velocity"
+          },
+          "siunit": "W"
         }
-    ]
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Motion in One and Two Dimensions",
+      "formulas": [
+        {
+          "name": "Average Acceleration",
+          "expression": "\\begin{aligned}&a = \\frac{V_{f} - V_{i}}{\\Delta t} \\quad \\text{or} \\\\[1em] &a = \\frac{V_{f} - V_{i}}{t}\\end{aligned}",
+          "Variables": {
+            "a": "Average acceleration",
+            "V_{f}": "Final velocity",
+            "V_{i}": "Initial velocity",
+            "\\Delta t": "Time interval",
+            "t": "Time interval"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "Instantaneous Acceleration",
+          "expression": "\\vec{a} = \\lim_{\\Delta t \\to 0} \\frac{\\Delta\\vec{V}}{\\Delta t}",
+          "Variables": {
+            "\\vec{a}": "Instantaneous acceleration",
+            "\\Delta\\vec{V}": "Change in velocity",
+            "\\Delta t": "Time interval"
+          },
+          "siunit": "m/s^2",
+          "specialcases": [
+            "The symbol \\lim_{\\Delta t \\to 0} means that the time interval \u0394t becomes smaller and smaller, approaching zero. This allows us to calculate the acceleration at a specific instant rather than over a time interval"
+          ]
+        },
+        {
+          "name": "Average velocity for uniformly accelerated motion",
+          "expression": "V_{av} = \\frac{V_{i} + V_{f}}{2}",
+          "Variables": {
+            "V_{av}": "Average velocity",
+            "V_{i}": "Initial velocity",
+            "V_{f}": "Final velocity"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Theoretical Acceleration on an Inclined Plane",
+          "expression": "a = g\\sin\\theta",
+          "Variables": {
+            "a": "Acceleration",
+            "g": "Acceleration due to gravity",
+            "\\theta": "Angle of the inclined plane"
+          },
+          "siunit": "m/s^2",
+          "specialcases": [
+            "Assuming a frictionless surface (friction is neglible)"
+          ]
+        },
+        {
+          "name": "Final velocity (Kinematic Equation 1, for Uniformly Accelerated Motion)",
+          "expression": "V_f = V_i + at",
+          "Variables": {
+            "V_f": "Final velocity",
+            "V_i": "Initial velocity",
+            "a": "Acceleration",
+            "t": "Time for the acceleration"
+          },
+          "siunit": "m/s",
+          "specialcases": [
+            "Mainly used when displacement(s) is neither asked nor given",
+            "Applies only when the motion is in a straight-line."
+          ]
+        },
+        {
+          "name": "Average velocity (Kinematic Equation 2, for Uniformly Accelerated Motion)",
+          "expression": "V_{av} = \\frac{V_{i} + V_{f}}{2}",
+          "Variables": {
+            "V_{av}": "Average velocity",
+            "V_{i}": "Initial velocity",
+            "V_{f}": "Final velocity"
+          },
+          "siunit": "m/s",
+          "specialcases": [
+            "Applies only when the motion is in a straight-line."
+          ]
+        },
+        {
+          "name": "Displacement (Kinematic Equation 3, for Uniformly Accelerated Motion)",
+          "expression": "s = \\left(\\frac{V_i + V_f}{2}\\right)t",
+          "Variables": {
+            "s": "Displacement",
+            "V_i": "Initial velocity",
+            "V_f": "Final velocity",
+            "t": "Time"
+          },
+          "siunit": "m",
+          "specialcases": [
+            "Mainly used when acceleration(a) is neither asked nor given",
+            "Applies only when the motion is in a straight-line.",
+            "If the motion is uniform motion (in a straight line), s = Vt, where V is the constant velocity"
+          ]
+        },
+        {
+          "name": "Displacement (Kinematic Equation 4, for Uniformly Accelerated Motion)",
+          "expression": "s = V_i t + \\frac{1}{2}at^2",
+          "Variables": {
+            "s": "Displacement",
+            "V_i": "Initial velocity",
+            "a": "Acceleration",
+            "t": "Time"
+          },
+          "siunit": "m",
+          "specialcases": [
+            "Mainly used when final velocity(V_f) is neither asked nor given",
+            "Applies only when the motion is in a straight-line."
+          ]
+        },
+        {
+          "name": "Displacement (Kinematic Equation 5, for Uniformly Accelerated Motion)",
+          "expression": "s = V_f t - \\frac{1}{2}at^2",
+          "Variables": {
+            "s": "Displacement",
+            "V_f": "Final velocity",
+            "t": "Time",
+            "a": "Acceleration"
+          },
+          "siunit": "m",
+          "specialcases": [
+            "Mainly used when initial velocity(V_i) is neither asked nor given",
+            "Applies only when the motion is in a straight-line."
+          ]
+        },
+        {
+          "name": "Final velocity (Kinematic Equation 6, for Uniformly Accelerated Motion)",
+          "expression": "V_f^2 = V_i^2 + 2as",
+          "Variables": {
+            "V_f": "Final velocity",
+            "V_i": "Initial velocity",
+            "a": "Acceleration",
+            "s": "Displacement"
+          },
+          "siunit": "m^2/s^2",
+          "specialcases": [
+            "Mainly used when time is neither asked nor given",
+            "Applies only when the motion is in a straight-line."
+          ]
+        },
+        {
+          "name": "Braking distance",
+          "expression": "S_{break} = \\frac{V^{2}}{2a} = \\frac{V^{2}}{2\\mu g}",
+          "Variables": {
+            "V": "velocity of the vehicle",
+            "a": "acceleration",
+            "\\mu": "coefficient of friction between the wheels and the road",
+            "g": "acceleration due to gravity, g = 9.8 m/s^{2}"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Reaction distance",
+          "expression": "s_{r} = Vt",
+          "Variables": {
+            "V": "car's speed",
+            "t": "reaction time"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Stopping distance",
+          "expression": "s = Vt + \\frac{V^{2}}{2a} = Vt + \\frac{V^{2}}{2\\mu g}",
+          "Variables": {
+            "s": "stopping distance",
+            "V": "car's speed",
+            "t": "reaction time",
+            "\\mu": "coefficient of friction between the wheels and the road",
+            "g": "acceleration due to gravity, g = 9.8 m/s^{2}"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Slope of displacement-time graph",
+          "expression": "Slope = \\frac{x_{2} - x_{1}}{t_{2} - t_{1}} = \\frac{\\Delta x}{\\Delta t} = Velocity",
+          "Variables": {
+            "x_{1}": "initial position",
+            "x_{2}": "final position",
+            "t_{1}": "initial time",
+            "t_{2}": "final time",
+            "\\Delta x": "change in position",
+            "\\Delta t": "change in time"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Slope of velocity-time graph",
+          "expression": "Slope = \\frac{V_{2} - V_{1}}{t_{2} - t_{1}} = \\frac{\\Delta {V}}{\\Delta t} = acceleration",
+          "Variables": {
+            "\\Delta \\{V}": "change in velocity",
+            "\\Delta t": "change in time"
+          },
+          "siunit": "m/s^{2}"
+        },
+        {
+          "name": "Displacement from velocity-time graph",
+          "expression": "s = \\text{Area under the }V-t\\text{ graph}",
+          "Variables": {
+            "s": "displacement",
+            "V": "Velocity",
+            "t": "time"
+          },
+          "siunit": "m",
+          "specialcases": [
+            "If there is an area below the time axis (x-axis), subtract it from the area above the time axis to get the net displacement."
+          ]
+        },
+        {
+          "name": "Velocity in free fall",
+          "expression": "V = u + gt",
+          "Variables": {
+            "V": "Final velocity",
+            "u": "Initial velocity",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2",
+            "t": "Time"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Displacement in free fall",
+          "expression": "y = ut + \\frac{1}{2}gt^{2}",
+          "Variables": {
+            "y": "Displacement or height",
+            "u": "Initial velocity",
+            "t": "Time",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Final velocity in free fall",
+          "expression": "V^{2} = u^{2} + 2gy",
+          "Variables": {
+            "V": "Final velocity",
+            "u": "Initial velocity",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2",
+            "y": "Displacement or height"
+          },
+          "siunit": "m^2/s^2"
+        },
+        {
+          "name": "Velocity for vertically upward motion",
+          "expression": "V = u - gt",
+          "Variables": {
+            "V": "Final velocity",
+            "u": "Initial velocity",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2",
+            "t": "Time"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Height for vertically upward motion",
+          "expression": "y = ut - \\frac{1}{2}gt^{2}",
+          "Variables": {
+            "y": "Height above the origin",
+            "u": "Initial velocity",
+            "t": "Time",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Final velocity for vertically upward motion",
+          "expression": "V^{2} = u^{2} - 2gy",
+          "Variables": {
+            "V": "Final velocity",
+            "u": "Initial velocity",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2",
+            "y": "Height above the origin"
+          },
+          "siunit": "m^2/s^2"
+        },
+        {
+          "name": "Acceleration due to gravity from free fall experiment",
+          "expression": "g = \\frac{2h}{t^{2}}",
+          "Variables": {
+            "g": "Acceleration due to gravity",
+            "h": "Distance or height",
+            "t": "Time"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "Reaction time",
+          "expression": "t = \\sqrt{\\frac{2d}{g}}",
+          "Variables": {
+            "t": "Reaction time",
+            "d": "Total distance traveled by the ruler",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2"
+          },
+          "siunit": "s"
+        },
+        {
+          "name": "Angular displacement",
+          "expression": "\\theta = \\frac{s}{r}",
+          "Variables": {
+            "\\theta": "Angular displacement",
+            "s": "Arc length",
+            "r": "Radius of the circle"
+          },
+          "siunit": "rad"
+        },
+        {
+          "name": "Angular velocity",
+          "expression": "\\omega = \\frac{\\Delta \\theta}{\\Delta t}",
+          "Variables": {
+            "\\omega": "Angular velocity",
+            "\\Delta \\theta": "Change in angular displacement",
+            "\\Delta t": "Change in time"
+          },
+          "siunit": "rad/s"
+        },
+        {
+          "name": "Tangential velocity",
+          "expression": "V_{t} = \\frac{s}{t} = \\frac{2\\pi r}{T} = \\frac{\\theta r}{t} = \\omega r",
+          "Variables": {
+            "V_{t}": "Tangential velocity",
+            "s": "Tangential distance",
+            "t": "Time",
+            "r": "Radius",
+            "T": "Period",
+            "\\theta": "Angular displacement",
+            "\\omega": "Angular velocity"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Centripetal acceleration",
+          "expression": "a_{c} = \\frac{V^{2}}{r} = \\omega^{2}r",
+          "Variables": {
+            "a_{c}": "Centripetal acceleration",
+            "V": "Velocity",
+            "r": "Radius of the circular path",
+            "\\omega": "Angular velocity"
+          },
+          "siunit": "m/s^{2}"
+        },
+        {
+          "name": "Centripetal force",
+          "expression": "F_{c} = m a_{c} = m \\frac{V^{2}}{r}",
+          "Variables": {
+            "F_{c}": "Centripetal force",
+            "m": "Mass of the object",
+            "a_{c}": "Centripetal acceleration",
+            "V": "Velocity",
+            "r": "Radius"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Ratio of Centripetal Force to Weight",
+          "expression": "\\frac{F_c}{F_g} = \\frac{a_c}{g}",
+          "Variables": {
+            "F_c": "Centripetal force",
+            "F_g": "Weight of the object",
+            "a_c": "Centripetal acceleration",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Tension in a Horizontal Circular Motion",
+          "expression": "T = m\\frac{V^2}{r}",
+          "Variables": {
+            "T": "Tension in the string",
+            "m": "Mass of the body",
+            "V": "Speed of the body",
+            "r": "Radius of the circular path"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Maximum Speed on a Flat Curved Road",
+          "expression": "F_f = \\mu F_N = m\\frac{V^2}{r} = \\mu mg \\Rightarrow V = \\sqrt{\\mu gr}",
+          "Variables": {
+            "F_f": "Frictional force",
+            "\\mu": "Coefficient of friction between tires and road",
+            "F_N": "Normal force",
+            "m": "Mass of the car",
+            "V": "Maximum speed",
+            "r": "Radius of the curve",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Horizontal Component of Tension for a Conical Pendulum",
+          "expression": "T \\sin \\theta = m\\frac{V^2}{r}",
+          "Variables": {
+            "T": "Tension in the string",
+            "\\theta": "Angle of the string with the vertical",
+            "m": "Mass of the particle",
+            "V": "Circular speed",
+            "r": "Radius of the circular path"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Vertical Component of Tension for a Conical Pendulum",
+          "expression": "T \\cos \\theta = mg",
+          "Variables": {
+            "T": "Tension in the string",
+            "\\theta": "Angle of the string with the vertical",
+            "m": "Mass of the particle",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Speed and Angle Relationship for a Conical Pendulum",
+          "expression": "\\tan \\theta = \\frac{V^2}{rg}",
+          "Variables": {
+            "\\theta": "Angle of the string with the vertical",
+            "V": "Circular speed",
+            "r": "Radius of the circular path",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Horizontal Component of Normal Force on a Banked Road",
+          "expression": "N \\sin \\theta = m\\frac{V^2}{r}",
+          "Variables": {
+            "N": "Normal reaction force",
+            "\\theta": "Angle of banking",
+            "m": "Mass of the car",
+            "V": "Speed of the car",
+            "r": "Radius of the circular path"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Vertical Equilibrium for a Car on a Banked Road",
+          "expression": "N \\cos \\theta = mg",
+          "Variables": {
+            "N": "Normal reaction force",
+            "\\theta": "Angle of banking",
+            "m": "Mass of the car",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Angle of Banking",
+          "expression": "\\theta = \\tan^{-1}\\left(\\frac{V^2}{rg}\\right)",
+          "Variables": {
+            "\\theta": "Angle of banking",
+            "V": "Speed of the car",
+            "r": "Radius of the circular path",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "rad"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Dynamics",
+      "formulas": [
+        {
+          "name": "Newton's Second Law of Motion",
+          "expression": "\\vec{F}_{net} = ma",
+          "Variables": {
+            "F_{net}": "Net force",
+            "m": "Mass",
+            "a": "Acceleration"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Newton's Third Law of Motion",
+          "expression": "\\vec{F}_{GB} = -\\vec{F}_{BG}",
+          "Variables": {
+            "F_{GB}": "Force exerted by girl on boy",
+            "F_{BG}": "Force exerted by boy on girl"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Weight and Gravitational Force",
+          "expression": "\\vec{F}_{g} = \\vec{W} = m\\vec{g}",
+          "Variables": {
+            "F_{g}": "Gravitational force",
+            "W": "Weight",
+            "m": "Mass",
+            "g": "Acceleration due to gravity, g = 9.8 m/s^2"
+          },
+          "siunit": "N",
+          "specialcases": [
+            "Near to the surface of the earth, the magnitude of g is 9.8 m/s^2"
+          ]
+        },
+        {
+          "name": "Normal force and weight on a level surface",
+          "expression": "F = W = mg",
+          "Variables": {
+            "F": "Normal force",
+            "W": "Weight",
+            "m": "mass",
+            "g": "acceleration due to gravity"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Normal force on an inclined plane",
+          "expression": "F_{N} = W \\cos\\theta = mg \\cos\\theta",
+          "Variables": {
+            "F_{N}": "Normal force",
+            "W": "Weight",
+            "\\theta": "angle of elevation / inclination",
+            "m": "mass",
+            "g": "acceleration due to gravity"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Coefficient of friction",
+          "expression": "\\mu = \\frac{F_{f}}{F_{N}}",
+          "Variables": {
+            "\\mu": "coefficient of friction",
+            "F_{f}": "frictional force",
+            "F_{N}": "normal force"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Static frictional force",
+          "expression": "F_{s} = \\mu_{s}F_{N}",
+          "Variables": {
+            "F_{s}": "static frictional force",
+            "\\mu_{s}": "coefficient of static friction",
+            "F_{N}": "normal force"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Kinetic frictional force",
+          "expression": "F_{k} = \\mu_{k}F_{N}",
+          "Variables": {
+            "F_{k}": "kinetic frictional force",
+            "\\mu_{k}": "coefficient of kinetic friction",
+            "F_{N}": "normal force"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Range of static frictional force",
+          "expression": "0 \\le F_{s} \\le \\mu_{s}F_{N}",
+          "Variables": {
+            "F_{s}": "static frictional force",
+            "\\mu_{s}": "coefficient of static friction",
+            "F_{N}": "normal force"
+          },
+          "siunit": "N",
+          "specialcases": [
+            "Static friction takes on any value between zero and its maximum limiting value depending on the magnitude of the applied force."
+          ]
+        },
+        {
+          "name": "Static Friction Component",
+          "expression": "F_{s} = mg \\sin\\theta",
+          "Variables": {
+            "F_{s}": "Static friction force",
+            "m": "Mass of the block",
+            "g": "Acceleration due to gravity, g = 9.8 m/s^2",
+            "\\theta": "Angle of the ramp above the horizontal"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Coefficient of Static Friction on an Inclined Plane",
+          "expression": "\\mu_{s} = \\frac{\\sin\\theta}{\\cos\\theta} = \\tan\\theta",
+          "Variables": {
+            "\\mu_{s}": "Coefficient of static friction",
+            "\\theta": "Angle of the ramp above the horizontal"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Acceleration Down an Inclined Plane with Friction",
+          "expression": "a = g(\\sin\\theta - \\mu_{k} \\cos\\theta)",
+          "Variables": {
+            "a": "Acceleration of the block",
+            "g": "Acceleration due to gravity",
+            "\\theta": "Angle of the ramp above the horizontal",
+            "\\mu_{k}": "Coefficient of kinetic friction"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "Acceleration of Connected Blocks on a Level Surface",
+          "expression": "a = \\frac{F}{m_{1} + m_{2}}",
+          "Variables": {
+            "a": "Acceleration of the blocks",
+            "F": "Applied force",
+            "m_{1}": "Mass of the first block",
+            "m_{2}": "Mass of the second block"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "Tension in Connecting String",
+          "expression": "T = m_{2}a",
+          "Variables": {
+            "T": "Tension in the string",
+            "m_{2}": "Mass of the second block",
+            "a": "Acceleration of the blocks"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Acceleration of Connected Blocks with Friction",
+          "expression": "a = \\frac{F - F_{f1} - F_{f2}}{m_{1} + m_{2}}",
+          "Variables": {
+            "a": "Acceleration of the blocks",
+            "F": "Applied force",
+            "F_{f1}": "Frictional force on the first block",
+            "F_{f2}": "Frictional force on the second block",
+            "m_{1}": "Mass of the first block",
+            "m_{2}": "Mass of the second block"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "Acceleration of Atwood's Machine",
+          "expression": "a = g\\frac{m_{2} - m_{1}}{m_{1} + m_{2}}",
+          "Variables": {
+            "a": "Magnitude of acceleration of the two masses",
+            "g": "Acceleration due to gravity",
+            "m_{1}": "Mass of the first block",
+            "m_{2}": "Mass of the second block"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "Tension in Atwood's Machine Cord",
+          "expression": "T = m_{1}(g + a)",
+          "Variables": {
+            "T": "Tension in the cord",
+            "m_{1}": "Mass of the first block",
+            "g": "Acceleration due to gravity",
+            "a": "Acceleration of the masses"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Vertical tension force on a static object",
+          "expression": "T - mg = 0 \\;\\Rightarrow\\; T = mg",
+          "Variables": {
+            "T": "Tension force",
+            "m": "Mass of the object",
+            "g": "Acceleration due to gravity"
+          },
+          "siunit": "N",
+          "condition": "The object is in equilibrium (zero acceleration)."
+        },
+        {
+          "name": "Vertical tension force on an upward-accelerating object",
+          "expression": "T - mg = ma \\;\\Rightarrow\\; T = m(g + a)",
+          "Variables": {
+            "T": "Tension force",
+            "m": "Mass of the object",
+            "g": "Acceleration due to gravity",
+            "a": "Upward acceleration of the object"
+          },
+          "siunit": "N",
+          "condition": "The object accelerates vertically upward."
+        },
+        {
+          "name": "The first condition of equilibrium",
+          "expression": "\\sum \\vec{F} = 0",
+          "Variables": {
+            "\\sum \\vec{F}": "Vector sum of all the forces acting on an object"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "First condition of equilibrium in component form (x-axis)",
+          "expression": "\\sum \\vec{F}_{x} = 0",
+          "Variables": {
+            "\\sum \\vec{F}_{x}": "Sum of forces along the x-axis"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "First condition of equilibrium in component form (y-axis)",
+          "expression": "\\sum \\vec{F}_{y} = 0",
+          "Variables": {
+            "\\sum \\vec{F}_{y}": "Sum of forces along the y-axis"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Work done by a constant force",
+          "expression": "W = \\vec{F} \\cdot \\vec{S} = FS\\cos\\theta",
+          "Variables": {
+            "W": "Work done",
+            "\\vec{F}": "Force vector",
+            "\\vec{S}": "Displacement vector",
+            "F": "Magnitude of the force",
+            "S": "Magnitude of the displacement",
+            "\\theta": "Angle between the force and displacement vectors"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Total work done",
+          "expression": "W_{tot} = F_{net}S",
+          "Variables": {
+            "W_{tot}": "Total work done by all forces",
+            "F_{net}": "Magnitude of the net force in the direction of displacement",
+            "S": "Magnitude of the displacement"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Kinetic energy",
+          "expression": "K = \\frac{1}{2}mV^2",
+          "Variables": {
+            "K": "Kinetic energy",
+            "m": "Mass of the body",
+            "V": "Speed of the body"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Work done by gravitational force",
+          "expression": "W_g = F_g d\\cos\\theta = mgd\\cos\\theta",
+          "Variables": {
+            "W_g": "Work done by gravitational force",
+            "F_g": "Gravitational force",
+            "d": "Magnitude of displacement",
+            "m": "Mass of the object",
+            "g": "Acceleration due to gravity",
+            "\\theta": "Angle between the gravitational force and displacement"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Work Required to Stretch a Spring",
+          "expression": "W = \\frac{1}{2}k(x_2^2-x_1^2)",
+          "Variables": {
+            "W": "Work required to stretch or compress the spring(Work done by a spring)",
+            "k": "Spring constant",
+            "x_1": "Initial displacement(elongation) from equilibrium",
+            "x_2": "Final displacement(elongation) from equilibrium"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Hooke's law",
+          "expression": "F = kx",
+          "Variables": {
+            "F": "Force applied",
+            "k": "Spring constant",
+            "x": "Extension (elongation)"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Work done by a constant force",
+          "expression": "W = F(x - x_0)",
+          "Variables": {
+            "W": "Work done",
+            "F": "Net constant force",
+            "x": "Final position",
+            "x_0": "Initial position"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Kinematic relation for acceleration",
+          "expression": "V_f^2 - V_i^2 = 2a(x - x_i)",
+          "Variables": {
+            "V_f": "Final velocity",
+            "V_i": "Initial velocity",
+            "a": "Acceleration",
+            "x": "Final position",
+            "x_i": "Initial position"
+          },
+          "siunit": "m/s^2"
+        },
+        {
+          "name": "The work-energy theorem",
+          "expression": "W = \\frac{1}{2}mV_f^2 - \\frac{1}{2}mV_i^2 = K_f - K_i = \\Delta K",
+          "Variables": {
+            "W": "Work done by a net force",
+            "m": "Mass",
+            "V_f": "Final velocity",
+            "V_i": "Initial velocity",
+            "K_f": "Final kinetic energy",
+            "K_i": "Initial kinetic energy",
+            "\\Delta K": "Change in kinetic energy"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Gravitational potential energy",
+          "expression": "PE = mgh",
+          "Variables": {
+            "PE": "Gravitational potential energy",
+            "m": "Mass",
+            "g": "Acceleration due to gravity",
+            "h": "Height"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Elastic potential energy",
+          "expression": "PE = \\frac{1}{2}kx^2",
+          "Variables": {
+            "PE": "Elastic potential energy",
+            "k": "Spring constant",
+            "x": "Stretched distance"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Total mechanical energy",
+          "expression": "ME = KE + PE",
+          "Variables": {
+            "ME": "Total mechanical energy",
+            "KE": "Kinetic energy",
+            "PE": "Potential energy"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Change in gravitational potential energy",
+          "expression": "U = -W",
+          "Variables": {
+            "U": "Change in gravitational potential energy",
+            "W": "Work done on the body by the gravitational force"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Work done by dissipative forces",
+          "expression": "W_{d} = \\Delta ME",
+          "Variables": {
+            "W_{d}": "Work done by dissipative forces",
+            "\\Delta ME": "Change in mechanical energy"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Work-energy relation with friction",
+          "expression": "f_{k}d = \\Delta KE + \\Delta PE = (KE_{f} - KE_{i}) + (PE_{f} - PE_{i})",
+          "Variables": {
+            "f_{k}": "Frictional force",
+            "d": "Distance through which frictional force acted",
+            "\\Delta KE": "Change in kinetic energy",
+            "\\Delta PE": "Change in potential energy",
+            "KE_{f}": "Final kinetic energy",
+            "KE_{i}": "Initial kinetic energy",
+            "PE_{f}": "Final potential energy",
+            "PE_{i}": "Initial potential energy"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Average Power",
+          "expression": "P_{w} = \\frac{W}{t}",
+          "Variables": {
+            "W": "Work done",
+            "t": "Time taken"
+          },
+          "siunit": "W"
+        },
+        {
+          "name": "Average Power in Terms of Force and Velocity",
+          "expression": "P_{av} = F \\times V_{av}",
+          "Variables": {
+            "F": "Force",
+            "V_{av}": "Average velocity"
+          },
+          "siunit": "W"
+        },
+        {
+          "name": "Instantaneous Power",
+          "expression": "P = F V = \\vec{F} \\cdot \\vec{V}",
+          "Variables": {
+            "F": "Force magnitude",
+            "V": "Instantaneous speed",
+            "\\vec{F}": "Force vector",
+            "\\vec{V}": "Velocity vector"
+          },
+          "siunit": "W"
+        },
+        {
+          "name": "Law of Conservation of Mechanical Energy",
+          "expression": "KE_{i} + PE_{i} = KE_{f} + PE_{f}",
+          "Variables": {
+            "KE_{i}": "Initial kinetic energy",
+            "PE_{i}": "Initial potential energy",
+            "KE_{f}": "Final kinetic energy",
+            "PE_{f}": "Final potential energy"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Velocity from Gravitational Potential Energy",
+          "expression": "V = \\sqrt{2gh}",
+          "Variables": {
+            "V": "Speed of the object",
+            "g": "Acceleration due to gravity, g = 9.8 \\text{ m/s}^2",
+            "h": "Height"
+          },
+          "siunit": "m/s",
+          "specialcases": [
+            "The object starts from rest and dissipative forces are absent or negligible."
+          ]
+        },
+        {
+          "name": "Linear Momentum",
+          "expression": "\\vec{P} = m\\vec{V}",
+          "Variables": {
+            "\\vec{P}": "Linear momentum",
+            "m": "Mass",
+            "\\vec{V}": "Velocity"
+          },
+          "siunit": "kg\\cdot m/s"
+        },
+        {
+          "name": "Newton's Second Law in Terms of Momentum",
+          "expression": "\\vec{F} = \\frac{\\Delta\\vec{p}}{\\Delta t}",
+          "Variables": {
+            "\\vec{F}": "Net force",
+            "\\Delta\\vec{p}": "Change in momentum",
+            "\\Delta t": "Time interval"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Impulse",
+          "expression": "\\vec{J} = \\vec{F}\\Delta t",
+          "Variables": {
+            "\\vec{J}": "Impulse",
+            "\\vec{F}": "Net force",
+            "\\Delta t": "Time interval"
+          },
+          "siunit": "N\\cdot s"
+        },
+        {
+          "name": "Change in Momentum",
+          "expression": "\\Delta\\vec{P}_{1} = \\vec{F}_{1}\\Delta t",
+          "Variables": {
+            "\\Delta\\vec{P}_{1}": "Change in momentum of car 1",
+            "\\vec{F}_{1}": "Force on car 1 due to car 2",
+            "\\Delta t": "Time the force acts (duration of the collision)"
+          },
+          "siunit": "kg·m/s"
+        },
+        {
+          "name": "Law of Conservation of Linear Momentum",
+          "expression": "m_{1}\\vec{V}_{1i} + m_{2}\\vec{V}_{2i} = m_{1}\\vec{V}_{1f} + m_{2}\\vec{V}_{2f}",
+          "Variables": {
+            "m_{1}": "Mass of the first body",
+            "\\vec{V}_{1i}": "Initial velocity of the first body",
+            "m_{2}": "Mass of the second body",
+            "\\vec{V}_{2i}": "Initial velocity of the second body",
+            "\\vec{V}_{1f}": "Final velocity of the first body",
+            "\\vec{V}_{2f}": "Final velocity of the second body"
+          },
+          "siunit": "kg·m/s"
+        },
+        {
+          "name": "Conservation of Kinetic Energy",
+          "expression": "\\frac{1}{2}m_{1}{V_{1i}}^{2} + \\frac{1}{2}m_{2}{V_{2i}}^{2} = \\frac{1}{2}m_{1}{V_{1f}}^{2} + \\frac{1}{2}m_{2}{V_{2f}}^{2}",
+          "Variables": {
+            "m_{1}": "Mass of the first body",
+            "V_{1i}": "Initial speed of the first body",
+            "m_{2}": "Mass of the second body",
+            "V_{2i}": "Initial speed of the second body",
+            "V_{1f}": "Final speed of the first body",
+            "V_{2f}": "Final speed of the second body"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Relative Velocity in Elastic Collision",
+          "expression": "V_{1i} - V_{2i} = -(V_{1f} - V_{2f})",
+          "Variables": {
+            "V_{1i}": "Initial velocity of the first mass",
+            "V_{2i}": "Initial velocity of the second mass",
+            "V_{1f}": "Final velocity of the first mass",
+            "V_{2f}": "Final velocity of the second mass"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Velocity for Perfectly Inelastic Collision",
+          "expression": "\\begin{aligned}&m_{1}V_{1i} + m_{2}V_{2i} = (m_{1} + m_{2})V\\,, \\\\ &V = \\frac{m_{1}V_{1i} + m_{2}V_{2i}}{m_{1} + m_{2}}\\end{aligned}",
+          "Variables": {
+            "m_{1}": "Mass of the first object",
+            "m_{2}": "Mass of the second object",
+            "V_{1i}": "Initial velocity of the first object",
+            "V_{2i}": "Initial velocity of the second object",
+            "V": "Common final velocity of the masses after collision"
+          },
+          "siunit": "m/s",
+          "specialcases": [
+            "Colliding objects stick together after collision"
+          ]
+        },
+        {
+          "name": "Velocity of the Bullet in a Ballistic Pendulum",
+          "expression": "V = \\left(\\frac{m_{1} + m_{2}}{m_{1}}\\right)\\sqrt{2gh}",
+          "Variables": {
+            "V": "Velocity of the bullet before impact",
+            "m_{1}": "Mass of the bullet",
+            "m_{2}": "Mass of the block",
+            "g": "Acceleration due to gravity, g = 9.8 m/s^2",
+            "h": "Height of swing"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "X-coordinate of the center of mass",
+          "expression": "x_{cm} = \\frac{m_{1}x_{1} + m_{2}x_{2} + m_{3}x_{3} + ... + m_{n}x_{n}}{m_{1} + m_{2} + m_{3} + ... + m_{n}}",
+          "Variables": {
+            "x_{cm}": "X-coordinate of the center of mass",
+            "m_{1}, m_{2}, m_{3}, ..., m_{n}": "Masses of individual particles",
+            "x_{1}, x_{2}, x_{3}, ..., x_{n}": "X-coordinates of individual particles"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Y-coordinate of the center of mass",
+          "expression": "y_{cm} = \\frac{m_{1}y_{1} + m_{2}y_{2} + m_{3}y_{3} + ... + m_{n}y_{n}}{m_{1} + m_{2} + m_{3} + ... + m_{n}}",
+          "Variables": {
+            "y_{cm}": "Y-coordinate of the center of mass",
+            "m_{1}, m_{2}, m_{3}, ..., m_{n}": "Masses of individual particles",
+            "y_{1}, y_{2}, y_{3}, ..., y_{n}": "Y-coordinates of individual particles"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "X-component of the velocity of the center of mass",
+          "expression": "(V_{cm})_x = \\frac{m_{1}V_{x1} + m_{2}V_{x2} + m_{3}V_{x3} + ... + m_{n}V_{xn}}{m_{1} + m_{2} + m_{3} + ... + m_{n}}",
+          "Variables": {
+            "(V_{cm})_x": "X-component of the velocity of the center of mass",
+            "m_{1}, m_{2}, m_{3}, ..., m_{n}": "Masses of individual particles",
+            "V_{x1}, V_{x2}, V_{x3}, ..., V_{xn}": "X-components of the velocities of individual particles"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Y-component of the velocity of the center of mass",
+          "expression": "(V_{cm})_y = \\frac{m_{1}V_{y1} + m_{2}V_{y2} + m_{3}V_{y3} + ... + m_{n}V_{yn}}{m_{1} + m_{2} + m_{3} + ... + m_{n}}",
+          "Variables": {
+            "(V_{cm})_y": "Y-component of the velocity of the center of mass",
+            "m_{1}, m_{2}, m_{3}, ..., m_{n}": "Masses of individual particles",
+            "V_{y1}, V_{y2}, V_{y3}, ..., V_{yn}": "Y-components of the velocities of individual particles"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Velocity of the center of mass",
+          "expression": "\\vec{V}_{cm} = \\frac{m_{1}\\vec{V}_{1} + m_{2}\\vec{V}_{2} + m_{3}\\vec{V}_{3} + ... + m_{n}\\vec{V}_{n}}{m_{1} + m_{2} + m_{3} + ... + m_{n}}",
+          "Variables": {
+            "\\vec{V}_{cm}": "Velocity vector of the center of mass",
+            "m_{1}, m_{2}, m_{3}, ..., m_{n}": "Masses of individual particles",
+            "\\vec{V}_{1}, \\vec{V}_{2}, \\vec{V}_{3}, ..., \\vec{V}_{n}": "Velocity vectors of individual particles"
+          },
+          "siunit": "m/s"
+        },
+        {
+          "name": "Total mass and linear momentum of a system of particles",
+          "expression": "\\vec{P}_{cm} = M\\vec{V}_{cm} = m_{1}\\vec{V}_{1} + m_{2}\\vec{V}_{2} + m_{3}\\vec{V}_{3} + ... + m_{n}\\vec{V}_{n}",
+          "Variables": {
+            "\\vec{P}_{cm}": "Linear momentum of the system of particles",
+            "M": "Total mass of the system",
+            "\\vec{V}_{cm}": "Velocity of the center of mass",
+            "m_{1}, m_{2}, m_{3}, ..., m_{n}": "Masses of individual particles",
+            "\\vec{V}_{1}, \\vec{V}_{2}, \\vec{V}_{3}, ..., \\vec{V}_{n}": "Velocities of individual particles"
+          },
+          "siunit": "kg\\cdot m/s"
+        },
+        {
+          "name": "Conservation of momentum for a rocket-exhaust gas system",
+          "expression": "\\begin{aligned}&\\Delta\\vec{P}_{rocket} + \\Delta\\vec{P}_{gas} = 0\\,; \\\\ &\\Delta\\vec{P}_{rocket} = -\\Delta\\vec{P}_{gas}\\end{aligned}",
+          "Variables": {
+            "\\Delta\\vec{P}_{rocket}": "Change in the momentum of the rocket",
+            "\\Delta\\vec{P}_{gas}": "Change in the momentum of the exhaust gas"
+          },
+          "siunit": "kg\\cdot m/s",
+          "specialcases": [
+            "Applied in outer space where external friction is negligible and the rocket-exhaust gas system is an isolated system."
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Heat Conduction and Calorimetry",
+      "formulas": [
+        {
+          "name": "Heat capacity",
+          "expression": "C = \\frac{Q}{\\Delta T}",
+          "Variables": {
+            "C": "Heat capacity of the object",
+            "Q": "Heat transferred to the object",
+            "\\Delta T": "Change in temperature of the object"
+          },
+          "siunit": "J/K"
+        },
+        {
+          "name": "Specific heat capacity",
+          "expression": "c = \\frac{C}{m} = \\frac{Q}{m\\Delta T}",
+          "Variables": {
+            "c": "Specific heat capacity",
+            "C": "Heat capacity",
+            "m": "Mass",
+            "Q": "Heat absorbed or released",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "J/kg\\cdot K"
+        },
+        {
+          "name": "Heat energy transferred",
+          "expression": "Q = cm\\Delta T",
+          "Variables": {
+            "Q": "Amount of heat absorbed or transferred",
+            "c": "Specific heat capacity",
+            "m": "Mass",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Linear thermal expansion",
+          "expression": "\\Delta L = L - L_0 = L_0 \\alpha \\Delta T",
+          "Variables": {
+            "\\Delta L": "Change in length",
+            "L": "Final length",
+            "L_0": "Original length",
+            "\\alpha": "Linear coefficient of thermal expansion",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "m",
+          "specialcases": [
+            "Applies when the change in temperature (\\Delta T) is not too large"
+          ]
+        },
+        {
+          "name": "Change in temperature",
+          "expression": "\\Delta T = T - T_0",
+          "Variables": {
+            "\\Delta T": "Change in temperature",
+            "T": "Final temperature",
+            "T_0": "Initial temperature"
+          },
+          "siunit": "K"
+        },
+        {
+          "name": "Area thermal expansion",
+          "expression": "\\Delta A = A_0 \\beta \\Delta T",
+          "Variables": {
+            "\\Delta A": "Change in area",
+            "A_0": "Initial surface area",
+            "\\beta": "Coefficient of surface (area) expansion",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "m^2",
+          "specialcases": [
+            "Applies for a small change in temperature (\\Delta T)"
+          ]
+        },
+        {
+          "name": "Final surface area",
+          "expression": "A = A_0(1 + 2\\alpha \\Delta T)",
+          "Variables": {
+            "A": "Final surface area",
+            "A_0": "Initial surface area",
+            "\\alpha": "Linear coefficient of thermal expansion",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "m^2",
+          "specialcases": [
+            "Derived by ignoring the higher-order term containing \\alpha^2 (\\sim 10^{-10})"
+          ]
+        },
+        {
+          "name": "Relationship between area and linear expansion coefficients",
+          "expression": "\\beta = 2\\alpha",
+          "Variables": {
+            "\\beta": "Coefficient of surface (area) expansion",
+            "\\alpha": "Linear coefficient of thermal expansion"
+          },
+          "siunit": "K^{-1}"
+        },
+        {
+          "name": "Volume thermal expansion",
+          "expression": "\\Delta V = \\gamma V_0 \\Delta T",
+          "Variables": {
+            "\\Delta V": "Change in volume",
+            "\\gamma": "Coefficient of volume expansion",
+            "V_0": "Initial volume",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "m^3",
+          "specialcases": [
+            "Applies for a small temperature change (\\Delta T)",
+            "Water is an exception between 0 °C and 4 °C, where its volume decreases as temperature increases"
+          ]
+        },
+        {
+          "name": "Final volume",
+          "expression": "V = V_0(1 + \\gamma \\Delta T) = V_0(1 + 3\\alpha \\Delta T)",
+          "Variables": {
+            "V": "Final volume",
+            "V_0": "Initial volume",
+            "\\gamma": "Coefficient of volume expansion",
+            "\\alpha": "Linear coefficient of thermal expansion",
+            "\\Delta T": "Change in temperature"
+          },
+          "siunit": "m^3"
+        },
+        {
+          "name": "Relationship between volume, area, and linear expansion coefficients",
+          "expression": "\\gamma = 2\\beta = 3\\alpha",
+          "Variables": {
+            "\\gamma": "Coefficient of volume expansion",
+            "\\beta": "Coefficient of surface (area) expansion",
+            "\\alpha": "Linear coefficient of thermal expansion"
+          },
+          "siunit": "K^{-1}"
+        },
+        {
+          "name": "Volume of overflowed liquid",
+          "expression": "V_{ov} = V_l - V_{cy} = V_0 \\Delta T (\\gamma_l - 3\\alpha_{Al})",
+          "Variables": {
+            "V_{ov}": "Volume of overflowed liquid",
+            "V_l": "Final volume of the liquid",
+            "V_{cy}": "Final volume of the cylindrical container",
+            "V_0": "Initial volume",
+            "\\Delta T": "Change in temperature",
+            "\\gamma_l": "Coefficient of volume expansion of the liquid",
+            "\\alpha_{Al}": "Coefficient of linear expansion of the aluminum container"
+          },
+          "siunit": "m^3"
+        },
+        {
+          "name": "Real and apparent coefficients of cubic expansion",
+          "expression": "\\gamma_r = \\gamma_a + \\gamma_c",
+          "Variables": {
+            "\\gamma_r": "Real coefficient of volume expansion of the liquid",
+            "\\gamma_a": "Apparent coefficient of volume expansion of the liquid",
+            "\\gamma_c": "Coefficient of cubic expansion of the container"
+          },
+          "siunit": "K^{-1}"
+        },
+        {
+          "name": "Latent heat",
+          "expression": "Q = mL",
+          "Variables": {
+            "Q": "Amount of heat energy absorbed or released during a phase change",
+            "m": "Mass of the substance",
+            "L": "Latent heat of the substance (L = L_f for heat of fusion, L = L_v for heat of vaporization)"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Occurs at constant temperature at a given pressure.",
+            "Fusion (melting) and solidification (freezing) have equal magnitude of latent heat but opposite signs."
+          ]
+        },
+        {
+          "name": "Sensible heat absorbed or released during temperature change",
+          "expression": "Q = mc\\Delta T = mc(T_f - T_i)",
+          "Variables": {
+            "Q": "Heat energy absorbed or released",
+            "m": "Mass of the substance",
+            "c": "Specific heat capacity of the substance",
+            "\\Delta T": "Change in temperature",
+            "T_f": "Final temperature",
+            "T_i": "Initial temperature"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Principle of calorimetry (Heat exchange in an isolated system)",
+          "expression": "\\begin{aligned}&Q_{gain} = Q_{lost}\\,; \\\\ &Q_w = -Q_s\\,; \\\\ &m_w c_w (T_f - T_c) = -m_s c_s (T_f - T_h)\\end{aligned}",
+          "Variables": {
+            "Q_{gain}": "Heat energy gained by the cold body",
+            "Q_{lost}": "Heat energy lost by the hot body",
+            "Q_w": "Heat gained by water",
+            "Q_s": "Heat lost by the solid sample",
+            "m_w": "Mass of water",
+            "c_w": "Specific heat capacity of water",
+            "m_s": "Mass of the solid sample",
+            "c_s": "Specific heat capacity of the solid sample",
+            "T_f": "Final equilibrium temperature of the system",
+            "T_c": "Initial temperature of the cold body (water)",
+            "T_h": "Initial temperature of the hot body (solid sample)"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Applies to an isolated system with no heat lost to the surroundings."
+          ]
+        },
+        {
+          "name": "Electrical energy supplied by a heater",
+          "expression": "E = Pt",
+          "Variables": {
+            "E": "Electrical heat energy supplied",
+            "P": "Power rating of the electrical heater",
+            "t": "Time for which the heater is switched on"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Specific heat capacity by electrical heating method",
+          "expression": "Pt = m_s c_s \\Delta T",
+          "Variables": {
+            "P": "Power rating of the electrical heater",
+            "t": "Time for which the heater is switched on",
+            "m_s": "Mass of the solid sample",
+            "c_s": "Specific heat capacity of the solid sample",
+            "\\Delta T": "Change in temperature of the solid sample"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Assumes only the solid object gains heat, ignoring heat supplied to the thermometer and heat lost to the surroundings.",
+            "Assumes the electrical heater is 100% efficient."
+          ]
+        },
+        {
+          "name": "Electrical heating to determine the specific heat capacity of a liquid",
+          "expression": "\\begin{aligned}&Pt = m_{1}c_{1}\\Delta T + m_{c}c_{c}\\Delta T\\,; \\\\ &c_{1} = \\frac{Pt}{m_{1}\\Delta T} - \\frac{m_{c}c_{c}}{m_{1}}\\end{aligned}",
+          "Variables": {
+            "P": "Power of the electrical heater",
+            "t": "Time for which the heater runs",
+            "m_{1}": "Mass of the liquid",
+            "c_{1}": "Specific heat capacity of the liquid",
+            "\\Delta T": "Change in temperature",
+            "m_{c}": "Mass of the calorimeter",
+            "c_{c}": "Specific heat capacity of the calorimeter"
+          },
+          "siunit": "J/(kg\\cdot K)"
+        },
+        {
+          "name": "Heat exchange in mixture method",
+          "expression": "-Q_{s} = Q_{w} + Q_{c}",
+          "Variables": {
+            "Q_{s}": "Heat lost by the hot solid object",
+            "Q_{w}": "Heat gained by the cold water",
+            "Q_{c}": "Heat gained by the calorimeter and stirrer"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Heat lost by a hot solid",
+          "expression": "-Q = -m_{s}c_{s}(T_{f} - T_{h}) = m_{s}c_{s}(T_{h} - T_{f})",
+          "Variables": {
+            "Q": "Heat energy transferred from the solid",
+            "m_{s}": "Mass of the solid",
+            "c_{s}": "Specific heat capacity of the solid",
+            "T_{f}": "Final temperature of the mixture",
+            "T_{h}": "Initial temperature of the hot solid"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Heat gained by cold water",
+          "expression": "Q_{w} = m_{w}c_{w}(T_{f} - T_{c})",
+          "Variables": {
+            "Q_{w}": "Heat gained by the cold water",
+            "m_{w}": "Mass of the cold water",
+            "c_{w}": "Specific heat capacity of water",
+            "T_{f}": "Final temperature of the mixture",
+            "T_{c}": "Initial temperature of the cold water and calorimeter"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Heat gained by the calorimeter",
+          "expression": "Q_{c} = m_{c}c_{c}(T_{f} - T_{c})",
+          "Variables": {
+            "Q_{c}": "Heat gained by the calorimeter",
+            "m_{c}": "Mass of the calorimeter",
+            "c_{c}": "Specific heat capacity of the calorimeter",
+            "T_{f}": "Final temperature of the mixture",
+            "T_{c}": "Initial temperature of the cold water and calorimeter"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Specific heat capacity of a solid using the mixture method",
+          "expression": "m_{s}c_{s}(T_{h} - T_{f}) = m_{w}c_{w}(T_{f} - T_{c}) + m_{c}c_{c}(T_{f} - T_{c})",
+          "Variables": {
+            "m_{s}": "Mass of the solid",
+            "c_{s}": "Specific heat capacity of the solid",
+            "T_{h}": "Initial temperature of the hot solid",
+            "T_{f}": "Final equilibrium temperature of the mixture",
+            "m_{w}": "Mass of the cold water",
+            "c_{w}": "Specific heat capacity of water",
+            "T_{c}": "Initial temperature of the cold water and calorimeter",
+            "m_{c}": "Mass of the calorimeter",
+            "c_{c}": "Specific heat capacity of the calorimeter"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Measurement of specific latent heat of fusion of ice using mixture method (starting at 0 °C)",
+          "expression": "m_{i}L_{i} + m_{i}c_{i}(T_{f} - T_{0i}) = m_{hw}c_{w}(T_{0w} - T_{f}) + m_{c}c_{c}(T_{0w} - T_{f})",
+          "Variables": {
+            "m_{i}": "Mass of ice added",
+            "L_{i}": "Specific latent heat of fusion of ice",
+            "c_{i}": "Specific heat capacity of ice",
+            "T_{f}": "Final temperature of the mixture",
+            "T_{0i}": "Initial temperature of ice",
+            "m_{hw}": "Mass of the warm water",
+            "c_{w}": "Specific heat capacity of water",
+            "T_{0w}": "Initial temperature of the warm water and calorimeter",
+            "m_{c}": "Mass of the calorimeter",
+            "c_{c}": "Specific heat capacity of the calorimeter"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Measurement of specific latent heat of fusion of ice using mixture method (starting below 0 °C)",
+          "expression": "m_{i}L_{i} + m_{i}c_{i}(0^{\\circ}\\text{C} - T_{0i}) + m_{i}c_{w}(T_{f} - 0^{\\circ}\\text{C}) = m_{hw}c_{w}(T_{0w} - T_{f}) + m_{c}c_{c}(T_{0w} - T_{f})",
+          "Variables": {
+            "m_{i}": "Mass of ice added",
+            "L_{i}": "Specific latent heat of fusion of ice",
+            "c_{i}": "Specific heat capacity of ice",
+            "T_{0i}": "Initial temperature of ice below 0 °C",
+            "c_{w}": "Specific heat capacity of water",
+            "T_{f}": "Final temperature of the mixture",
+            "m_{hw}": "Mass of the warm water",
+            "T_{0w}": "Initial temperature of the warm water and calorimeter",
+            "m_{c}": "Mass of the calorimeter",
+            "c_{c}": "Specific heat capacity of the calorimeter"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Used when the initial temperature of the ice is below 0 °C (warming the ice to 0 °C, melting it, and then warming the melted water to the final temperature)."
+          ]
+        },
+        {
+          "name": "Measurement of specific latent heat of vaporisation of steam",
+          "expression": "m_{s}L_{v} + m_{s}c_{w}\\Delta T_{s} = m_{c}c_{c}\\Delta T_{c} + m_{w}c_{w}\\Delta T_{c}",
+          "Variables": {
+            "m_{s}": "Mass of steam",
+            "L_{v}": "Specific latent heat of vaporisation of water",
+            "c_{w}": "Specific heat capacity of water",
+            "\\Delta T_{s}": "Fall in temperature of condensed steam, \\Delta T_{s} = T - T_{s}",
+            "m_{c}": "Mass of the calorimeter",
+            "c_{c}": "Specific heat capacity of the calorimeter",
+            "\\Delta T_{c}": "Rise in temperature of the calorimeter and cold water, \\Delta T_{c} = T - T_{c}",
+            "m_{w}": "Mass of the cold water"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Applies when steam at T_{s} = 100 °C is bubbled into cold water at initial temperature T_{c} inside an insulated container, reaching final temperature T."
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Electrostatics and Electric Circuit",
+      "formulas": [
+        {
+          "name": "Quantization of electric charge",
+          "expression": "q = \\pm ne",
+          "Variables": {
+            "q": "Total electric charge",
+            "n": "Positive integer representing the number of elementary charges (n = 1, 2, 3, ...)",
+            "e": "Elementary charge, e = 1.6 \\times 10^{-19}\\text{ C}"
+          },
+          "siunit": "C"
+        },
+        {
+          "name": "Coulomb's law",
+          "expression": "F = k\\frac{|q_1||q_2|}{r^2}",
+          "Variables": {
+            "F": "Magnitude of the electrostatic force between two point charges",
+            "k": "Electrostatic or Coulomb constant,     k = \\frac{1}{4\\pi\\epsilon_0} = 9.0 \\times 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+            "q_1": "Charge on the first particle",
+            "q_2": "Charge on the second particle",
+            "r": "Distance between the two point charges",
+            "\\epsilon_0": "Permittivity of free space, \\epsilon_0 = 8.85 \\times 10^{-12}\\text{ C}^2/\\text{N}\\cdot\\text{m}^2"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Superposition principle for electrostatic force",
+          "expression": "\\vec{F}_{net} = \\vec{F}_{12} + \\vec{F}_{13} + \\vec{F}_{14} + \\dots + \\vec{F}_{1n}",
+          "Variables": {
+            "\\vec{F}_{net}": "Net (resultant) electrostatic force acting on charge q_1",
+            "\\vec{F}_{12}": "Electrostatic force exerted by charge q_2 on charge q_1",
+            "\\vec{F}_{13}": "Electrostatic force exerted by charge q_3 on charge q_1",
+            "\\vec{F}_{14}": "Electrostatic force exerted by charge q_4 on charge q_1",
+            "\\vec{F}_{1n}": "Electrostatic force exerted by charge q_n on charge q_1"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Electric field strength",
+          "expression": "\\vec{E} = \\frac{\\vec{F}}{q}",
+          "Variables": {
+            "\\vec{E}": "Electric field strength (or electric field intensity)",
+            "\\vec{F}": "Electric force acting on the test charge",
+            "q": "Stationary positive test charge"
+          },
+          "siunit": "N/C"
+        },
+        {
+          "name": "Coulomb's law for point charges in vacuum (no air)",
+          "expression": "F = k\\frac{q|Q|}{r^{2}}",
+          "Variables": {
+            "F": "Magnitude of the electric force between two charges",
+            "k": "Coulomb constant, k = 9.0 \\times 10^{9} \\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+            "q": "Test charge",
+            "Q": "Source charge",
+            "r": "Distance between the charges"
+          },
+          "siunit": "N"
+        },
+        {
+          "name": "Electric field of a point charge",
+          "expression": "E = \\frac{F}{q} = k\\frac{Q}{r^{2}}",
+          "Variables": {
+            "E": "Magnitude of the electric field strength due to a point charge",
+            "F": "Magnitude of the electric force",
+            "q": "Test charge",
+            "k": "Coulomb constant, k = 9.0 \\times 10^{9} \\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+            "Q": "Source point charge",
+            "r": "Distance from the source charge Q to the point of interest"
+          },
+          "siunit": "N/C"
+        },
+        {
+          "name": "Net electric field for multiple point charges",
+          "expression": "\\vec{E}_{net} = \\vec{E}_{1} + \\vec{E}_{2} + \\vec{E}_{3} + ... + \\vec{E}_{n}",
+          "Variables": {
+            "\\vec{E}_{net}": "Net electric field vector at a given point",
+            "\\vec{E}_{1}, \\vec{E}_{2}, \\vec{E}_{3}, ..., \\vec{E}_{n}": "Electric field vectors of the individual point charges"
+          },
+          "siunit": "N/C"
+        },
+        {
+          "name": "Electric flux (surface perpendicular to field)",
+          "expression": "\\phi = EA",
+          "Variables": {
+            "\\phi": "Electric flux",
+            "E": "Magnitude of the electric field",
+            "A": "Surface area perpendicular to the electric field"
+          },
+          "siunit": "N\\cdot m^2/C",
+          "specialcases": [
+            "Applies when the surface is perpendicular to the electric field."
+          ]
+        },
+        {
+          "name": "Electric flux (general)",
+          "expression": "\\begin{aligned}&\\phi = EA \\cos \\theta\\,; \\\\ &\\phi = \\vec{E} \\cdot \\vec{A}\\end{aligned}",
+          "Variables": {
+            "\\phi": "Electric flux",
+            "E": "Magnitude of the electric field",
+            "A": "Magnitude of the surface area",
+            "\\theta": "Angle between the electric field vector and the area vector (normal to the surface)",
+            "\\vec{E}": "Electric field vector",
+            "\\vec{A}": "Area vector normal to the surface"
+          },
+          "siunit": "N\\cdot m^2/C",
+          "specialcases": [
+            "If the electric field vectors are tangent to the surface at all points (do not penetrate the surface), the electric flux is zero."
+          ]
+        },
+        {
+          "name": "Work done moving a charge between two points",
+          "expression": "W = q(V_{B} - V_{A}) = q\\left(k\\frac{Q}{r_{B}} - k\\frac{Q}{r_{A}}\\right) = kqQ\\left(\\frac{1}{r_{B}} - \\frac{1}{r_{A}}\\right)",
+          "Variables": {
+            "W": "Work done by an external force",
+            "q": "Test charge moved",
+            "V_{B}": "Electric potential at point B",
+            "V_{A}": "Electric potential at point A",
+            "k": "Coulomb constant, k = 9.0 \\times 10^{9} \\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+            "Q": "Source charge",
+            "r_{B}": "Distance of point B from the source charge Q",
+            "r_{A}": "Distance of point A from the source charge Q"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Electric potential energy of a point charge",
+          "expression": "U = k\\frac{qQ}{r}",
+          "Variables": {
+            "U": "Electric potential energy of the test charge",
+            "k": "Coulomb constant, k = 9.0 \\times 10^{9} \\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+            "q": "Test charge",
+            "Q": "Source charge",
+            "r": "Distance between the test charge q and source charge Q"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Derived taking the reference point A at infinity (zero potential energy at infinity)."
+          ]
+        },
+        {
+          "name": "Electric potential",
+          "expression": "V = \\frac{W_{\\infty \\rightarrow r}}{q} = \\frac{\\Delta U}{q}",
+          "Variables": {
+            "V": "Electric potential at a point",
+            "W_{\\infty \\rightarrow r}": "Work done per positive charge in carrying it from infinity to that point",
+            "q": "Positive test charge",
+            "\\Delta U": "Change in electric potential energy of the test charge"
+          },
+          "siunit": "V"
+        },
+        {
+          "name": "Electric potential due to a single point charge",
+          "expression": "V = \\frac{W}{q} = k\\frac{Q}{r}",
+          "Variables": {
+            "V": "Electric potential at distance r from a source charge",
+            "W": "Work done to move a positive test charge from infinity to the position",
+            "q": "Positive test charge",
+            "k": "Coulomb constant, k = 9.0 \\times 10^{9} \\text{ N}\\cdot\\text{m}^2/\\text{C}^2",
+            "Q": "Source charge",
+            "r": "Distance from the source charge Q"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "Zero of electric potential is taken at infinity."
+          ]
+        },
+        {
+          "name": "Electrical potential difference",
+          "expression": "V = \\frac{W}{q}",
+          "Variables": {
+            "V": "Electric potential difference between two points",
+            "W": "Work required to move a unit positive test charge between the two points",
+            "q": "Charge moved"
+          },
+          "siunit": "V"
+        },
+        {
+          "name": "Potential difference in a uniform electric field",
+          "expression": "V = Ed",
+          "Variables": {
+            "V": "Electric potential difference",
+            "E": "Electric field strength",
+            "d": "Distance between the plates"
+          },
+          "siunit": "V"
+        },
+        {
+          "name": "Electric field unit conversion",
+          "expression": "1\\text{ N/C} = 1\\text{ V/m}",
+          "Variables": {
+            "\\text{N/C}": "Newtons per coulomb",
+            "\\text{V/m}": "Volt per meter"
+          },
+          "siunit": "V/m"
+        },
+        {
+          "name": "Electric potential due to a system of point charges",
+          "expression": "V = V_{1} + V_{2} + \\dots + V_{n} = k\\frac{Q_{1}}{r_{1}} + k\\frac{Q_{2}}{r_{2}} + \\dots + k\\frac{Q_{n}}{r_{n}} = k\\left[\\frac{q_{1}}{r_{1}} + \\frac{q_{2}}{r_{2}} + \\dots + \\frac{q_{n}}{r_{n}}\\right] = k\\sum_{i=1}^{n}\\frac{q_{i}}{r_{i}}",
+          "Variables": {
+            "V": "Total electric potential at point P",
+            "V_{1}, V_{2}, \\dots, V_{n}": "Electric potentials due to individual charges",
+            "k": "Coulomb constant, k = 9 \\times 10^{9} N\\cdot m^{2}/C^{2}",
+            "Q_{1}, Q_{2}, \\dots, Q_{n}": "Individual point charges",
+            "q_{1}, q_{2}, \\dots, q_{n}": "Individual point charges",
+            "q_{i}": "Charge of the i-th particle",
+            "r_{1}, r_{2}, \\dots, r_{n}": "Distances from individual charges to point P",
+            "r_{i}": "Distance from the i-th charge to point P"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "The sum is an algebraic sum, not a vector sum; the signs of the charges must be included in the calculation."
+          ]
+        },
+        {
+          "name": "Work done moving a charge in a uniform electric field",
+          "expression": "W = \\vec{F}\\cdot\\vec{S} = Fs\\cos\\theta = qEs\\cos\\theta",
+          "Variables": {
+            "W": "Work done",
+            "\\vec{F}": "Electric force vector",
+            "\\vec{S}": "Displacement vector",
+            "F": "Magnitude of electric force",
+            "s": "Magnitude of displacement",
+            "q": "Charge",
+            "E": "Electric field strength",
+            "\\theta": "Angle between the electric field lines and the direction of displacement"
+          },
+          "siunit": "J",
+          "specialcases": [
+            "Along an equipotential line, W = 0, so \\theta = \\cos^{-1}(0) = 90^{\\circ} (equipotential lines are always perpendicular to electric field lines)."
+          ]
+        },
+        {
+          "name": "Electric Current",
+          "expression": "I = \\frac{\\Delta q}{\\Delta t}",
+          "Variables": {
+            "I": "Electric current",
+            "\\Delta q": "Net charge flowing through a cross-sectional area",
+            "\\Delta t": "Time interval"
+          },
+          "siunit": "A"
+        },
+        {
+          "name": "Current Density",
+          "expression": "J = \\frac{I}{A}",
+          "Variables": {
+            "J": "Magnitude of electric current density",
+            "I": "Electric current",
+            "A": "Cross-sectional area"
+          },
+          "siunit": "A/m^2"
+        },
+        {
+          "name": "Microscopic Ohm's Law (Current Density and Electric Field)",
+          "expression": "J = \\sigma E = \\frac{E}{\\rho}",
+          "Variables": {
+            "J": "Current density",
+            "\\sigma": "Conductivity of the conductor",
+            "E": "Electric field",
+            "\\rho": "Resistivity of the conductor"
+          },
+          "siunit": "A/m^2"
+        },
+        {
+          "name": "Drift Distance",
+          "expression": "d = V \\Delta t",
+          "Variables": {
+            "d": "Distance moved by an electron along the wire",
+            "V": "Drift velocity of the electron",
+            "\\Delta t": "Time interval"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Electric Current in Terms of Drift Velocity",
+          "expression": "I = \\frac{Q}{\\Delta t} = nAVe",
+          "Variables": {
+            "I": "Electric current",
+            "Q": "Total charge on the volume of electrons",
+            "\\Delta t": "Time interval",
+            "n": "Number of electrons per unit volume of wire",
+            "A": "Cross-sectional area",
+            "V": "Drift velocity of electrons",
+            "e": "Charge of one electron"
+          },
+          "siunit": "A"
+        },
+        {
+          "name": "Current Density in Terms of Drift Velocity",
+          "expression": "J = \\frac{I}{A} = nV_d e",
+          "Variables": {
+            "J": "Current density",
+            "I": "Electric current",
+            "A": "Cross-sectional area",
+            "n": "Number of electrons per unit volume of wire",
+            "V_d": "Drift velocity of electrons",
+            "e": "Charge of one electron"
+          },
+          "siunit": "A/m^2"
+        },
+        {
+          "name": "Ohm's Law",
+          "expression": "R = \\frac{V}{I}",
+          "Variables": {
+            "R": "Resistance of the conductor",
+            "V": "Potential difference across the conductor",
+            "I": "Electric current passing through the conductor"
+          },
+          "siunit": "\\Omega",
+          "specialcases": [
+            "Valid only for ohmic conductors (such as metal wires and resistors) when physical conditions, such as temperature, remain constant."
+          ]
+        },
+        {
+          "name": "Current in a Series Circuit",
+          "expression": "I = I_1 = I_2 = I_3...",
+          "Variables": {
+            "I": "Total current in the circuit",
+            "I_1": "Current through the first resistor",
+            "I_2": "Current through the second resistor",
+            "I_3": "Current through the third resistor"
+          },
+          "siunit": "A",
+          "specialcases": [
+            "Applies to components connected in series where there is only a single path for electron flow."
+          ]
+        },
+        {
+          "name": "Total Potential Difference in a Series Circuit",
+          "expression": "V = V_1 + V_2 + V_3...",
+          "Variables": {
+            "V": "Total potential difference across all resistors",
+            "V_1": "Potential difference across the first resistor",
+            "V_2": "Potential difference across the second resistor",
+            "V_3": "Potential difference across the third resistor",
+            "I": "Total current in the series circuit",
+            "R_1": "Resistance of the first resistor",
+            "R_2": "Resistance of the second resistor",
+            "R_3": "Resistance of the third resistor"
+          },
+          "siunit": "V"
+        },
+        {
+          "name": "Equivalent Resistance in Series",
+          "expression": "R_{eq} = R_1 + R_2 + R_3...",
+          "Variables": {
+            "R_{eq}": "Equivalent(total) resistance of resistors connected in series",
+            "R_1": "Resistance of the first resistor",
+            "R_2": "Resistance of the second resistor",
+            "R_3": "Resistance of the third resistor"
+          },
+          "siunit": "Ω"
+        },
+        {
+          "name": "Potential Difference in a Parallel Circuit",
+          "expression": "V = V_1 = V_2 = V_3...",
+          "Variables": {
+            "V": "Total potential difference across the parallel combination",
+            "V_1": "Potential difference across the first resistor",
+            "V_2": "Potential difference across the second resistor",
+            "V_3": "Potential difference across the third resistor"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "Applies to a purely parallel circuit where all components are connected between the same set of electrically common points."
+          ]
+        },
+        {
+          "name": "Total Current in a Parallel Circuit",
+          "expression": "I = I_1 + I_2 + I_3...",
+          "Variables": {
+            "I": "Total current entering or leaving the parallel combination",
+            "I_1": "Current through the first resistor",
+            "I_2": "Current through the second resistor",
+            "I_3": "Current through the third resistor"
+          },
+          "siunit": "A"
+        },
+        {
+          "name": "Equivalent Resistance in Parallel",
+          "expression": "\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3}...",
+          "Variables": {
+            "R_{eq}": "Equivalent(total) resistance of the parallel combination",
+            "R_1": "Resistance of the first resistor",
+            "R_2": "Resistance of the second resistor",
+            "R_3": "Resistance of the third resistor"
+          },
+          "siunit": "Ω"
+        },
+        {
+          "name": "Shunt resistance for converting a galvanometer into an ammeter",
+          "expression": "\\begin{aligned}&V_{g} = V_{sh} ; \\\\ &(I - I_{g})R_{sh} = I_{g}R_{g} ; \\\\ &R_{sh} = \\left(\\frac{I_{g}}{I - I_{g}}\\right)R_{g}\\end{aligned}",
+          "Variables": {
+            "V_{g}": "Potential difference across the galvanometer",
+            "V_{sh}": "Potential difference across the shunt resistor",
+            "I": "Total current to be measured by the ammeter",
+            "I_{g}": "Current for full-scale deflection in the galvanometer",
+            "R_{sh}": "Shunt resistance connected in parallel",
+            "R_{g}": "Resistance of the galvanometer"
+          },
+          "siunit": "\\Omega"
+        },
+        {
+          "name": "Multiplier resistance for converting a galvanometer into a voltmeter",
+          "expression": "\\begin{aligned}&V = I_{g}R_{M} + I_{g}R_{g} = I_{g}(R_{M} + R_{g}) ; \\\\ &R_{M} + R_{g} = \\frac{V}{I_{g}} ; \\\\ &R_{M} = \\frac{V}{I_{g}} - R_{g}\\end{aligned}",
+          "Variables": {
+            "V": "Potential difference to be measured by the voltmeter",
+            "I_{g}": "Current for full-scale deflection in the galvanometer",
+            "R_{M}": "Resistance of the multiplier connected in series",
+            "R_{g}": "Resistance of the galvanometer"
+          },
+          "siunit": "\\Omega"
+        },
+        {
+          "name": "Current through a potential divider",
+          "expression": "I = \\frac{V}{R_{T}} = \\frac{V}{R_{1} + R_{2}}",
+          "Variables": {
+            "I": "Current flowing through the series resistors",
+            "V": "Potential difference of the source",
+            "R_{T}": "Total resistance of the combination",
+            "R_{1}": "Resistance of the first resistor",
+            "R_{2}": "Resistance of the second resistor"
+          },
+          "siunit": "A"
+        },
+        {
+          "name": "Potential drop across resistors in a potential divider",
+          "expression": "\\begin{aligned}&V_{1} = IR_{1} = \\left(\\frac{R_{1}}{R_{1} + R_{2}}\\right)V ; \\\\ &V_{2} = IR_{2} = \\left(\\frac{R_{2}}{R_{1} + R_{2}}\\right)V\\end{aligned}",
+          "Variables": {
+            "V_{1}": "Potential drop across resistor R_{1}",
+            "V_{2}": "Potential drop across resistor R_{2}",
+            "I": "Current through the resistors",
+            "R_{1}": "Resistance of the first resistor",
+            "R_{2}": "Resistance of the second resistor",
+            "V": "Potential difference of the source"
+          },
+          "siunit": "V"
+        },
+        {
+          "name": "Unknown emf Using a Potentiometer",
+          "expression": "E_{X} = \\frac{AY}{AB} \\times E_{0}",
+          "Variables": {
+            "E_{X}": "Unknown electromotive force (emf) of the test cell",
+            "AY": "Balance length along the potentiometer wire from end A to the balance point Y",
+            "AB": "Total length of the potentiometer wire",
+            "E_{0}": "Electromotive force (emf) of the driver cell"
+          },
+          "siunit": "V"
+        },
+        {
+          "name": "Comparing the emf of Two Cells Using a Potentiometer",
+          "expression": "\\frac{E_{X}}{E_{Y}} = \\frac{AC}{AD}",
+          "Variables": {
+            "E_{X}": "Electromotive force (emf) of the first cell",
+            "E_{Y}": "Electromotive force (emf) of the second cell",
+            "AC": "Balance length along the potentiometer wire for the first cell",
+            "AD": "Balance length along the potentiometer wire for the second cell"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Balanced Wheatstone Bridge Condition",
+          "expression": "\\frac{R_{1}}{R_{2}} = \\frac{R_{3}}{R_{4}}",
+          "Variables": {
+            "R_{1}": "Resistance of the first resistor in the bridge",
+            "R_{2}": "Resistance of the second resistor in the bridge",
+            "R_{3}": "Resistance of the third resistor in the bridge",
+            "R_{4}": "Resistance of the fourth resistor in the bridge"
+          },
+          "siunit": "Dimensionless",
+          "specialcases": [
+            "Applies when the Wheatstone bridge is balanced, meaning no current flows through the galvanometer and the potential difference across its terminals is zero."
+          ]
+        },
+        {
+          "name": "Percentage Error",
+          "expression": "\\% \\text{ of error} = \\left| \\frac{\\text{Theoretical} - \\text{Experimental}}{\\text{Experimental}} \\right| \\times 100\\%",
+          "Variables": {
+            "\\text{Theoretical}": "Theoretical value of the resistance obtained using the balancing equation",
+            "\\text{Experimental}": "Experimental value of the resistance measured directly"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Electric Power",
+          "expression": "P = I^{2}R",
+          "Variables": {
+            "P": "Electric power consumed",
+            "I": "Electric current",
+            "R": "Electrical resistance"
+          },
+          "siunit": "W"
+        },
+        {
+          "name": "Kirchhoff's First Rule (Junction Rule)",
+          "expression": "I_{1} + I_{2} = I_{3} + I_{4}",
+          "Variables": {
+            "I_{1}": "First electric current entering the junction",
+            "I_{2}": "Second electric current entering the junction",
+            "I_{3}": "First electric current leaving the junction",
+            "I_{4}": "Second electric current leaving the junction"
+          },
+          "siunit": "A",
+          "specialcases": [
+            "At any junction in a circuit, the total current entering the junction equals the total current leaving the junction (based on the law of conservation of charge)."
+          ]
+        },
+        {
+          "name": "Capacitance",
+          "expression": "C = \\frac{Q}{V}",
+          "Variables": {
+            "C": "Capacitance of the capacitor",
+            "Q": "Charge stored on the capacitor",
+            "V": "Potential difference between the plates"
+          },
+          "siunit": "F"
+        },
+        {
+          "name": "Capacitance Unit Conversions",
+          "expression": "\\begin{aligned}&1\\ \\mu F = 10^{-6}\\ F ; \\\\ &1\\ nF = 10^{-9}\\ F ; \\\\ &1\\ pF = 10^{-12}\\ F\\end{aligned}",
+          "Variables": {
+            "\\mu F": "Microfarad",
+            "nF": "Nanofarad",
+            "pF": "Picofarad",
+            "F": "Farad"
+          },
+          "siunit": "F"
+        },
+        {
+          "name": "Surface Charge Density",
+          "expression": "\\sigma = \\frac{Q}{A}",
+          "Variables": {
+            "\\sigma": "Magnitude of surface charge density on each plate",
+            "Q": "Magnitude of charge stored on each plate",
+            "A": "Area of each of the facing plate surfaces"
+          },
+          "siunit": "C/m^2"
+        },
+        {
+          "name": "Electric Field Between Parallel Plates",
+          "expression": "E = \\frac{\\sigma}{\\epsilon_{0}} = \\frac{Q}{A\\epsilon_{0}}",
+          "Variables": {
+            "E": "Electric field between the plates",
+            "\\sigma": "Surface charge density",
+            "\\epsilon_{0}": "Permittivity of free space, \\epsilon_{0} = 8.85 \\times 10^{-12} C^2/N\\cdot m^2",
+            "Q": "Charge stored on the positive plate",
+            "A": "Area of each plate"
+          },
+          "siunit": "N/C",
+          "specialcases": [
+            "Applies when the space between the plates is filled with vacuum"
+          ]
+        },
+        {
+          "name": "Potential Difference Between Parallel Plates",
+          "expression": "V = Ed = \\frac{Qd}{A\\epsilon_{0}}",
+          "Variables": {
+            "V": "Potential difference between the plates",
+            "E": "Electric field between the plates",
+            "d": "Separation between the two plates",
+            "Q": "Charge stored on the positive plate",
+            "A": "Area of each plate",
+            "\\epsilon_{0}": "Permittivity of free space, \\epsilon_{0} = 8.85 \\times 10^{-12} C^2/N\\cdot m^2"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "Applies when the space between the plates is filled with vacuum"
+          ]
+        },
+        {
+          "name": "Capacitance of a Parallel-Plate Capacitor in Vacuum",
+          "expression": "C = \\frac{Q}{V} = \\epsilon_{0}\\frac{A}{d}",
+          "Variables": {
+            "C": "Capacitance of the parallel-plate capacitor",
+            "Q": "Charge stored on the positive plate",
+            "V": "Potential difference between the plates",
+            "\\epsilon_{0}": "Permittivity of free space, \\epsilon_{0} = 8.85 \\times 10^{-12} C^2/N\\cdot m^2",
+            "A": "Area of each facing plate surface",
+            "d": "Separation between the two plates"
+          },
+          "siunit": "F",
+          "specialcases": [
+            "Applies when the space between the plates is filled with vacuum"
+          ]
+        },
+        {
+          "name": "Capacitance of a Parallel-Plate Capacitor with a Dielectric",
+          "expression": "C = k\\epsilon_{0}\\frac{A}{d}",
+          "Variables": {
+            "C": "Capacitance of the parallel-plate capacitor with dielectric",
+            "k": "Dielectric constant of the material",
+            "\\epsilon_{0}": "Permittivity of free space, \\epsilon_{0} = 8.85 \\times 10^{-12} C^2/N\\cdot m^2",
+            "A": "Area of each facing plate surface",
+            "d": "Separation between the two plates"
+          },
+          "siunit": "F"
+        },
+        {
+          "name": "Dielectric Constant",
+          "expression": "k = \\frac{C}{C_{0}}",
+          "Variables": {
+            "k": "Dielectric constant (relative permittivity or specific inductive capacity)",
+            "C": "Capacitance of a capacitor filled with the dielectric material",
+            "C_{0}": "Capacitance of an identical capacitor in a vacuum without the dielectric material"
+          },
+          "siunit": "Dimensionless",
+          "specialcases": [
+            "k = 1 for vacuum",
+            "k > 1 for any other material"
+          ]
+        },
+        {
+          "name": "Potential difference across capacitors connected in parallel",
+          "expression": "V = V_{1} = V_{2} = V_{3}",
+          "Variables": {
+            "V": "Total potential difference",
+            "V_{1}": "Potential difference across the first capacitor",
+            "V_{2}": "Potential difference across the second capacitor",
+            "V_{3}": "Potential difference across the third capacitor"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "Applies when three capacitors are connected in parallel"
+          ]
+        },
+        {
+          "name": "Total charge for capacitors connected in parallel",
+          "expression": "Q = Q_{1} + Q_{2} + Q_{3} = (C_{1} + C_{2} + C_{3})V",
+          "Variables": {
+            "Q": "Total charge stored",
+            "Q_{1}": "Charge stored on the first capacitor",
+            "Q_{2}": "Charge stored on the second capacitor",
+            "Q_{3}": "Charge stored on the third capacitor",
+            "C_{1}": "Capacitance of the first capacitor",
+            "C_{2}": "Capacitance of the second capacitor",
+            "C_{3}": "Capacitance of the third capacitor",
+            "V": "Potential difference across the capacitors"
+          },
+          "siunit": "C",
+          "specialcases": [
+            "Applies when three capacitors are connected in parallel"
+          ]
+        },
+        {
+          "name": "Charge on individual capacitors in parallel",
+          "expression": "Q_{1} = C_{1}V; Q_{2} = C_{2}V; Q_{3} = C_{3}V",
+          "Variables": {
+            "Q_{1}": "Charge stored on the first capacitor",
+            "Q_{2}": "Charge stored on the second capacitor",
+            "Q_{3}": "Charge stored on the third capacitor",
+            "C_{1}": "Capacitance of the first capacitor",
+            "C_{2}": "Capacitance of the second capacitor",
+            "C_{3}": "Capacitance of the third capacitor",
+            "V": "Potential difference across the capacitors"
+          },
+          "siunit": "C",
+          "specialcases": [
+            "Applies when capacitors are connected in parallel where potential difference V is the same across each capacitor"
+          ]
+        },
+        {
+          "name": "Equivalent capacitance of capacitors connected in parallel",
+          "expression": "\\begin{aligned}&C_{eq} = \\frac{Q}{V} ; \\\\ &C_{eq} = C_{1} + C_{2} + C_{3} + ... + C_{n}\\end{aligned}",
+          "Variables": {
+            "C_{eq}": "Equivalent capacitance",
+            "Q": "Total charge stored",
+            "V": "Total potential difference",
+            "C_{1}": "Capacitance of the first capacitor",
+            "C_{2}": "Capacitance of the second capacitor",
+            "C_{3}": "Capacitance of the third capacitor",
+            "C_{n}": "Capacitance of the nth capacitor"
+          },
+          "siunit": "F",
+          "specialcases": [
+            "Applies for any number n of capacitors connected in parallel"
+          ]
+        },
+        {
+          "name": "Total charge for capacitors connected in series",
+          "expression": "Q_{total} = Q_{1} = Q_{2} = Q_{3}",
+          "Variables": {
+            "Q_{total}": "Total charge in the series combination",
+            "Q_{1}": "Charge on the first capacitor",
+            "Q_{2}": "Charge on the second capacitor",
+            "Q_{3}": "Charge on the third capacitor"
+          },
+          "siunit": "C",
+          "specialcases": [
+            "Applies when three capacitors are connected in series"
+          ]
+        },
+        {
+          "name": "Voltage across individual capacitors in series",
+          "expression": "V_{1} = \\frac{Q}{C_{1}}; V_{2} = \\frac{Q}{C_{2}}; V_{3} = \\frac{Q}{C_{3}}",
+          "Variables": {
+            "V_{1}": "Voltage across the first capacitor",
+            "V_{2}": "Voltage across the second capacitor",
+            "V_{3}": "Voltage across the third capacitor",
+            "Q": "Charge on each capacitor",
+            "C_{1}": "Capacitance of the first capacitor",
+            "C_{2}": "Capacitance of the second capacitor",
+            "C_{3}": "Capacitance of the third capacitor"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "Applies when capacitors are connected in series and carry the same charge Q"
+          ]
+        },
+        {
+          "name": "Total potential difference for capacitors connected in series",
+          "expression": "V = V_{1} + V_{2} + V_{3} = \\frac{Q}{C_{1}} + \\frac{Q}{C_{2}} + \\frac{Q}{C_{3}} = Q\\left(\\frac{1}{C_{1}} + \\frac{1}{C_{2}} + \\frac{1}{C_{3}}\\right)",
+          "Variables": {
+            "V": "Total potential difference",
+            "V_{1}": "Voltage across the first capacitor",
+            "V_{2}": "Voltage across the second capacitor",
+            "V_{3}": "Voltage across the third capacitor",
+            "Q": "Charge on each capacitor",
+            "C_{1}": "Capacitance of the first capacitor",
+            "C_{2}": "Capacitance of the second capacitor",
+            "C_{3}": "Capacitance of the third capacitor"
+          },
+          "siunit": "V",
+          "specialcases": [
+            "Applies when three capacitors are connected in series"
+          ]
+        },
+        {
+          "name": "Equivalent capacitance of capacitors connected in series",
+          "expression": "\\begin{aligned}&\\frac{1}{C_{eq}} = \\frac{V}{Q}\\, ; \\\\ &\\frac{1}{C_{eq}} = \\frac{1}{C_{1}} + \\frac{1}{C_{2}} + \\frac{1}{C_{3}} + ... + \\frac{1}{C_{n}}\\end{aligned}",
+          "Variables": {
+            "C_{eq}": "Equivalent capacitance",
+            "V": "Total potential difference",
+            "Q": "Charge on each capacitor",
+            "C_{1}": "Capacitance of the first capacitor",
+            "C_{2}": "Capacitance of the second capacitor",
+            "C_{3}": "Capacitance of the third capacitor",
+            "C_{n}": "Capacitance of the nth capacitor"
+          },
+          "siunit": "F",
+          "specialcases": [
+            "Applies for any number n of capacitors connected in series",
+            "The equivalent capacitance of a series combination is always less than any individual capacitance in the combination"
+          ]
+        },
+        {
+          "name": "Equivalent Capacitance in Series",
+          "expression": "C_{123} = \\frac{C_1 C_{23}}{C_1 + C_{23}} = \\frac{C_1 C_2 + C_1 C_3}{C_1 + C_2 + C_3} ; C_{456} = \\frac{C_{45} C_6}{C_{45} + C_6} = \\frac{C_4 C_6 + C_5 C_6}{C_4 + C_5 + C_6}",
+          "Variables": {
+            "C_{123}": "Equivalent capacitance of the series combination of C_1 and C_{23}",
+            "C_1": "Capacitance of the first capacitor",
+            "C_{23}": "Equivalent capacitance of C_2 and C_3, C_{23} = C_2 + C_3",
+            "C_2": "Capacitance of the second capacitor",
+            "C_3": "Capacitance of the third capacitor",
+            "C_{456}": "Equivalent capacitance of the series combination of C_{45} and C_6",
+            "C_{45}": "Equivalent capacitance of C_4 and C_5, C_{45} = C_4 + C_5",
+            "C_6": "Capacitance of the sixth capacitor",
+            "C_4": "Capacitance of the fourth capacitor",
+            "C_5": "Capacitance of the fifth capacitor"
+          },
+          "siunit": "F"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Nuclear Physics",
+      "formulas": [
+        {
+          "name": "Radius of the Nucleus",
+          "expression": "R = R_{0}A^{1/3} = (1.2 \\times 10^{-15} \\text{ m})A^{1/3}",
+          "Variables": {
+            "R": "Radius of the nucleus",
+            "R_{0}": "Radius constant, R_{0} = 1.2 \\times 10^{-15} \\text{ m}",
+            "A": "Mass number of the atom"
+          },
+          "siunit": "m"
+        },
+        {
+          "name": "Mass-Energy Equivalence",
+          "expression": "E = mc^{2}",
+          "Variables": {
+            "E": "Energy",
+            "m": "Mass converted into an amount of energy",
+            "c": "Speed of light in vacuum, c = 3 \\times 10^{8} \\text{ m/s}"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Nuclear Binding Energy",
+          "expression": "BE = \\Delta mc^{2}",
+          "Variables": {
+            "BE": "Nuclear binding energy",
+            "\\Delta m": "Mass defect",
+            "c": "Speed of light in vacuum, c = 3 \\times 10^{8} \\text{ m/s}"
+          },
+          "siunit": "J"
+        },
+        {
+          "name": "Mass Defect",
+          "expression": "\\Delta m = Zm_{p} + (A - Z)m_{n} - M",
+          "Variables": {
+            "\\Delta m": "Mass defect",
+            "Z": "Atomic number (number of protons)",
+            "m_{p}": "Mass of a proton, m_{p} = 1.0072766 \\text{ u}",
+            "A": "Mass number",
+            "m_{n}": "Mass of a neutron, m_{n} = 1.0086654 \\text{ u}",
+            "M": "Mass of the nucleus"
+          },
+          "siunit": "kg"
+        },
+        {
+          "name": "Nuclear Binding Energy Calculation",
+          "expression": "\\begin{aligned}&BE = \\Delta mc^{2} = [Zm_{p} + (A - Z)m_{n} - M]c^{2} ; \\\\ &BE = [Zm_{p} + (A - Z)m_{n} - M] \\times 931.1 \\text{ MeV}\\end{aligned}",
+          "Variables": {
+            "BE": "Nuclear binding energy",
+            "\\Delta m": "Mass defect",
+            "c": "Speed of light in vacuum, c = 3 \\times 10^{8} \\text{ m/s}",
+            "Z": "Atomic number (number of protons)",
+            "m_{p}": "Mass of a proton, m_{p} = 1.0072766 \\text{ u}",
+            "A": "Mass number",
+            "m_{n}": "Mass of a neutron, m_{n} = 1.0086654 \\text{ u}",
+            "M": "Mass of the nucleus"
+          },
+          "siunit": "MeV"
+        },
+        {
+          "name": "Binding Energy per Nucleon",
+          "expression": "BEN = \\frac{BE}{A}",
+          "Variables": {
+            "BEN": "Binding energy per nucleon",
+            "BE": "Nuclear binding energy",
+            "A": "Mass number"
+          },
+          "siunit": "MeV"
+        },
+        {
+          "name": "Alpha Decay",
+          "expression": "{}_{Z}^{A}X \\rightarrow {}_{Z-2}^{A-4}Y + {}_{2}^{4}He",
+          "Variables": {
+            "X": "Chemical symbol of the parent nucleus",
+            "Y": "Chemical symbol of the daughter nucleus",
+            "A": "Atomic mass number",
+            "Z": "Atomic number",
+            "{}_{2}^{4}He": "Alpha particle (helium nucleus)"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Beta Minus Decay",
+          "expression": "{}_{Z}^{A}X \\rightarrow {}_{Z+1}^{A}Y + {}_{-1}^{0}\\beta",
+          "Variables": {
+            "X": "Parent nucleus",
+            "Y": "Daughter nucleus",
+            "A": "Mass number",
+            "Z": "Atomic number",
+            "{}_{-1}^{0}\\beta": "Beta minus particle"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Positron (Beta Plus) Emission",
+          "expression": "{}_{Z}^{A}X \\rightarrow {}_{Z-1}^{A}Y + {}_{+1}^{0}\\beta",
+          "Variables": {
+            "X": "Parent nucleus",
+            "Y": "Daughter nucleus",
+            "A": "Mass number",
+            "Z": "Atomic number",
+            "{}_{+1}^{0}\\beta": "Positron (beta plus particle)"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Activity",
+          "expression": "A = \\frac{\\Delta N}{\\Delta t} = -\\lambda N",
+          "Variables": {
+            "A": "Activity",
+            "\\Delta N": "Change in the number of radioactive nuclei",
+            "\\Delta t": "Change in time",
+            "\\lambda": "Decay constant",
+            "N": "Number of undecayed nuclei at the subsequent time t"
+          },
+          "siunit": "Bq",
+          "specialcases": [
+            "The negative sign shows the decrease in the number of the radioactive nuclei with time."
+          ]
+        },
+        {
+          "name": "Exponential Decay Law",
+          "expression": "N = N_{0}e^{-\\lambda t}",
+          "Variables": {
+            "N": "Number of undecayed nuclei at time t",
+            "N_{0}": "Number of undecayed nuclei at an initial time t_{0} = 0",
+            "\\lambda": "Decay constant",
+            "t": "Time"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Half-life",
+          "expression": "t_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{\\lambda}",
+          "Variables": {
+            "t_{1/2}": "Half-life",
+            "\\lambda": "Decay constant"
+          },
+          "siunit": "s"
+        },
+        {
+          "name": "Remaining Nuclides for Integral Half-lives",
+          "expression": "N = 2^{-n}N_{0}",
+          "Variables": {
+            "N": "Number of original nuclides left",
+            "n": "Integral numbers of half-lives",
+            "N_{0}": "Initial number of radioactive nuclei"
+          },
+          "siunit": "Dimensionless"
+        },
+        {
+          "name": "Radioactive Mass Decay",
+          "expression": "m = m_{0}e^{-\\lambda t}",
+          "Variables": {
+            "m": "Mass remaining after time t",
+            "m_{0}": "Initial mass",
+            "\\lambda": "Decay constant",
+            "t": "Time"
+          },
+          "siunit": "kg"
+        },
+        {
+          "name": "Radioactive dating formula",
+          "expression": "N = N_0 e^{\\lambda t}",
+          "Variables": {
+            "N": "Number of parent isotopes remaining at time t",
+            "N_0": "Initial number of parent isotopes",
+            "\\lambda": "Decay constant",
+            "t": "Age of the object"
+          },
+          "siunit": "s"
+        }
+      ]
+    }
+  ]
 }

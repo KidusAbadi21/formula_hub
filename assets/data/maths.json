@@ -6,16 +6,145 @@
             "title": "Relations and Functions",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Cartesian Product of Sets",
+                    "expression": "A \\times B = \\{(x, y) : x \\in A \\text{ and } y \\in B\\}",
+                    "Variables": {
+                        "A": "First set",
+                        "B": "Second set",
+                        "x": "Element of set A",
+                        "y": "Element of set B"
+                    },
+                    "siunit": "dimensionless"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Domain of a Relation",
+                    "expression": "\\text{Dom}(R) = \\{x \\in A \\mid (x,y) \\in R \\text{ for some } y \\in B\\}",
+                    "Variables": {
+                        "R": "A relation from set A to set B",
+                        "A": "Set containing the first components",
+                        "B": "Set containing the second components",
+                        "x": "First component (coordinate) of an ordered pair in R",
+                        "y": "Second component (coordinate) of an ordered pair in R"
+                    },
+                    "siunit": "Set of elements (no numerical unit)"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Range of a Relation",
+                    "expression": "\\text{Ran}(R) = \\{y \\in B \\mid (x,y) \\in R \\text{ for some } x \\in A\\}",
+                    "Variables": {
+                        "R": "A relation from set A to set B",
+                        "A": "Set containing the first components",
+                        "B": "Set containing the second components",
+                        "x": "First component (coordinate) of an ordered pair in R",
+                        "y": "Second component (coordinate) of an ordered pair in R"
+                    },
+                    "siunit": "Set of elements (no numerical unit)"
+                },
+                {
+                    "name": "Inverse of a Relation",
+                    "expression": "R^{-1} = \\{(y,x) : (x,y) \\in R\\} = \\{(x,y) : (y,x) \\in R\\}",
+                    "Variables": {
+                        "R": "A relation, given as a set of ordered pairs",
+                        "R^{-1}": "Inverse of relation R",
+                        "x": "First component of an ordered pair",
+                        "y": "Second component of an ordered pair"
+                    },
+                    "siunit": "Set of ordered pairs (no numerical unit)",
+                    "specialcases": [
+                        "Method 1: interchange x and y in the ordered pair (x,y) while keeping the relation the same, giving R^{-1} = {(y,x) : (x,y) ∈ R}",
+                        "Method 2: keep the ordered pair (x,y) as it is and interchange the roles of x and y in the defining relation, giving R^{-1} = {(x,y) : (y,x) ∈ R}"
+                    ]
+                },
+                {
+                    "name": "Domain and Range of an Inverse Relation",
+                    "expression": "\\text{Dom}(R^{-1}) = \\text{Ran}(R), \\quad \\text{Ran}(R^{-1}) = \\text{Dom}(R)",
+                    "Variables": {
+                        "R": "A relation",
+                        "R^{-1}": "Inverse of relation R",
+                        "\\text{Dom}(R)": "Domain of R",
+                        "\\text{Ran}(R)": "Range of R"
+                    },
+                    "siunit": "Set of elements (no numerical unit)"
+                },
+                {
+                    "name": "Power Function",
+                    "expression": "f(x) = ax^r",
+                    "Variables": {
+                        "f(x)": "Value of the power function at x",
+                        "a": "Nonzero real number (constant multiplier)",
+                        "x": "Independent variable",
+                        "r": "Real number exponent"
+                    },
+                    "siunit": "Dimensionless (abstract mathematical quantity; no fixed physical SI unit)",
+                    "specialcases": [
+                        "f(x) = x^n, where n is even natural number: Dom(f) = IR, Ran(f) = [0, ∞)",
+                        "f(x) = x^n, where n is odd natural number: Dom(f) = IR, Ran(f) = IR",
+                        "f(x) = x^(1/n), where n is an even natural number: Dom(f) = [0, ∞), Ran(f) = [0, ∞)",
+                        "f(x) = x^(1/n), where n is an odd natural number: Dom(f) = IR, Ran(f) = IR",
+                        "f(x) = x^(m/n), where m is odd and n is even natural numbers: Dom(f) = [0, ∞), Ran(f) = [0, ∞)",
+                        "f(x) = x^(m/n), where m is even and n is odd natural numbers: Dom(f) = IR, Ran(f) = [0, ∞)",
+                        "f(x) = x^(-1/n), where n is an even natural number: Dom(f) = (0, ∞), Ran(f) = (0, ∞)",
+                        "f(x) = x^(-1/n), where n is an odd natural number: Dom(f) = IR\\{0}, Ran(f) = IR\\{0}",
+                        "f(x) = x^(-m/n), where m is odd and n is even natural numbers: Dom(f) = (0, ∞), Ran(f) = (0, ∞)",
+                        "f(x) = x^(-m/n), where m is even and n is odd natural numbers: Dom(f) = {x ∈ R : x ≠ 0}, Ran(f) = (0, ∞)"
+                    ]
+                },
+                {
+                    "name": "Definition of Absolute Value (Modulus)",
+                    "expression": "|a| = \\begin{cases} a & \\text{if } a>0 \\\\ 0 & \\text{if } a=0 \\\\ -a & \\text{if } a<0 \\end{cases} = \\begin{cases} a & \\text{if } a \\ge 0 \\\\ -a & \\text{if } a < 0 \\end{cases}",
+                    "Variables": {
+                        "a": "A real number"
+                    },
+                    "siunit": "Not applicable (depends on the quantity a represents)"
+                },
+                {
+                    "name": "Properties of Absolute Value",
+                    "expression": "\\begin{aligned}&|a| = |-a| \\\\ &|a| \\ge 0 \\\\ &|ab| = |a||b| \\\\ &\\left|\\frac{a}{b}\\right| = \\frac{|a|}{|b|},\\quad b \\ne 0 \\\\ &|a+b| \\le |a| + |b| \\\\ &|a| \\ge a \\text{ and } |a| \\ge -a \\\\ &|x| = a \\iff x = a \\text{ or } x = -a\\end{aligned}",
+                    "Variables": {
+                        "a": "A real number"
+                    },
+                    "siunit": "Not applicable (depends on the quantity a represents)"
+                },
+                {
+                    "name": "Signum Function Using Absolute Value",
+                    "expression": "f(x) = \\begin{cases} 1 & \\text{if } x>0 \\\\ 0 & \\text{if } x=0 \\\\ -1 & \\text{if } x<0 \\end{cases} = \\begin{cases} \\frac{|x|}{x} & \\text{for } x\\ne0 \\\\ 0 & \\text{for } x=0 \\end{cases}",
+                    "Variables": {
+                        "x": "A real number"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "For x=0, sgn x=0.",
+                        "For x\\ne0, sgn x=\\frac{|x|}{x}."
+                    ]
+                },
+                {
+                    "name": "Greatest Integer (Floor) Function",
+                    "expression": "f(x) = \\lfloor x \\rfloor",
+                    "Variables": {
+                        "x": "Input real number",
+                        "f(x)": "Greatest integer less than or equal to x"
+                    },
+                    "siunit": "Dimensionless / Unitless"
+                },
+                {
+                    "name": "Greatest Integer Equation Condition",
+                    "expression": "\\lfloor x \\rfloor = m \\iff m \\le x < m + 1",
+                    "Variables": {
+                        "x": "Input real number",
+                        "m": "Integer value"
+                    },
+                    "siunit": "Dimensionless / Unitless"
+                },
+                {
+                    "name": "Composition of Functions",
+                    "expression": "(g \\circ f)(x) = g(f(x))",
+                    "Variables": {
+                        "x": "Input variable in the domain of f",
+                        "f": "First applied function, f: A -> B",
+                        "g": "Second applied function, g: B -> C",
+                        "(g \\circ f)(x)": "Composition of g by f applied to x"
+                    },
+                    "siunit": "Dimensionless / Unitless"
                 }
             ]
         },
@@ -24,16 +153,308 @@
             "title": "Rational Expression and Rational Functions",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Addition of Rational Numbers",
+                    "expression": "\\frac{a}{b} + \\frac{c}{d} = \\frac{ad + bc}{bd}",
+                    "Variables": {
+                        "a": "Numerator of the first rational number",
+                        "b": "Denominator of the first rational number",
+                        "c": "Numerator of the second rational number",
+                        "d": "Denominator of the second rational number"
+                    },
+                    "siunit": "Dimensionless quantity",
+                    "specialcases": [
+                        "b \\neq 0",
+                        "d \\neq 0"
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Subtraction of Rational Numbers",
+                    "expression": "\\frac{a}{b} - \\frac{c}{d} = \\frac{ad - bc}{bd}",
+                    "Variables": {
+                        "a": "Numerator of the first rational number",
+                        "b": "Denominator of the first rational number",
+                        "c": "Numerator of the second rational number",
+                        "d": "Denominator of the second rational number"
+                    },
+                    "siunit": "Dimensionless quantity",
+                    "specialcases": [
+                        "b \\neq 0",
+                        "d \\neq 0"
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Multiplication of Rational Numbers",
+                    "expression": "\\frac{a}{b} \\times \\frac{c}{d} = \\frac{ac}{bd}",
+                    "Variables": {
+                        "a": "Numerator of the first rational number",
+                        "b": "Denominator of the first rational number",
+                        "c": "Numerator of the second rational number",
+                        "d": "Denominator of the second rational number"
+                    },
+                    "siunit": "Dimensionless quantity",
+                    "specialcases": [
+                        "b \\neq 0",
+                        "d \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Division of Rational Numbers",
+                    "expression": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c} = \\frac{ad}{bc}",
+                    "Variables": {
+                        "a": "Numerator of the first rational number",
+                        "b": "Denominator of the first rational number",
+                        "c": "Numerator of the second rational number",
+                        "d": "Denominator of the second rational number"
+                    },
+                    "siunit": "Dimensionless quantity",
+                    "specialcases": [
+                        "b \\neq 0",
+                        "d \\neq 0",
+                        "c \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Addition of Rational Expressions",
+                    "expression": "\\frac{p(x)}{q(x)} + \\frac{r(x)}{s(x)} = \\frac{p(x)s(x) + r(x)q(x)}{q(x)s(x)}",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial of the first rational expression",
+                        "q(x)": "Denominator polynomial of the first rational expression",
+                        "r(x)": "Numerator polynomial of the second rational expression",
+                        "s(x)": "Denominator polynomial of the second rational expression"
+                    },
+                    "siunit": "Dimensionless expression",
+                    "specialcases": [
+                        "q(x) \\neq 0",
+                        "s(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Subtraction of Rational Expressions",
+                    "expression": "\\frac{p(x)}{q(x)} - \\frac{r(x)}{s(x)} = \\frac{p(x)s(x) - r(x)q(x)}{q(x)s(x)}",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial of the first rational expression",
+                        "q(x)": "Denominator polynomial of the first rational expression",
+                        "r(x)": "Numerator polynomial of the second rational expression",
+                        "s(x)": "Denominator polynomial of the second rational expression"
+                    },
+                    "siunit": "Dimensionless expression",
+                    "specialcases": [
+                        "q(x) \\neq 0",
+                        "s(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Multiplication of Rational Expressions",
+                    "expression": "\\frac{p(x)}{q(x)} \\times \\frac{r(x)}{s(x)} = \\frac{p(x)r(x)}{q(x)s(x)}",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial of the first rational expression",
+                        "q(x)": "Denominator polynomial of the first rational expression",
+                        "r(x)": "Numerator polynomial of the second rational expression",
+                        "s(x)": "Denominator polynomial of the second rational expression"
+                    },
+                    "siunit": "Dimensionless expression",
+                    "specialcases": [
+                        "q(x) \\neq 0",
+                        "s(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Division of Rational Expressions",
+                    "expression": "\\frac{p(x)}{q(x)} \\div \\frac{r(x)}{s(x)} = \\frac{p(x)}{q(x)} \\times \\frac{s(x)}{r(x)} = \\frac{p(x)s(x)}{q(x)r(x)}",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial of the first rational expression",
+                        "q(x)": "Denominator polynomial of the first rational expression",
+                        "r(x)": "Numerator polynomial of the second rational expression",
+                        "s(x)": "Denominator polynomial of the second rational expression"
+                    },
+                    "siunit": "Dimensionless expression",
+                    "specialcases": [
+                        "q(x) \\neq 0",
+                        "s(x) \\neq 0",
+                        "r(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Decomposition of Improper Rational Expression",
+                    "expression": "\\frac{p(x)}{q(x)} = f(x) + \\frac{r(x)}{q(x)}",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial",
+                        "q(x)": "Denominator polynomial",
+                        "f(x)": "Quotient polynomial resulting from division",
+                        "r(x)": "Remainder polynomial resulting from division"
+                    },
+                    "siunit": "Dimensionless expression",
+                    "specialcases": [
+                        "Degree of r(x) is less than degree of q(x)"
+                    ]
+                },
+                {
+                    "name": "Discriminant of a Quadratic Polynomial",
+                    "expression": "\\Delta=b^2-4ac",
+                    "Variables": {
+                        "\\Delta": "Discriminant",
+                        "a": "Coefficient of x^2 in the quadratic polynomial",
+                        "b": "Coefficient of x in the quadratic polynomial",
+                        "c": "Constant term"
+                    },
+                    "siunit": "Dimensionless"
+                },
+                {
+                    "name": "Partial Fraction Form for Distinct Linear Factors",
+                    "expression": "\\frac{A}{ax+b}",
+                    "Variables": {
+                        "A": "Undetermined constant coefficient",
+                        "a": "Coefficient of x in the linear factor",
+                        "b": "Constant term in the linear factor",
+                        "x": "Variable"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "Applied when (ax + b) is a factor in the denominator and a \\neq 0, and (ax + b)^2 is not a factor."
+                    ]
+                },
+                {
+                    "name": "Partial Fraction Decomposition for Repeated Linear Factors",
+                    "expression": "\\frac{A_1}{ax+b} + \\frac{A_2}{(ax+b)^2} + \\dots + \\frac{A_k}{(ax+b)^k}",
+                    "Variables": {
+                        "A_1, A_2, \\dots, A_k": "Undetermined constant coefficients",
+                        "a": "Coefficient of x in the linear factor",
+                        "b": "Constant term in the linear factor",
+                        "k": "Integer exponent representing the multiplicity of the factor",
+                        "x": "Variable"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "Applied when (ax + b)^k is a factor in the denominator for an integer k > 1, with a \\neq 0, and (ax + b)^{k+1} is not a factor."
+                    ]
+                },
+                {
+                    "name": "Partial Fraction Form for Distinct Irreducible Quadratic Factors",
+                    "expression": "\\frac{Ax+B}{ax^2+bx+c}",
+                    "Variables": {
+                        "A": "Undetermined constant coefficient of x",
+                        "B": "Undetermined constant term",
+                        "a": "Coefficient of x^2 in the quadratic factor",
+                        "b": "Coefficient of x in the quadratic factor",
+                        "c": "Constant term in the quadratic factor",
+                        "x": "Variable"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "Applied when (ax^2 + bx + c) is an irreducible quadratic factor in the denominator with a \\neq 0 and discriminant b^2 - 4ac < 0, where (ax^2 + bx + c)^2 is not a factor."
+                    ]
+                },
+                {
+                    "name": "Partial Fraction Decomposition for Repeated Irreducible Quadratic Factors",
+                    "expression": "\\frac{A_1 x + B_1}{ax^2+bx+c} + \\frac{A_2 x + B_2}{(ax^2+bx+c)^2} + \\dots + \\frac{A_k x + B_k}{(ax^2+bx+c)^k}",
+                    "Variables": {
+                        "A_1, A_2, \\dots, A_k": "Undetermined constant coefficients of x",
+                        "B_1, B_2, \\dots, B_k": "Undetermined constant terms",
+                        "a": "Coefficient of x^2 in the quadratic factor",
+                        "b": "Coefficient of x in the quadratic factor",
+                        "c": "Constant term in the quadratic factor",
+                        "k": "Integer exponent representing the multiplicity of the quadratic factor",
+                        "x": "Variable"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "Applied when (ax^2 + bx + c)^k is a factor in the denominator for an integer k > 1, with a \\neq 0 and discriminant b^2 - 4ac < 0, and (ax^2 + bx + c)^{k+1} is not a factor."
+                    ]
+                },
+                {
+                    "name": "Standard form of a rational equation",
+                    "expression": "\\frac{p(x)}{q(x)} = 0",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial expression",
+                        "q(x)": "Denominator polynomial expression"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "q(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Standard form of a rational inequality",
+                    "expression": "\\frac{p(x)}{q(x)} \\le 0, \\quad \\frac{p(x)}{q(x)} < 0, \\quad \\frac{p(x)}{q(x)} \\ge 0, \\quad \\text{or} \\quad \\frac{p(x)}{q(x)} > 0",
+                    "Variables": {
+                        "p(x)": "Numerator polynomial expression",
+                        "q(x)": "Denominator polynomial expression"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "q(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Rational Function Definition",
+                    "expression": "f(x) = \\frac{p(x)}{q(x)}",
+                    "Variables": {
+                        "f(x)": "Rational function",
+                        "p(x)": "Polynomial expression in the numerator",
+                        "q(x)": "Polynomial expression in the denominator"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "q(x) \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Domain of a Rational Function",
+                    "expression": "\\text{Dom}(f) = \\{x \\in \\mathbb{R} \\mid q(x) \\neq 0\\}",
+                    "Variables": {
+                        "\\text{Dom}(f)": "Domain of the rational function f",
+                        "x": "Real number variable",
+                        "q(x)": "Polynomial expression in the denominator"
+                    },
+                    "siunit": "Set of real numbers"
+                },
+                {
+                    "name": "Horizontal Asymptote for Equal Degrees",
+                    "expression": "y = \\frac{a_n}{b_n}",
+                    "Variables": {
+                        "y": "Horizontal asymptote line equation",
+                        "a_n": "Leading coefficient of numerator polynomial p(x)",
+                        "b_n": "Leading coefficient of denominator polynomial q(x)"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "Degree of numerator n is equal to degree of denominator m (n = m)"
+                    ]
+                },
+                {
+                    "name": "Oblique Asymptote Equation Form",
+                    "expression": "y = ax + b",
+                    "Variables": {
+                        "y": "Oblique asymptote line equation",
+                        "a": "Slope of the oblique asymptote",
+                        "b": "y-intercept constant of the oblique asymptote",
+                        "x": "Independent variable"
+                    },
+                    "siunit": "Dimensionless",
+                    "specialcases": [
+                        "a \\neq 0",
+                        "Degree of numerator n is exactly one more than degree of denominator m (n = m + 1)"
+                    ]
+                },
+                {
+                    "name": "Work Formula",
+                    "expression": "W = rt",
+                    "Variables": {
+                        "W": "Amount of work done",
+                        "r": "Work rate",
+                        "t": "Time taken to complete the work"
+                    },
+                    "siunit": "Dimensionless quantity or context-dependent unit of work"
+                },
+                {
+                    "name": "Work Rate Formula",
+                    "expression": "r = \\frac{W}{t}",
+                    "Variables": {
+                        "r": "Work rate",
+                        "W": "Amount of work done",
+                        "t": "Time taken to complete the work"
+                    },
+                    "siunit": "Units of work per unit time"
                 }
             ]
         },
@@ -41,18 +462,791 @@
             "number": 3,
             "title": "Matricesr",
             "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
+                 {
+      "name": "Matrix (size and entries)",
+      "expression": "A = \\begin{pmatrix} a_{11} & a_{12} & \\cdots & a_{1n} \\\\ a_{21} & a_{22} & \\cdots & a_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{m1} & a_{m2} & \\cdots & a_{mn} \\end{pmatrix} = (a_{ij})_{m \\times n}",
+      "Variables": {
+        "A": "Matrix (a rectangular array of real numbers)",
+        "m": "Number of rows (positive integer)",
+        "n": "Number of columns (positive integer)",
+        "a_{ij}": "Entry (element) in the i-th row and j-th column of A",
+        "i": "Row position of an entry, i = 1, 2, ..., m",
+        "j": "Column position of an entry, j = 1, 2, ..., n"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "m × n is called the size of the matrix and is read \"m by n\"."
+      ]
+    },
+    {
+      "name": "Equality of Matrices",
+      "expression": "A = B \\iff a_{ij} = b_{ij} \\quad (i = 1, 2, \\ldots, m;\\ j = 1, 2, \\ldots, n)",
+      "Variables": {
+        "A": "Matrix (a_{ij})_{m \\times n}",
+        "B": "Matrix (b_{ij})_{m \\times n}",
+        "a_{ij}": "Entry in the i-th row and j-th column of A",
+        "b_{ij}": "Entry in the i-th row and j-th column of B",
+        "m": "Number of rows",
+        "n": "Number of columns"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Equality is defined only when the two matrices have the same size.",
+        "For 2 × 2 matrices: if \\begin{pmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{pmatrix} = \\begin{pmatrix} b_{11} & b_{12} \\\\ b_{21} & b_{22} \\end{pmatrix}, then a_{11} = b_{11}, a_{12} = b_{12}, a_{21} = b_{21} and a_{22} = b_{22}."
+      ]
+    },
+    {
+      "name": "Addition of Matrices",
+      "expression": "\\begin{aligned}&A + B = (a_{ij} + b_{ij})_{m \\times n} \\ , \\\\&\\text{e.g. } \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} + \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix} = \\begin{pmatrix} a + e & b + f \\\\ c + g & d + h \\end{pmatrix}\\end{aligned}",
+      "Variables": {
+        "A": "Matrix (a_{ij})_{m \\times n}",
+        "B": "Matrix (b_{ij})_{m \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "b_{ij}": "Entry of B in the i-th row and j-th column",
+        "m": "Number of rows",
+        "n": "Number of columns",
+        "a, b, c, d": "Entries of the 2 × 2 matrix A in the explicit form",
+        "e, f, g, h": "Entries of the 2 × 2 matrix B in the explicit form"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A + B is defined only when A and B have the same size; the sum has that same size."
+      ]
+    },
+    {
+      "name": " Subtraction of Matrices",
+      "expression": "\\begin{aligned}&A - B = (a_{ij} - b_{ij})_{m \\times n} \\ , \\\\&\\text{e.g. } \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} - \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix} = \\begin{pmatrix} a - e & b - f \\\\ c - g & d - h \\end{pmatrix}\\end{aligned}",
+      "Variables": {
+        "A": "Matrix (a_{ij})_{m \\times n}",
+        "B": "Matrix (b_{ij})_{m \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "b_{ij}": "Entry of B in the i-th row and j-th column",
+        "m": "Number of rows",
+        "n": "Number of columns",
+        "a, b, c, d": "Entries of the 2 × 2 matrix A in the explicit form",
+        "e, f, g, h": "Entries of the 2 × 2 matrix B in the explicit form"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A - B is defined only when A and B have the same size."
+      ]
+    },
+    {
+      "name": "Zero Matrix (identity for matrix addition)",
+      "expression": "0_{m \\times n} = \\begin{pmatrix} 0 & 0 & \\cdots & 0 \\\\ 0 & 0 & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & 0 \\end{pmatrix}_{m \\times n}, \\quad A + 0 = A = 0 + A",
+      "Variables": {
+        "A": "Matrix of size m × n",
+        "0": "Zero matrix 0_{m \\times n}, the m × n matrix whose entries are all zero",
+        "m": "Number of rows",
+        "n": "Number of columns"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The zero matrix must have the same size as A."
+      ]
+    },
+    {
+      "name": "Commutative Property of Matrix Addition",
+      "expression": "A + B = B + A",
+      "Variables": {
+        "A": "Matrix of size m × n",
+        "B": "Matrix of size m × n"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Associative Property of Matrix Addition",
+      "expression": "A + (B + C) = (A + B) + C",
+      "Variables": {
+        "A": "Matrix of size m × n",
+        "B": "Matrix of size m × n",
+        "C": "Matrix of size m × n"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Scalar Multiplication of a Matrix",
+      "expression": "kA = k\\begin{pmatrix} a_{11} & a_{12} & \\cdots & a_{1n} \\\\ a_{21} & a_{22} & \\cdots & a_{2n} \\\\ \\vdots & \\vdots & \\vdots & \\vdots \\\\ a_{m1} & a_{m2} & \\cdots & a_{mn} \\end{pmatrix} = \\begin{pmatrix} ka_{11} & ka_{12} & \\cdots & ka_{1n} \\\\ ka_{21} & ka_{22} & \\cdots & ka_{2n} \\\\ \\vdots & \\vdots & \\vdots & \\vdots \\\\ ka_{m1} & ka_{m2} & \\cdots & ka_{mn} \\end{pmatrix} = (k\\,a_{ij})_{m \\times n}, \\quad ",
+      "Variables": {
+        "k": "Scalar (a real number)",
+        "A": "Matrix (a_{ij})_{m \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "m": "Number of rows",
+        "n": "Number of columns",
+        "a, b, c, d": "Entries of the 2 × 2 matrix A in the explicit form"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Each entry of A is multiplied by k."
+      ]
+    },
+    {
+      "name": "Properties of Scalar Multiplication of Matrices",
+      "expression": "\\begin{aligned}&r(A + B) = rA + rB, \\quad (r + s)A = rA + sA, \\\\&(rs)A = r(sA), \\quad 1A = A\\end{aligned}",
+      "Variables": {
+        "r": "Scalar (a real number)",
+        "s": "Scalar (a real number)",
+        "A": "Matrix of size m × n",
+        "B": "Matrix of size m × n"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Additive Inverse of a Matrix",
+      "expression": "(-1)A = -A, \\quad A + (-A) = 0_{m \\times n} = (-A) + A",
+      "Variables": {
+        "A": "Matrix of size m × n",
+        "-A": "Additive inverse of A",
+        "0_{m \\times n}": "Zero matrix of size m × n"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Subtraction of Matrices using Scalar Multiplication",
+      "expression": "A - B = A + (-1)B",
+      "Variables": {
+        "A": "Matrix of size m × n",
+        "B": "Matrix of size m × n"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Multiplication of Matrices",
+      "expression": "\\begin{aligned}&AB = (c_{ij})_{m \\times n}, \\quad c_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\cdots + a_{ip}b_{pj} \\ ; \\\\&\\text{e.g. }  \\quad \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}\\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix} = \\begin{pmatrix} (a\\quad b)\\begin{pmatrix}e \\\\ g\\end{pmatrix} & (a\\quad b)\\begin{pmatrix}f \\\\ h\\end{pmatrix} \\\\ (c\\quad d)\\begin{pmatrix}e \\\\ g\\end{pmatrix} & (c\\quad d)\\begin{pmatrix}f \\\\ h\\end{pmatrix} \\end{pmatrix} = \\begin{pmatrix} ae + bg & af + bh \\\\ ce + dg & cf + dh \\end{pmatrix}\\end{aligned}",
+      "Variables": {
+        "A": "Matrix (a_{ij})_{m \\times p}",
+        "B": "Matrix (b_{kl})_{p \\times n}",
+        "AB": "Product of A and B, an m × n matrix",
+        "c_{ij}": "Entry of AB in the i-th row and j-th column (sum of products of the entries of the i-th row of A with the j-th column of B)",
+        "m": "Number of rows of A",
+        "p": "Number of columns of A, which equals the number of rows of B",
+        "n": "Number of columns of B",
+        "i": "Row position, i = 1, ..., m",
+        "j": "Column position, j = 1, ..., n",
+        "a, b, c, d": "Entries of A",
+        "e, f, g, h": "Entries of B"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "AB is defined only when the number of columns of A equals the number of rows of B (the matrices are compatible).",
+        "In general, matrix multiplication is not commutative: AB ≠ BA.",
+        "AB = 0 does not imply that A = 0 or B = 0.",
+        "AB = AC does not imply that B = C (cancellation does not work in general)."
+      ]
+    },
+    {
+  "name": "Size and Compatibility of a Matrix Product",
+  "expression": "A_{m \\times n}\\, B_{s \\times t} = (AB)_{m \\times t} \\quad \\text{only when } n = s",
+  "Variables": {
+    "A": "First matrix, of size m × n",
+    "B": "Second matrix, of size s × t",
+    "AB": "Product of A and B, of size m × t",
+    "m": "Number of rows of A (also the number of rows of AB)",
+    "n": "Number of columns of A",
+    "s": "Number of rows of B",
+    "t": "Number of columns of B (also the number of columns of AB)"
+  },
+  "siunit": "Dimensionless",
+  "specialcases": [
+    "The size/order of AB is (number of rows of A) × (number of columns of B), i.e., (m × t).",
+    "The size/order of BA is (number of rows of B) × (number of columns of A), i.e., (s × n).",
+    "AB is defined only when the number of columns of A equals the number of rows of B (n = s).",
+    "BA is defined only when the number of columns of B equals the number of rows of A (t = m).",
+    "Both AB and BA are defined only when A is m × n and B is n × m."
+  ]
+},
+    {
+      "name": "Square Matrix",
+      "expression": "A = (a_{ij})_{n \\times n}",
+      "Variables": {
+        "A": "Square matrix",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "n": "Order of the square matrix (number of rows = number of columns)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A matrix is square when m = n."
+      ]
+    },
+    {
+      "name": "Identity Matrix for Multiplication",
+      "expression": "AI_n = A = I_nA, \\quad I_n = \\begin{pmatrix} 1 & 0 & \\cdots & 0 \\\\ 0 & 1 & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & 1 \\end{pmatrix}_{n \\times n}",
+      "Variables": {
+        "A": "Square matrix of order n",
+        "I_n": "Identity matrix of order n (1 on the main diagonal, 0 elsewhere)",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Distributive Properties of Matrix Multiplication",
+      "expression": "A(B + C) = AB + AC, \\quad (A + B)C = AC + BC",
+      "Variables": {
+        "A": "Matrix",
+        "B": "Matrix",
+        "C": "Matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "All indicated sums and products must be defined (sizes must be compatible)."
+      ]
+    },
+    {
+      "name": "Associative Property of Matrix Multiplication",
+      "expression": "A(BC) = (AB)C",
+      "Variables": {
+        "A": "Matrix",
+        "B": "Matrix",
+        "C": "Matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "All indicated products must be defined (sizes must be compatible)."
+      ]
+    },
+    {
+      "name": "Scalar Property of Matrix Multiplication",
+      "expression": "k(AB) = (kA)B = A(kB)",
+      "Variables": {
+        "k": "Scalar (a real number)",
+        "A": "Matrix",
+        "B": "Matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "AB must be defined."
+      ]
+    },
+    {
+      "name": "Zero Matrix Property of Matrix Multiplication",
+      "expression": "0A = 0, \\quad A0 = 0",
+      "Variables": {
+        "A": "Matrix",
+        "0": "Zero matrix of appropriate size"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Transpose of a Matrix",
+      "expression": "\\begin{aligned}&A^t = (b_{ji})_{n \\times m}, \\quad b_{ji} = a_{ij} \\ ; \\\\&\\text{that is, if } A = \\begin{pmatrix} a_{11} & a_{12} & \\cdots & a_{1n} \\\\ a_{21} & a_{22} & \\cdots & a_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{m1} & a_{m2} & \\cdots & a_{mn} \\end{pmatrix}, \\text{ then } A^t = \\begin{pmatrix} a_{11} & a_{21} & \\cdots & a_{m1} \\\\ a_{12} & a_{22} & \\cdots & a_{m2} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{1n} & a_{2n} & \\cdots & a_{mn} \\end{pmatrix}\\end{aligned}",
+      "Variables": {
+        "A": "Matrix (a_{ij})_{m \\times n}",
+        "A^t": "Transpose of A, an n × m matrix",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "b_{ji}": "Entry of A^t in the j-th row and i-th column",
+        "m": "Number of rows of A",
+        "n": "Number of columns of A"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The rows of A become the columns of A^t, and the columns of A become the rows of A^t."
+      ]
+    },
+    {
+      "name": "Properties of Transposes of Matrices",
+      "expression": "\\begin{aligned}&(A + B)^t = A^t + B^t, \\quad (kA)^t = kA^t, \\\\\\\\&(AB)^t = B^tA^t, \\quad (A^t)^t = A\\end{aligned}",
+      "Variables": {
+        "A": "Matrix",
+        "B": "Matrix",
+        "k": "Scalar (a real number)",
+        "A^t": "Transpose of A",
+        "B^t": "Transpose of B"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The given operations (A + B and AB) must be defined."
+      ]
+    },
+    {
+      "name": "Symmetric Matrix Condition",
+      "expression": "A = A^t",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "A^t": "Transpose of A",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "a_{ji}": "Entry of A in the j-th row and i-th column",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Defined only for square matrices."
+      ]
+    },
+    {
+      "name": "Skew-Symmetric Matrix Condition",
+      "expression": "A = -A^t",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "A^t": "Transpose of A",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "a_{ji}": "Entry of A in the j-th row and i-th column",
+        "0_{n \\times n}": "Zero matrix of order n",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Defined only for square matrices.",
+        "If A is skew-symmetric, then a_{ii} = 0 for i = 1, 2, ..., n (all diagonal entries are zero)."
+      ]
+    },
+    {
+      "name": "Writing a Square Matrix as the Sum of a Symmetric and a Skew-Symmetric Matrix",
+      "expression": "A = \\frac{1}{2}\\left(A + A^t\\right) + \\frac{1}{2}\\left(A - A^t\\right)",
+      "Variables": {
+        "A": "Square matrix",
+        "A^t": "Transpose of A",
+        "\\frac{1}{2}\\left(A + A^t\\right)": "Symmetric matrix part",
+        "\\frac{1}{2}\\left(A - A^t\\right)": "Skew-symmetric matrix part"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A must be a square matrix."
+      ]
+    },
+    {
+      "name": "Diagonal Elements and Trace of a Matrix",
+      "expression": "\\operatorname{tr}(A) = a_{11} + a_{22} + \\cdots + a_{nn}",
+      "Variables": {
+        "\\operatorname{tr}(A)": "Trace of A (sum of the diagonal elements)",
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "a_{11}, a_{22}, \\ldots, a_{nn}": "Diagonal elements of A",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Defined only for square matrices."
+      ]
+    },
+    {
+      "name": "Diagonal Matrix",
+      "expression": "A = \\begin{pmatrix} a_{11} & 0 & \\cdots & 0 \\\\ 0 & a_{22} & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & a_{nn} \\end{pmatrix}, \\quad a_{ij} = 0 \\text{ for all } i \\neq j",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "a_{ii}": "Diagonal element of A",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Scalar Matrix",
+      "expression": "A = \\begin{pmatrix} \\alpha & 0 & \\cdots & 0 \\\\ 0 & \\alpha & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & \\alpha \\end{pmatrix}_{n \\times n}, \\quad \\alpha \\in \\mathbb{R}",
+      "Variables": {
+        "A": "Scalar matrix (a diagonal matrix with a_{ii} = \\alpha for i = 1, 2, ..., n)",
+        "\\alpha": "Real number appearing in every diagonal position",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Upper Triangular Matrix",
+      "expression": "A = \\begin{pmatrix} a_{11} & a_{12} & \\cdots & a_{1n} \\\\ 0 & a_{22} & \\cdots & a_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & a_{nn} \\end{pmatrix}, \\quad a_{ij} = 0 \\text{ for all } i > j",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Strictly Upper Triangular Matrix",
+      "expression": "A = \\begin{pmatrix} 0 & a_{12} & \\cdots & a_{1n} \\\\ 0 & 0 & \\cdots & a_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ 0 & 0 & \\cdots & 0 \\end{pmatrix}, \\quad a_{ij} = 0 \\text{ for all } i \\geq j",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Lower Triangular Matrix",
+      "expression": "A = \\begin{pmatrix} a_{11} & 0 & \\cdots & 0 \\\\ a_{21} & a_{22} & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{n1} & a_{n2} & \\cdots & a_{nn} \\end{pmatrix}, \\quad a_{ij} = 0 \\text{ for all } i < j",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Strictly Lower Triangular Matrix",
+      "expression": "A = \\begin{pmatrix} 0 & 0 & \\cdots & 0 \\\\ a_{21} & 0 & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{n1} & a_{n2} & \\cdots & 0 \\end{pmatrix}, \\quad a_{ij} = 0 \\text{ for all } i \\leq j",
+      "Variables": {
+        "A": "Square matrix (a_{ij})_{n \\times n}",
+        "a_{ij}": "Entry of A in the i-th row and j-th column",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Elementary Row Operations",
+      "expression": "\\begin{aligned}&\\text{Swapping: } R_i \\leftrightarrow R_j, \\\\&\\text{Scaling: } R_i \\to kR_i, \\\\&\\text{Pivoting: } R_j \\to R_j + kR_i\\end{aligned}",
+      "Variables": {
+        "R_i": "The i-th row of the matrix",
+        "R_j": "The j-th row of the matrix",
+        "k": "Scalar (a real number)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Scaling: k must be a nonzero scalar.",
+        "Pivoting: adds k times the i-th row onto the j-th row."
+      ]
+    },
+    {
+      "name": "Inverse of an Elementary Row Operation",
+      "expression": "\\begin{aligned}&(R_i \\leftrightarrow R_j)^{-1}: R_j \\leftrightarrow R_i, \\\\&(R_j \\to kR_j)^{-1}: R_j \\to \\frac{1}{k}R_j, \\\\&(R_i \\to R_i + kR_j)^{-1}: R_i \\to R_i - kR_j\\end{aligned}",
+      "Variables": {
+        "R_i": "The i-th row of the matrix",
+        "R_j": "The j-th row of the matrix",
+        "k": "Scalar (a real number)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "For the scaling operation, k must be a nonzero real number.",
+        "The inverse of an elementary row operation is an elementary row operation of the same type."
+      ]
+    },
+    {
+      "name": "Row-Equivalent Matrices",
+      "expression": "A \\cong B",
+      "Variables": {
+        "A": "Matrix",
+        "B": "Matrix of the same size as A",
+        "\\cong": "Row-equivalence relation (one matrix is obtained from the other by a finite number of successive elementary row operations)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A and B must have the same size."
+      ]
+    },
+    {
+      "name": "Row Echelon Form (REF)",
+      "expression": "A = \\begin{pmatrix} 1 & a & b & c & d \\\\ 0 & 0 & 2 & e & f \\\\ 0 & 0 & 0 & 0 & g \\end{pmatrix} \\text{ is in REF}",
+      "Variables": {
+        "A": "Matrix of size m × n (the textbook's example matrix in REF)",
+        "a, b, c, d, e, f, g": "Arbitrary real entries of the example matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "(a) All rows consisting entirely of zeros, if any, are at the bottom of the matrix.",
+        "(b) If R_i and R_{i+1} are two successive nonzero rows, the number of zeros preceding the leading element of row i + 1 is greater than the number of zeros preceding the leading element of row i.",
+        "Every matrix is row equivalent to a matrix in REF."
+      ]
+    },
+    {
+      "name": "Reduced Row Echelon Form (RREF)",
+      "expression": "A \\text{ is in RREF} \\iff A \\text{ is in REF, and the leading element of each nonzero row is } 1 \\text{ and is the only nonzero number in its column}",
+      "Variables": {
+        "A": "Matrix of size m × n"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Every m × n matrix is row equivalent to an m × n matrix in RREF."
+      ]
+    },
+    {
+      "name": "Linear Equation in n Variables",
+      "expression": "a_1x_1 + a_2x_2 + \\cdots + a_nx_n = b",
+      "Variables": {
+        "a_1, a_2, \\ldots, a_n": "Coefficients (real numbers)",
+        "x_1, x_2, \\ldots, x_n": "Variables (unknowns)",
+        "b": "Constant term (a real number)",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A linear equation does not involve products of variables, quotients of variables or roots of variables, and all variables occur only to the power one."
+      ]
+    },
+    {
+      "name": "Solution of a Linear Equation",
+      "expression": "a_1c_1 + a_2c_2 + \\cdots + a_nc_n = b",
+      "Variables": {
+        "(c_1, c_2, \\ldots, c_n)": "n-tuple of numbers that is a solution when x_1 = c_1, x_2 = c_2, ..., x_n = c_n is substituted",
+        "a_1, a_2, \\ldots, a_n": "Coefficients (real numbers)",
+        "b": "Constant term (a real number)",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The set of all possible solutions of a linear equation is called the solution set (general solution set)."
+      ]
+    },
+    {
+      "name": "System of m Linear Equations in n Variables",
+      "expression": "\\begin{aligned} a_{11}x_1 + a_{12}x_2 + \\cdots + a_{1n}x_n &= b_1 \\\\ a_{21}x_1 + a_{22}x_2 + \\cdots + a_{2n}x_n &= b_2 \\\\ &\\;\\vdots \\\\ a_{m1}x_1 + a_{m2}x_2 + \\cdots + a_{mn}x_n &= b_m \\end{aligned}",
+      "Variables": {
+        "a_{ij}": "Coefficient of x_j in the i-th equation (real number)",
+        "b_i": "Constant term of the i-th equation (real number)",
+        "x_1, x_2, \\ldots, x_n": "Variables (unknowns)",
+        "m": "Number of equations",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Matrix Form of a System of Linear Equations",
+      "expression": "AX = B, \\quad A = (a_{ij})_{m \\times n}, \\quad X = \\begin{pmatrix} x_1 \\\\ x_2 \\\\ \\vdots \\\\ x_n \\end{pmatrix}, \\quad B = \\begin{pmatrix} b_1 \\\\ b_2 \\\\ \\vdots \\\\ b_m \\end{pmatrix}",
+      "Variables": {
+        "A": "Coefficient matrix of the system, an m × n matrix",
+        "X": "Column matrix of the variables, an n × 1 matrix",
+        "B": "Column matrix of the constant terms, an m × 1 matrix",
+        "a_{ij}": "Coefficient of x_j in the i-th equation",
+        "x_1, x_2, \\ldots, x_n": "Variables (unknowns)",
+        "b_1, b_2, \\ldots, b_m": "Constant terms of the equations",
+        "m": "Number of equations",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Augmented Matrix of a System of Linear Equations",
+      "expression": "(A|B) = \\left(\\begin{array}{cccc|c} a_{11} & a_{12} & \\cdots & a_{1n} & b_1 \\\\ a_{21} & a_{22} & \\cdots & a_{2n} & b_2 \\\\ \\vdots & \\vdots & \\vdots & \\vdots & \\vdots \\\\ a_{m1} & a_{m2} & \\cdots & a_{mn} & b_m \\end{array}\\right)",
+      "Variables": {
+        "(A|B)": "Augmented matrix of the system (B adjoined to A)",
+        "A": "Coefficient matrix (a_{ij})_{m \\times n}",
+        "B": "Column matrix of the constant terms",
+        "a_{ij}": "Coefficient of x_j in the i-th equation",
+        "b_i": "Constant term of the i-th equation",
+        "m": "Number of equations",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless"
+    },
+     {
+      "name": "Definition 3.21: Solution of a System AX = B",
+      "expression": "AC = B, \\quad C = \\begin{pmatrix} c_1 \\\\ c_2 \\\\ \\vdots \\\\ c_n \\end{pmatrix} = (c_1, c_2, \\ldots, c_n)^t",
+      "Variables": {
+        "A": "Coefficient matrix of the system, an m × n matrix",
+        "B": "Column matrix of the constant terms, an m × 1 matrix",
+        "C": "Ordered n-tuple written as a column matrix; it is a solution of AX = B when AC = B",
+        "c_1, c_2, \\ldots, c_n": "Numbers substituted for x_1, x_2, ..., x_n",
+        "m": "Number of equations",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The set of all solutions of AX = B is called the solution set of the system."
+      ]
+    },
+    {
+      "name": "Definition 3.22: Consistent and Inconsistent Systems",
+      "expression": "\\begin{aligned}&\\text{Consistent: } AX = B \\text{ has at least one solution} ; \\\\ &\\text{Inconsistent: } AX = B \\text{ has no solution}\\end{aligned}",
+      "Variables": {
+        "A": "Coefficient matrix of the system",
+        "X": "Column matrix of the variables",
+        "B": "Column matrix of the constant terms"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A consistent system has either only one solution or infinitely many solutions.",
+        "Reducing the equations to a false statement such as 0 = 1 shows that the system is inconsistent."
+      ]
+    },
+    {
+      "name": "Possible Solutions of a System of Two Linear Equations in Two Variables",
+      "expression": "\\begin{aligned} a_1x + b_1y &= c_1 \\\\ a_2x + b_2y &= c_2 \\end{aligned} \\quad \\Longrightarrow \\quad \\text{one solution, no solution, or infinitely many solutions}",
+      "Variables": {
+        "a_1, b_1, c_1": "Coefficients and constant term of the first equation, the line l_1 (a_1 and b_1 not both zero)",
+        "a_2, b_2, c_2": "Coefficients and constant term of the second equation, the line l_2 (a_2 and b_2 not both zero)",
+        "x, y": "Variables (unknowns)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Lines l_1 and l_2 intersect at exactly one point: the system has exactly one solution (the point of intersection).",
+        "Lines l_1 and l_2 are parallel: they do not intersect, so the system has no solution (inconsistent).",
+        "Lines l_1 and l_2 coincide (identical): the system has infinitely many solutions.",
+        "In general, a system of linear equations has either one solution, no solution, or infinitely many solutions."
+      ]
+    },
+    {
+      "name": "Definition 3.23: Homogeneous System of Linear Equations",
+      "expression": "\\begin{aligned}&b_1 = b_2 = \\cdots = b_m = 0 \\iff AX = 0, \\\\ &\\begin{pmatrix} a_{11} & a_{12} & \\cdots & a_{1n} \\\\ a_{21} & a_{22} & \\cdots & a_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{m1} & a_{m2} & \\cdots & a_{mn} \\end{pmatrix}\\begin{pmatrix} x_1 \\\\ x_2 \\\\ \\vdots \\\\ x_n \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 0 \\\\ \\vdots \\\\ 0 \\end{pmatrix}\\end{aligned}",
+      "Variables": {
+        "A": "Coefficient matrix (a_{ij})_{m \\times n}",
+        "X": "Column matrix of the variables x_1, x_2, ..., x_n",
+        "b_1, b_2, \\ldots, b_m": "Constant terms of the equations",
+        "a_{ij}": "Coefficient of x_j in the i-th equation",
+        "0": "Zero column matrix (m × 1)",
+        "m": "Number of equations",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "If at least one b_i is nonzero, the system is called a non-homogeneous system."
+      ]
+    },
+    {
+      "name": "Trivial and Non-Trivial Solutions of a Homogeneous System",
+      "expression": "\\begin{aligned}&x_1 = x_2 = \\cdots = x_n = 0 \\text{ (trivial solution)} ; \\\\ &(x_1, x_2, \\ldots, x_n)^t \\text{ with } x_i \\neq 0 \\text{ for some } i \\text{ (non-trivial solution)}\\end{aligned}",
+      "Variables": {
+        "x_1, x_2, \\ldots, x_n": "Variables (unknowns) of the homogeneous system",
+        "x_i": "The i-th variable, i = 1, 2, ..., n",
+        "n": "Number of variables"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A homogeneous system AX = 0 always has a solution, namely the trivial solution."
+      ]
+    },
+    {
+      "name": "Definition 3.24: Equivalent Systems of Linear Equations",
+      "expression": "AX = B \\text{ and } CX = D \\text{ are equivalent} \\iff \\text{every solution of one system is a solution of the other}",
+      "Variables": {
+        "A": "Coefficient matrix of the first system",
+        "B": "Column matrix of the constant terms of the first system",
+        "C": "Coefficient matrix of the second system",
+        "D": "Column matrix of the constant terms of the second system"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The two systems must be over the real numbers and have the same number of unknowns."
+      ]
+    },
+    {
+      "name": "Row-Equivalent Augmented Matrices and Solutions",
+      "expression": "(A|B) \\cong (C|D) \\Longrightarrow AX = B \\text{ and } CX = D \\text{ have the same solutions}",
+      "Variables": {
+        "(A|B)": "Augmented matrix of the system AX = B",
+        "(C|D)": "Augmented matrix of the system CX = D",
+        "\\cong": "Row equivalence (obtained by elementary row operations)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A system equivalent to AX = B is obtained by applying appropriate elementary row operations to the augmented matrix (A|B)."
+      ]
+    },
+    {
+      "name": "Gaussian Elimination Method",
+      "expression": "(A|B) \\xrightarrow{\\text{elementary row operations}} \\text{REF}",
+      "Variables": {
+        "(A|B)": "Augmented matrix of the system AX = B",
+        "REF": "Row Echelon Form of the augmented matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Solving AX = B by reducing (A|B) into Row Echelon Form (REF) is called the Gaussian Elimination Method."
+      ]
+    },
+    {
+      "name": "Gauss-Jordan Reduction Method",
+      "expression": "(A|B) \\xrightarrow{\\text{elementary row operations}} \\text{RREF}",
+      "Variables": {
+        "(A|B)": "Augmented matrix of the system AX = B",
+        "RREF": "Reduced Row Echelon Form of the augmented matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Solving AX = B by reducing (A|B) into Reduced Row Echelon Form (RREF) is called the Gauss-Jordan Reduction Method."
+      ]
+    },
+    {
+      "name": "Definition 3.25: Invertible Matrix and Inverse of a Matrix",
+      "expression": "AB = I_n = BA \\quad \\Longrightarrow \\quad B = A^{-1}, \\quad AA^{-1} = I_n = A^{-1}A",
+      "Variables": {
+        "A": "Square matrix of order n",
+        "B": "Square matrix of order n that is an inverse of A",
+        "A^{-1}": "Inverse of A",
+        "I_n": "Identity matrix of order n",
+        "n": "Order of the square matrices"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Only square matrices can be invertible.",
+        "If A is invertible, its inverse is unique: if B and C are inverses of A, then B = BI_n = B(AC) = (BA)C = I_nC = C."
+      ]
+    },
+    {
+      "name": "Properties of Invertible Matrices",
+      "expression": "\\begin{aligned}&(A^{-1})^{-1} = A \\,, \\\\ &(A^t)^{-1} = (A^{-1})^t \\,, \\\\ &(AB)^{-1} = B^{-1}A^{-1}\\end{aligned}",
+      "Variables": {
+        "A": "Invertible matrix",
+        "B": "Invertible matrix of the same size as A",
+        "A^{-1}": "Inverse of A",
+        "B^{-1}": "Inverse of B",
+        "A^t": "Transpose of A",
+        "(AB)^{-1}": "Inverse of the product AB"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "A and B must be invertible matrices of the same size.",
+        "A^{-1}, A^t and AB are all invertible when A and B are invertible.",
+        "The inverse of a product reverses the order of the factors."
+      ]
+    },
+    {
+      "name": "Definition 3.26: Nonsingular and Singular Matrices",
+      "expression": "\\begin{aligned}&A \\text{ invertible} \\iff A \\text{ nonsingular}\\, ; \\\\ &A \\text{ not invertible} \\iff A \\text{ singular}\\end{aligned}",
+      "Variables": {
+        "A": "Square matrix"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Finding the Inverse of a Matrix using Elementary Row Operations",
+      "expression": "\\begin{aligned}&(A|I_n) = \\left(\\begin{array}{cccc|cccc} a_{11} & a_{12} & \\cdots & a_{1n} & 1 & 0 & \\cdots & 0 \\\\ a_{21} & a_{22} & \\cdots & a_{2n} & 0 & 1 & \\cdots & 0 \\\\ \\vdots & \\vdots & \\ddots & \\vdots & \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{n1} & a_{n2} & \\cdots & a_{nn} & 0 & 0 & \\cdots & 1 \\end{array}\\right) \\xrightarrow{\\text{row operations}} (B|C)\\, ; \\\\ &B = I_n \\Rightarrow A^{-1} = C\\end{aligned}",
+      "Variables": {
+        "A": "Square matrix of order n",
+        "I_n": "Identity matrix of order n",
+        "(A|I_n)": "n × 2n matrix obtained by augmenting A with I_n",
+        "(B|C)": "Matrix obtained from (A|I_n) by elementary row operations",
+        "B": "Left half of the reduced matrix",
+        "C": "Right half of the reduced matrix",
+        "A^{-1}": "Inverse of A",
+        "n": "Order of the square matrix"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Step 1: augment A with I_n to form (A|I_n).",
+        "Step 2: apply appropriate elementary row operations to reduce (A|I_n) to a matrix (B|C) (the textbook's examples reduce it until the left half is in reduced row echelon form).",
+        "Step 3: if B = I_n, then A is invertible and A^{-1} = C; otherwise A is not invertible."
+      ]
+    },
+    {
+      "name": "Sum of the Angles of a Triangle (used to model applications)",
+      "expression": "x + y + z = 180^\\circ",
+      "Variables": {
+        "x": "Measure of the smallest angle of the triangle",
+        "y": "Measure of the middle angle of the triangle",
+        "z": "Measure of the largest angle of the triangle",
+        "180^\\circ": "Sum of the measures of the three angles of any triangle (constant)"
+      },
+      "siunit": "Degrees (°)",
+      "specialcases": [
+        "Used together with the other given conditions to form a system of linear equations, which is then solved with the augmented matrix and elementary row operations."
+      ]
+    },
+    {
+      "name": "Perimeter of a Triangle (used to model applications)",
+      "expression": "a + b + c = P",
+      "Variables": {
+        "a": "Length of the shortest side of the triangle",
+        "b": "Length of the middle side of the triangle",
+        "c": "Length of the longest side of the triangle",
+        "P": "Perimeter of the triangle (given)"
+      },
+      "siunit": "m (the textbook uses cm)",
+      "specialcases": [
+        "Used together with the other given conditions to form a system of linear equations."
+      ]
+    },
+    {
+      "name": "Mixture (Percentage) Problems (used to model applications)",
+      "expression": "x + y = V, \\quad \\frac{p_1}{100}x + \\frac{p_2}{100}y = \\frac{p}{100}V",
+      "Variables": {
+        "x": "Amount of the first solution needed",
+        "y": "Amount of the second solution needed",
+        "V": "Total amount of the final mixture",
+        "p_1": "Percentage of salt in the first solution",
+        "p_2": "Percentage of salt in the second solution",
+        "p": "Percentage of salt in the final mixture"
+      },
+      "siunit": "Liters (L), as used in the textbook",
+      "specialcases": [
+        "The amount of salt in the final mixture equals the sum of the amounts of salt in the two solutions.",
+        "The two equations form a system of linear equations that can be solved by row reduction of the augmented matrix."
+      ]
+    }
             ]
         },
         {
@@ -60,16 +1254,341 @@
             "title": "Determinants and Their properties",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Determinant of a Matrix of Order 2",
+                    "expression": "\\det(A) = a_{11}a_{22} - a_{12}a_{21}",
+                    "Variables": {
+                        "A": "Square matrix of order 2, A = \\begin{pmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{pmatrix}",
+                        "\\det(A)": "Determinant of matrix A",
+                        "a_{11}, a_{12}, a_{21}, a_{22}": "Entries of matrix A"
+                    },
+                    "siunit": "Dimensionless (scalar value)"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Inverse of a 2x2 Matrix",
+                    "expression": "A^{-1} = \\frac{1}{ad - bc} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}",
+                    "Variables": {
+                        "A^{-1}": "Inverse of matrix A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}",
+                        "a, b, c, d": "Entries of matrix A",
+                        "ad - bc": "Determinant of matrix A"
+                    },
+                    "siunit": "Dimensionless matrix",
+                    "specialcases": [
+                        "ad - bc \\neq 0 (The matrix must be invertible / non-singular)"
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Minor of an Entry",
+                    "expression": "M_{ij} = \\det(A_{ij})",
+                    "Variables": {
+                        "M_{ij}": "Minor of entry a_{ij}",
+                        "A_{ij}": "Submatrix obtained by crossing out the i-th row and j-th column of A",
+                        "\\det(A_{ij})": "Determinant of submatrix A_{ij}"
+                    },
+                    "siunit": "Dimensionless (scalar value)"
+                },
+                {
+                    "name": "Cofactor of an Entry",
+                    "expression": "C_{ij} = (-1)^{i+j} \\det(A_{ij})",
+                    "Variables": {
+                        "C_{ij}": "Cofactor of entry a_{ij}",
+                        "i": "Row index of the entry",
+                        "j": "Column index of the entry",
+                        "\\det(A_{ij})": "Determinant of submatrix A_{ij} (Minor M_{ij})"
+                    },
+                    "siunit": "Dimensionless (scalar value)"
+                },
+                {
+                    "name": "Determinant of a Matrix of Order 3 by Cofactor Expansion along First Row",
+                    "expression": "\\det(A) = a_{11}C_{11} + a_{12}C_{12} + a_{13}C_{13}",
+                    "Variables": {
+                        "A": "Square matrix of order 3",
+                        "\\det(A)": "Determinant of matrix A",
+                        "a_{11}, a_{12}, a_{13}": "Entries in the first row of matrix A",
+                        "C_{11}, C_{12}, C_{13}": "Cofactors corresponding to the entries in the first row"
+                    },
+                    "siunit": "Dimensionless (scalar value)"
+                },
+                {
+                    "name": "Cofactor Expansion of Determinant along Any Row (Theorem 4.1)",
+                    "expression": "\\det(A) = a_{i1}C_{i1} + a_{i2}C_{i2} + a_{i3}C_{i3}",
+                    "Variables": {
+                        "A": "Square matrix of order 3",
+                        "\\det(A)": "Determinant of matrix A",
+                        "i": "Row index along which expansion is performed (i = 1, 2, or 3)",
+                        "a_{i1}, a_{i2}, a_{i3}": "Entries in the i-th row of matrix A",
+                        "C_{i1}, C_{i2}, C_{i3}": "Cofactors corresponding to entries in the i-th row"
+                    },
+                    "siunit": "Dimensionless (scalar value)"
+                },
+                {
+                    "name": "Determinant of a Triangular Matrix",
+                    "expression": "|A| = a_{11} a_{22} ... a_{nn}",
+                    "Variables": {
+                        "A": "Triangular matrix of order n",
+                        "|A|": "Determinant of matrix A",
+                        "a_{11}, a_{22}, ..., a_{nn}": "Diagonal elements of matrix A"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of a Diagonal Matrix",
+                    "expression": "|A| = a_{11} a_{22} ... a_{nn}",
+                    "Variables": {
+                        "A": "Diagonal matrix of order n",
+                        "|A|": "Determinant of matrix A",
+                        "a_{11}, a_{22}, ..., a_{nn}": "Diagonal elements of matrix A"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of the Identity Matrix",
+                    "expression": "|I_n| = 1",
+                    "Variables": {
+                        "I_n": "Identity matrix of order n",
+                        "|I_n|": "Determinant of identity matrix I_n"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Effect of Row Interchange on Determinant",
+                    "expression": "|B| = -|A|",
+                    "Variables": {
+                        "A": "Original square matrix of order n",
+                        "B": "Matrix obtained by interchanging two distinct rows of matrix A",
+                        "|A|": "Determinant of matrix A",
+                        "|B|": "Determinant of matrix B"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Effect of Row Scalar Multiplication on Determinant",
+                    "expression": "|B| = k|A|",
+                    "Variables": {
+                        "A": "Original square matrix of order n",
+                        "B": "Matrix obtained by multiplying one row of matrix A by constant k",
+                        "k": "Scalar constant",
+                        "|A|": "Determinant of matrix A",
+                        "|B|": "Determinant of matrix B"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Effect of Adding Row Multiple on Determinant",
+                    "expression": "|B| = |A|",
+                    "Variables": {
+                        "A": "Original square matrix of order n",
+                        "B": "Matrix obtained by adding a scalar multiple of one row to another row of matrix A",
+                        "|A|": "Determinant of matrix A",
+                        "|B|": "Determinant of matrix B"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of Scalar Multiplication of a Matrix",
+                    "expression": "|kA| = k^n|A|",
+                    "Variables": {
+                        "A": "Square matrix of order n",
+                        "k": "Scalar constant",
+                        "n": "Order of the square matrix A",
+                        "|A|": "Determinant of matrix A",
+                        "|kA|": "Determinant of matrix kA"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of a Transpose Matrix",
+                    "expression": "\\det(A) = \\det(A^t)",
+                    "Variables": {
+                        "A": "Square matrix of order n",
+                        "A^t": "Transpose of matrix A",
+                        "\\det(A)": "Determinant of matrix A",
+                        "\\det(A^t)": "Determinant of matrix A^t"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of Matrix Product",
+                    "expression": "\\det(AB) = \\det(A) \\det(B)",
+                    "Variables": {
+                        "A": "Square matrix of order n",
+                        "B": "Square matrix of order n",
+                        "AB": "Product of matrices A and B",
+                        "\\det(A)": "Determinant of matrix A",
+                        "\\det(B)": "Determinant of matrix B",
+                        "\\det(AB)": "Determinant of product matrix AB"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of Product of Three Matrices",
+                    "expression": "|ABC| = |A||B||C|",
+                    "Variables": {
+                        "A": "Square matrix of order n",
+                        "B": "Square matrix of order n",
+                        "C": "Square matrix of order n",
+                        "|A|": "Determinant of matrix A",
+                        "|B|": "Determinant of matrix B",
+                        "|C|": "Determinant of matrix C",
+                        "|ABC|": "Determinant of product matrix ABC"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of Matrix Power",
+                    "expression": "\\det(A^k) = (\\det A)^k",
+                    "Variables": {
+                        "A": "Square matrix of order n",
+                        "k": "Positive integer exponent",
+                        "\\det(A)": "Determinant of matrix A",
+                        "\\det(A^k)": "Determinant of matrix A raised to power k"
+                    },
+                    "siunit": "Dimensionless scalar"
+                },
+                {
+                    "name": "Determinant of Matrix Inverse",
+                    "expression": "\\det(A^{-1}) = \\frac{1}{\\det(A)}",
+                    "Variables": {
+                        "A": "Invertible square matrix of order n",
+                        "A^{-1}": "Inverse of matrix A",
+                        "\\det(A)": "Determinant of matrix A",
+                        "\\det(A^{-1})": "Determinant of inverse matrix A^{-1}"
+                    },
+                    "siunit": "Dimensionless scalar",
+                    "specialcases": [
+                        "Matrix A must be invertible (det(A) != 0)"
+                    ]
+                },
+                {
+                    "name": "Adjoint of a Matrix",
+                    "expression": "Adj(A) = (C_{ij})_{n\\times n}^t",
+                    "Variables": {
+                        "A": "Square matrix of order n, A = (a_{ij})_{n\\times n}",
+                        "C_{ij}": "Cofactor of the element a_{ij}, C_{ij} = (-1)^{i+j} \\det(A_{ij})",
+                        "A_{ij}": "Submatrix of A formed by deleting the i-th row and j-th column",
+                        "t": "Transpose of a matrix"
+                    },
+                    "siunit": "Dimensionless (Matrix)"
+                },
+                {
+                    "name": "Relationship between Matrix, Adjoint, and Determinant",
+                    "expression": "A(Adj(A)) = (Adj(A))A = \\det(A)I_n",
+                    "Variables": {
+                        "A": "Square matrix of order n",
+                        "Adj(A)": "Adjoint matrix of A",
+                        "\\det(A)": "Determinant of matrix A",
+                        "I_n": "Identity matrix of order n"
+                    },
+                    "siunit": "Dimensionless (Matrix)"
+                },
+                {
+                    "name": "Inverse of a Square Matrix",
+                    "expression": "A^{-1} = \\frac{1}{\\det(A)}Adj(A) = \\frac{1}{|A|}Adj(A)",
+                    "Variables": {
+                        "A^{-1}": "Inverse of matrix A",
+                        "\\det(A)": "Determinant of matrix A",
+                        "|A|": "Determinant of matrix A",
+                        "Adj(A)": "Adjoint matrix of A"
+                    },
+                    "siunit": "Dimensionless (Matrix)",
+                    "specialcases": [
+                        "A is invertible if and only if \\det(A) \\neq 0",
+                        "A is singular if and only if \\det(A) = 0"
+                    ]
+                },
+                {
+                    "name": "Matrix Solution of System of Linear Equations",
+                    "expression": "X = A^{-1}B",
+                    "Variables": {
+                        "X": "Column matrix of variables",
+                        "A^{-1}": "Inverse of the coefficient matrix A",
+                        "B": "Column matrix of constants"
+                    },
+                    "siunit": "Dimensionless (Matrix)",
+                    "specialcases": [
+                        "Valid when the coefficient matrix A is invertible"
+                    ]
+                },
+                {
+                    "name": "Cramer's Rule for Two Variables",
+                    "expression": "x = \\frac{\\begin{vmatrix} e & b \\\\ f & d \\end{vmatrix}}{ad - bc}, \\quad y = \\frac{\\begin{vmatrix} a & e \\\\ c & f \\end{vmatrix}}{ad - bc}",
+                    "Variables": {
+                        "x": "First variable",
+                        "y": "Second variable",
+                        "a": "Coefficient of x in first equation",
+                        "b": "Coefficient of y in first equation",
+                        "c": "Coefficient of x in second equation",
+                        "d": "Coefficient of y in second equation",
+                        "e": "Constant term of first equation",
+                        "f": "Constant term of second equation"
+                    },
+                    "siunit": "Dimensionless (Scalar values)",
+                    "specialcases": [
+                        "Requires ad - bc \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Cramer's Rule for Three Variables",
+                    "expression": "x = \\frac{D_x}{D}, \\quad y = \\frac{D_y}{D}, \\quad z = \\frac{D_z}{D}",
+                    "Variables": {
+                        "x": "First variable",
+                        "y": "Second variable",
+                        "z": "Third variable",
+                        "D": "Determinant of coefficient matrix, D = \\begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\end{vmatrix}",
+                        "D_x": "Determinant obtained by replacing the first column of D with constant vector B, D_x = \\begin{vmatrix} b_1 & a_{12} & a_{13} \\\\ b_2 & a_{22} & a_{23} \\\\ b_3 & a_{32} & a_{33} \\end{vmatrix}",
+                        "D_y": "Determinant obtained by replacing the second column of D with constant vector B, D_y = \\begin{vmatrix} a_{11} & b_1 & a_{13} \\\\ a_{21} & b_2 & a_{23} \\\\ a_{31} & b_3 & a_{33} \\end{vmatrix}",
+                        "D_z": "Determinant obtained by replacing the third column of D with constant vector B, D_z = \\begin{vmatrix} a_{11} & a_{12} & b_1 \\\\ a_{21} & a_{22} & b_2 \\\\ a_{31} & a_{32} & b_3 \\end{vmatrix}"
+                    },
+                    "siunit": "Dimensionless (Scalar values)",
+                    "specialcases": [
+                        "Requires D \\neq 0"
+                    ]
+                },
+                {
+                    "name": "Interpolating Polynomial",
+                    "expression": "p(x) = a + bx + cx^2",
+                    "Variables": {
+                        "p(x)": "Interpolating polynomial of degree at most two",
+                        "a": "Coefficient constant term",
+                        "b": "Coefficient of x",
+                        "c": "Coefficient of x^2",
+                        "x": "Independent variable"
+                    },
+                    "siunit": "Dimensionless"
+                },
+                {
+                    "name": "Area of a Triangle in the xy-Plane",
+                    "expression": "\\text{Area}(\\Delta ABC) = \\pm \\frac{1}{2} \\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}",
+                    "Variables": {
+                        "\\text{Area}(\\Delta ABC)": "Area of the triangle",
+                        "x_1, y_1": "Coordinates of vertex A",
+                        "x_2, y_2": "Coordinates of vertex B",
+                        "x_3, y_3": "Coordinates of vertex C"
+                    },
+                    "siunit": "Square units",
+                    "specialcases": [
+                        "Use +1/2 if the determinant is greater than 0",
+                        "Use -1/2 if the determinant is less than 0"
+                    ]
+                },
+                {
+                    "name": "Test for Collinear Points in the xy-Plane",
+                    "expression": "\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0",
+                    "Variables": {
+                        "x_1, y_1": "Coordinates of point A",
+                        "x_2, y_2": "Coordinates of point B",
+                        "x_3, y_3": "Coordinates of point C"
+                    },
+                    "siunit": "Dimensionless"
+                },
+                {
+                    "name": "Two Point Form of Equation of a Line in the xy-Plane",
+                    "expression": "\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\end{vmatrix} = 0",
+                    "Variables": {
+                        "x, y": "Coordinates of an arbitrary point on the line",
+                        "x_1, y_1": "Coordinates of the first given point P",
+                        "x_2, y_2": "Coordinates of the second given point Q"
+                    },
+                    "siunit": "Dimensionless"
                 }
             ]
         },
@@ -77,18 +1596,993 @@
             "number": 5,
             "title": "Vectors",
             "formulas": [
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                },
-                {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
-                }
+                   {
+      "name": "Coordinate and Column Form of a Vector (Initial Point at the Origin)",
+      "expression": "\\mathbf{v} = \\overrightarrow{OQ} = (x, y) = \\begin{pmatrix} x \\\\ y \\end{pmatrix}, \\quad m = \\frac{y}{x}",
+      "Variables": {
+        "\\mathbf{v}": "Vector in the plane",
+        "O": "Initial point (origin), O = (0, 0)",
+        "Q": "Terminal point of the vector, Q = (x, y)",
+        "x": "First component of the vector (x-coordinate of Q)",
+        "y": "Second component of the vector (y-coordinate of Q)",
+        "m": "Slope that gives the direction of the vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Coordinate and Column Form of a Vector (Initial Point P)",
+      "expression": "\\mathbf{v} = \\overrightarrow{PQ} = (x_2 - x_1,\\; y_2 - y_1) = \\begin{pmatrix} x_2 - x_1 \\\\ y_2 - y_1 \\end{pmatrix}, \\quad m = \\frac{y_2 - y_1}{x_2 - x_1}",
+      "Variables": {
+        "\\mathbf{v}": "Vector in the plane",
+        "P": "Initial point, P = (x_1, y_1)",
+        "Q": "Terminal point, Q = (x_2, y_2)",
+        "x_1, y_1": "Coordinates of the initial point P",
+        "x_2, y_2": "Coordinates of the terminal point Q",
+        "x_2 - x_1,\\; y_2 - y_1": "Components of the vector",
+        "m": "Slope of the line along which the vector points (gives its direction)"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Zero Vector",
+      "expression": "\\mathbf{v} = (0, 0) = \\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}",
+      "Variables": {
+        "\\mathbf{v}": "Zero vector"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Holds when both the initial and terminal points lie at the origin"
+      ]
+    },
+    {
+      "name": "Parallelogram Method of Addition of Vectors (Head-to-Tail Method)",
+      "expression": "\\mathbf{r} = \\mathbf{u} + \\mathbf{v}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Two vectors being added",
+        "\\mathbf{r}": "Resultant vector (sum), from the tail of u to the head of v"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Translate v so that its tail coincides with the head of u; the directed segment from the tail of u to the head of v is u + v (triangular law of vector addition)"
+      ]
+    },
+    {
+      "name": "Commutative Property of Vector Addition",
+      "expression": "\\mathbf{u} + \\mathbf{v} = \\mathbf{v} + \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Any two vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Associative Property of Vector Addition",
+      "expression": "(\\mathbf{u} + \\mathbf{v}) + \\mathbf{w} = \\mathbf{u} + (\\mathbf{v} + \\mathbf{w})",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Any three vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Transitive Property of Equality of Vectors",
+      "expression": "\\mathbf{u} = \\mathbf{v} \\text{ and } \\mathbf{v} = \\mathbf{w} \\Rightarrow \\mathbf{u} = \\mathbf{w}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Any three vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Property of the Zero Vector",
+      "expression": "\\mathbf{u} + \\mathbf{0} = \\mathbf{0} + \\mathbf{u} = \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}": "Any vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Addition of Vectors in Component Form",
+      "expression": "\\mathbf{u} = (x_1, y_1),\\ \\mathbf{v} = (x_2, y_2) \\Rightarrow \\mathbf{u} + \\mathbf{v} = (x_1 + x_2,\\; y_1 + y_2)",
+      "Variables": {
+        "\\mathbf{u}": "First vector with components x_1 and y_1",
+        "\\mathbf{v}": "Second vector with components x_2 and y_2",
+        "x_1, y_1": "Components of u",
+        "x_2, y_2": "Components of v"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Subtraction of Vectors",
+      "expression": "\\mathbf{u} - \\mathbf{v} = \\mathbf{u} + (-\\mathbf{v}) = (x_1 - x_2,\\; y_1 - y_2) \\text{ for } \\mathbf{u} = (x_1, y_1),\\ \\mathbf{v} = (x_2, y_2)",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors, with u = (x_1, y_1) and v = (x_2, y_2)",
+        "-\\mathbf{v}": "Negative of v (v reversed)",
+        "x_1, y_1": "Components of u",
+        "x_2, y_2": "Components of v"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Parallelogram method: reverse v and add it to u",
+        "Triangular law: draw u and v with coinciding initial points; u - v is the vector from the terminal point of v to the terminal point of u",
+        "Subtract the corresponding components of the vectors"
+      ]
+    },
+    {
+      "name": "Sum of a Vector and its Negative",
+      "expression": "\\mathbf{v} + (-\\mathbf{v}) = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{v}": "Any non-zero vector",
+        "-\\mathbf{v}": "Negative of v",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Subtraction of Vectors is Not Commutative",
+      "expression": "\\mathbf{u} - \\mathbf{v} \\neq \\mathbf{v} - \\mathbf{u} \\text{ (in general)}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Unlike addition, the order of the vectors matters in subtraction"
+      ]
+    },
+    {
+      "name": "Subtraction of Vectors is Not Associative",
+      "expression": "(\\mathbf{u} - \\mathbf{v}) - \\mathbf{w} \\neq \\mathbf{u} - (\\mathbf{v} - \\mathbf{w}) \\text{ (in general)}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Unlike addition, the grouping of vectors matters in subtraction"
+      ]
+    },
+    {
+      "name": "Scalar Multiplication of a Vector",
+      "expression": "k\\mathbf{v} = k(v_1, v_2) = (kv_1,\\; kv_2)",
+      "Variables": {
+        "k": "Scalar",
+        "\\mathbf{v}": "Vector, v = (v_1, v_2)",
+        "v_1, v_2": "Components of v"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "k\\mathbf{v} has the same direction as v if k > 0 and the opposite direction if k < 0",
+        "If k = 0 or v = 0, then kv = 0",
+        "The magnitude of kv is |k| times the magnitude of v (see Theorem 5.3, property 1)"
+      ]
+    },
+    {
+      "name": "Magnitude of a Scalar Multiple of a Vector",
+      "expression": "|k_1\\mathbf{u}| = |k_1||\\mathbf{u}|",
+      "Variables": {
+        "k_1": "Scalar",
+        "\\mathbf{u}": "Vector",
+        "|k_1|": "Absolute value of the scalar",
+        "|\\mathbf{u}|": "Magnitude of the vector u"
+      },
+      "siunit": "Depends on the quantities involved"
+    },
+    {
+      "name": "Associative Property of Scalar Multiplication",
+      "expression": "k_1(k_2\\mathbf{u}) = (k_1 k_2)\\mathbf{u}",
+      "Variables": {
+        "k_1, k_2": "Scalars",
+        "\\mathbf{u}": "Vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Distributive Property of Scalar Multiplication",
+      "expression": "(k_1 + k_2)\\mathbf{u} = k_1\\mathbf{u} + k_2\\mathbf{u}, \\quad k_1(\\mathbf{u} + \\mathbf{v}) = k_1\\mathbf{u} + k_1\\mathbf{v}",
+      "Variables": {
+        "k_1, k_2": "Scalars",
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Identity Property of Scalar Multiplication",
+      "expression": "1 \\cdot \\mathbf{u} = \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}": "Vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Multiplicative Property of 0",
+      "expression": "0 \\cdot \\mathbf{u} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Standard Unit Vectors i and j",
+      "expression": "\\mathbf{i} = (1, 0), \\quad \\mathbf{j} = (0, 1), \\quad \\mathbf{u} = (a, b) = (a, 0) + (0, b) = a(1, 0) + b(0, 1) = a\\mathbf{i} + b\\mathbf{j}",
+      "Variables": {
+        "\\mathbf{i}": "Standard unit vector along the x-axis, i = (1, 0)",
+        "\\mathbf{j}": "Standard unit vector along the y-axis, j = (0, 1)",
+        "\\mathbf{u}": "Vector with initial point O(0, 0) and terminal point P(a, b)",
+        "a, b": "Components of u (coordinates of P)"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Position Vector of a Vector AB",
+      "expression": "\\mathbf{u} = (x_2 - x_1,\\; y_2 - y_1) = (x_2 - x_1)\\mathbf{i} + (y_2 - y_1)\\mathbf{j}",
+      "Variables": {
+        "\\mathbf{u}": "Position vector of AB",
+        "(x_1, y_1)": "Initial point A of the vector AB",
+        "(x_2, y_2)": "Terminal point B of the vector AB",
+        "\\mathbf{i}, \\mathbf{j}": "Standard unit vectors, i = (1, 0) and j = (0, 1)"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Norm (Magnitude) of a Vector",
+      "expression": "|\\mathbf{u}| = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}",
+      "Variables": {
+        "|\\mathbf{u}|": "Norm (magnitude) of u = (x_2 - x_1)i + (y_2 - y_1)j",
+        "x_1, y_1": "Coordinates of the initial point",
+        "x_2, y_2": "Coordinates of the terminal point"
+      },
+      "siunit": "Depends on the quantities involved"
+    },
+    {
+      "name": "Unit Vector",
+      "expression": "\\hat{\\mathbf{u}} = \\mathbf{u} \\times \\frac{1}{|\\mathbf{u}|}, \\quad |\\hat{\\mathbf{u}}| = 1",
+      "Variables": {
+        "\\hat{\\mathbf{u}}": "Unit vector in the direction of u (read as u cap)",
+        "\\mathbf{u}": "Non-zero vector",
+        "|\\mathbf{u}|": "Magnitude of u"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "u must be a non-zero vector",
+        "Unit vectors are generally used to denote the direction of a vector"
+      ]
+    },
+    {
+      "name": "Two-Dimensional Vector as a Linear Combination of i and j, and its Magnitude",
+      "expression": "\\mathbf{u} = x\\mathbf{i} + y\\mathbf{j}, \\quad |\\mathbf{u}| = OA = \\sqrt{x^2 + y^2}",
+      "Variables": {
+        "\\mathbf{u}": "Vector in two dimensions",
+        "x, y": "Scalars (components of u)",
+        "\\mathbf{i}, \\mathbf{j}": "Standard unit vectors, i = (1, 0) and j = (0, 1)",
+        "OA": "Length (norm) of the vector OA, equal to |u|"
+      },
+      "siunit": "Depends on the quantities involved",
+      "specialcases": [
+        "In this case u is said to be expressed as a linear combination of i and j"
+      ]
+    },
+    {
+      "name": "Parallel Vectors",
+      "expression": "\\mathbf{u} = k\\mathbf{v}, \\quad k \\neq 0",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Two vectors",
+        "k": "Non-zero scalar"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "If k > 0, u and v are in the same direction",
+        "If k < 0, u and v are in opposite directions",
+        "To test parallelism for vectors in i, j form, check whether their components are scalar multiples of each other"
+      ]
+    },
+    {
+      "name": "Equality of Vectors",
+      "expression": "\\mathbf{u} = u_1\\mathbf{i} + u_2\\mathbf{j},\\ \\mathbf{v} = v_1\\mathbf{i} + v_2\\mathbf{j}:\\quad \\mathbf{u} = \\mathbf{v} \\iff u_1 = v_1 \\text{ and } u_2 = v_2",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "u_1, u_2": "Components of u",
+        "v_1, v_2": "Components of v",
+        "\\mathbf{i}, \\mathbf{j}": "Standard unit vectors, i = (1, 0) and j = (0, 1)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Two or more vectors are equal if they have the same magnitude and the same direction"
+      ]
+    },
+    {
+      "name": "Scalar (Dot) Product of Two Vectors",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = |\\mathbf{u}||\\mathbf{v}|\\cos\\theta",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "|\\mathbf{u}|, |\\mathbf{v}|": "Magnitudes of u and v",
+        "\\theta": "Angle between u and v"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The tails of the two vectors must coincide",
+        "The angle θ is always chosen to lie between 0 and π",
+        "The dot product is a scalar, not a vector"
+      ]
+    },
+    {
+      "name": "Relation between Degrees and Radians",
+      "expression": "45^\\circ = \\frac{\\pi}{4},\\quad 90^\\circ = \\frac{\\pi}{2},\\quad 180^\\circ = \\pi,\\quad 270^\\circ = \\frac{3\\pi}{2},\\quad 360^\\circ = 2\\pi",
+      "Variables": {
+        "\\pi": "Radian measure of a straight angle, \\pi radians = 180^\\circ"
+      },
+      "siunit": "Degrees (°) or radians (rad)"
+    },
+    {
+      "name": "Dot Products of the Standard Unit Vectors",
+      "expression": "\\mathbf{i} \\cdot \\mathbf{j} = 0, \\quad \\mathbf{i} \\cdot \\mathbf{i} = \\mathbf{j} \\cdot \\mathbf{j} = 1",
+      "Variables": {
+        "\\mathbf{i}": "Standard unit vector, i = (1, 0)",
+        "\\mathbf{j}": "Standard unit vector, j = (0, 1)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "i · j = 0 since cos(π/2) = 0",
+        "i · i = j · j = 1 since cos(0) = 1"
+      ]
+    },
+    {
+      "name": "Dot Product with the Zero Vector",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = 0 \\text{ if } \\mathbf{u} = \\mathbf{0} \\text{ or } \\mathbf{v} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Dot Product of a Vector with Itself",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{u} > 0 \\text{ if } \\mathbf{u} \\neq \\mathbf{0}, \\qquad \\mathbf{u} \\cdot \\mathbf{u} = 0 \\text{ if } \\mathbf{u} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Commutative Property of the Dot Product",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = \\mathbf{v} \\cdot \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Dot Product of Parallel Vectors",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = |\\mathbf{u}||\\mathbf{v}| \\text{ (same direction)}, \\qquad \\mathbf{u} \\cdot \\mathbf{v} = -|\\mathbf{u}||\\mathbf{v}| \\text{ (opposite direction)}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Parallel vectors",
+        "|\\mathbf{u}|, |\\mathbf{v}|": "Magnitudes of u and v"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Applies only when u and v are parallel"
+      ]
+    },
+    {
+      "name": "Dot Product of a Vector with Itself and its Magnitude",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{u} = |\\mathbf{u}|^2, \\quad \\mathbf{u}^2 \\text{ means } |\\mathbf{u}|^2",
+      "Variables": {
+        "\\mathbf{u}": "Any vector",
+        "|\\mathbf{u}|": "Magnitude of u"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Condition for Perpendicular (Orthogonal) Vectors",
+      "expression": "\\mathbf{u} \\perp \\mathbf{v} \\Rightarrow \\mathbf{u} \\cdot \\mathbf{v} = 0",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Perpendicular (orthogonal) vectors"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Follows from cos(π/2) = 0"
+      ]
+    },
+    {
+      "name": "Cosine of the Angle between Two Vectors",
+      "expression": "\\cos\\theta = \\frac{\\mathbf{u} \\cdot \\mathbf{v}}{|\\mathbf{u}||\\mathbf{v}|}",
+      "Variables": {
+        "\\theta": "Angle between u and v",
+        "\\mathbf{u}, \\mathbf{v}": "Non-zero vectors",
+        "|\\mathbf{u}|, |\\mathbf{v}|": "Magnitudes of u and v"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "u and v must both be non-zero vectors"
+      ]
+    },
+    {
+      "name": "Scalar Factor in the Dot Product",
+      "expression": "k(\\mathbf{u} \\cdot \\mathbf{v}) = (k\\mathbf{u}) \\cdot \\mathbf{v} = \\mathbf{u} \\cdot (k\\mathbf{v})",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "k": "Scalar"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Distributive Property of the Dot Product",
+      "expression": "\\mathbf{u} \\cdot (\\mathbf{v} + \\mathbf{w}) = \\mathbf{u} \\cdot \\mathbf{v} + \\mathbf{u} \\cdot \\mathbf{w}, \\quad (\\mathbf{v} + \\mathbf{w}) \\cdot \\mathbf{u} = \\mathbf{v} \\cdot \\mathbf{u} + \\mathbf{w} \\cdot \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Dot Product in Component Form",
+      "expression": "\\mathbf{u} = (u_1, u_2),\\ \\mathbf{v} = (v_1, v_2) \\Rightarrow \\mathbf{u} \\cdot \\mathbf{v} = u_1 v_1 + u_2 v_2",
+      "Variables": {
+        "\\mathbf{u}": "Vector with components u_1 and u_2",
+        "\\mathbf{v}": "Vector with components v_1 and v_2",
+        "u_1, u_2": "Components of u",
+        "v_1, v_2": "Components of v"
+      },
+      "siunit": "Dimensionless"
+    },
+     {
+      "name": "Position Vector of a Point in Space",
+      "expression": "\\overrightarrow{OP} = x\\mathbf{i} + y\\mathbf{j} + z\\mathbf{k} = (x, y, z) \\quad \\left(\\text{in the plane: } \\overrightarrow{OP} = x\\mathbf{i} + y\\mathbf{j}\\right)",
+      "Variables": {
+        "\\overrightarrow{OP}": "Vector with initial point at the origin O and terminal point P",
+        "x, y, z": "Coordinates of the terminal point P(x, y, z)",
+        "\\mathbf{i}, \\mathbf{j}, \\mathbf{k}": "Standard unit vectors along the positive x-, y- and z-axes"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Perpendicular Components of a Vector in Space",
+      "expression": "\\overrightarrow{OP} = \\overrightarrow{OC} + \\overrightarrow{OB} + \\overrightarrow{OD} = (x, 0, 0) + (0, y, 0) + (0, 0, z)",
+      "Variables": {
+        "\\overrightarrow{OP}": "Vector from the origin to P(x, y, z)",
+        "\\overrightarrow{OC}": "Component along the x-axis, terminal point C(x, 0, 0)",
+        "\\overrightarrow{OB}": "Component along the y-axis, terminal point B(0, y, 0)",
+        "\\overrightarrow{OD}": "Component along the z-axis, terminal point D(0, 0, z)"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Standard Unit Vectors in Space",
+      "expression": "\\mathbf{i} = (1, 0, 0), \\quad \\mathbf{j} = (0, 1, 0), \\quad \\mathbf{k} = (0, 0, 1)",
+      "Variables": {
+        "\\mathbf{i}": "Unit vector in the direction of the positive x-axis",
+        "\\mathbf{j}": "Unit vector in the direction of the positive y-axis",
+        "\\mathbf{k}": "Unit vector in the direction of the positive z-axis"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Magnitude of a Vector in Space (initial point at the origin)",
+      "expression": "|\\mathbf{u}| = \\sqrt{x^2 + y^2 + z^2}, \\quad \\text{where } \\mathbf{u} = x\\mathbf{i} + y\\mathbf{j} + z\\mathbf{k}",
+      "Variables": {
+        "\\mathbf{u}": "Vector with initial point at the origin and terminal point Q(x, y, z)",
+        "x, y, z": "Coordinates of the terminal point Q (components of the vector)"
+      },
+      "siunit": "Depends on the quantities involved"
+    },
+    {
+      "name": "Magnitude of a Vector in Space (general initial point)",
+      "expression": "|\\mathbf{u}| = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}",
+      "Variables": {
+        "\\mathbf{u}": "Vector with initial point P(x_1, y_1, z_1) and terminal point Q(x_2, y_2, z_2)",
+        "x_1, y_1, z_1": "Coordinates of the initial point P",
+        "x_2, y_2, z_2": "Coordinates of the terminal point Q"
+      },
+      "siunit": "Depends on the quantities involved"
+    },
+    {
+      "name": "Determinant of a 2 by 2 Matrix",
+      "expression": "\\begin{vmatrix} u_1 & u_2 \\\\ v_1 & v_2 \\end{vmatrix} = u_1 v_2 - u_2 v_1",
+      "Variables": {
+        "u_1, u_2": "Entries of the first row",
+        "v_1, v_2": "Entries of the second row"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Determinant of a 3 by 3 Matrix",
+      "expression": "\\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ w_1 & w_2 & w_3 \\end{vmatrix} = u_1 \\begin{vmatrix} v_2 & v_3 \\\\ w_2 & w_3 \\end{vmatrix} - u_2 \\begin{vmatrix} v_1 & v_3 \\\\ w_1 & w_3 \\end{vmatrix} + u_3 \\begin{vmatrix} v_1 & v_2 \\\\ w_1 & w_2 \\end{vmatrix}",
+      "Variables": {
+        "u_1, u_2, u_3": "Entries of the first row",
+        "v_1, v_2, v_3": "Entries of the second row",
+        "w_1, w_2, w_3": "Entries of the third row"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Each u_i is multiplied by the 2 by 2 determinant left after deleting the row and column containing u_i"
+      ]
+    },
+    {
+      "name": "Definition 5.7: Cross Product",
+      "expression": "\\mathbf{u} \\times \\mathbf{v} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\end{vmatrix} = \\begin{vmatrix} u_2 & u_3 \\\\ v_2 & v_3 \\end{vmatrix}\\mathbf{i} - \\begin{vmatrix} u_1 & u_3 \\\\ v_1 & v_3 \\end{vmatrix}\\mathbf{j} + \\begin{vmatrix} u_1 & u_2 \\\\ v_1 & v_2 \\end{vmatrix}\\mathbf{k} = (u_2 v_3 - u_3 v_2)\\mathbf{i} - (u_1 v_3 - u_3 v_1)\\mathbf{j} + (u_1 v_2 - u_2 v_1)\\mathbf{k}",
+      "Variables": {
+        "\\mathbf{u}": "First vector, \\mathbf{u} = u_1\\mathbf{i} + u_2\\mathbf{j} + u_3\\mathbf{k}",
+        "\\mathbf{v}": "Second vector, \\mathbf{v} = v_1\\mathbf{i} + v_2\\mathbf{j} + v_3\\mathbf{k}",
+        "u_1, u_2, u_3": "Components of \\mathbf{u}",
+        "v_1, v_2, v_3": "Components of \\mathbf{v}",
+        "\\mathbf{i}, \\mathbf{j}, \\mathbf{k}": "Standard unit vectors along the x-, y- and z-axes"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Defined for two non-zero vectors in three dimensions",
+        "The result is a vector at right angles to both \\mathbf{u} and \\mathbf{v}"
+      ]
+    },
+    {
+      "name": "Theorem 5.6 (1): Anticommutativity",
+      "expression": "\\mathbf{u} \\times \\mathbf{v} = -(\\mathbf{v} \\times \\mathbf{u})",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (2): Multiplication by Scalars",
+      "expression": "(r\\mathbf{u}) \\times \\mathbf{v} = r(\\mathbf{u} \\times \\mathbf{v}) = \\mathbf{u} \\times (r\\mathbf{v})",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "r": "Scalar"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (3): Distributivity",
+      "expression": "\\mathbf{u} \\times (\\mathbf{v} + \\mathbf{w}) = \\mathbf{u} \\times \\mathbf{v} + \\mathbf{u} \\times \\mathbf{w}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (4): Orthogonal Properties",
+      "expression": "(\\mathbf{u} \\times \\mathbf{v}) \\cdot \\mathbf{u} = (\\mathbf{u} \\times \\mathbf{v}) \\cdot \\mathbf{v} = 0",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (5): Cross Product of the Zero Vector",
+      "expression": "\\mathbf{u} \\times \\mathbf{0} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (6): Cross Product of a Vector with Itself",
+      "expression": "\\mathbf{u} \\times \\mathbf{u} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (7): Cross Product of the Unit Vectors",
+      "expression": "\\mathbf{i} \\times \\mathbf{i} = \\mathbf{j} \\times \\mathbf{j} = \\mathbf{k} \\times \\mathbf{k} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{i}, \\mathbf{j}, \\mathbf{k}": "Standard unit vectors along the x-, y- and z-axes",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.6 (8): Triple Scalar Product",
+      "expression": "\\mathbf{u} \\cdot (\\mathbf{v} \\times \\mathbf{w}) = (\\mathbf{u} \\times \\mathbf{v}) \\cdot \\mathbf{w}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Cross Products of the Standard Unit Vectors (Note)",
+      "expression": "\\mathbf{i} \\times \\mathbf{j} = \\mathbf{k}, \\quad \\mathbf{j} \\times \\mathbf{k} = \\mathbf{i}, \\quad \\mathbf{k} \\times \\mathbf{i} = \\mathbf{j}, \\quad \\mathbf{j} \\times \\mathbf{i} = -\\mathbf{k}, \\quad \\mathbf{k} \\times \\mathbf{j} = -\\mathbf{i}, \\quad \\mathbf{i} \\times \\mathbf{k} = -\\mathbf{j}",
+      "Variables": {
+        "\\mathbf{i}, \\mathbf{j}, \\mathbf{k}": "Standard unit vectors along the x-, y- and z-axes"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Theorem 5.7: Area of a Parallelogram",
+      "expression": "A = |\\mathbf{u} \\times \\mathbf{v}|",
+      "Variables": {
+        "A": "Area of the parallelogram with adjacent sides \\mathbf{u} and \\mathbf{v}",
+        "\\mathbf{u}, \\mathbf{v}": "Vectors represented by directed line segments with the same initial point"
+      },
+      "siunit": "Square units",
+      "specialcases": [
+        "\\mathbf{u} \\times \\mathbf{v} is perpendicular (orthogonal) to both \\mathbf{u} and \\mathbf{v}, and points in a direction perpendicular to the plane through \\mathbf{u} and \\mathbf{v}"
+      ]
+    },
+    {
+      "name": "Theorem 5.8: Magnitude of the Cross Product",
+      "expression": "|\\mathbf{u} \\times \\mathbf{v}| = |\\mathbf{u}||\\mathbf{v}|\\sin\\theta, \\quad 0 \\le \\theta \\le \\pi",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "\\theta": "Angle between \\mathbf{u} and \\mathbf{v}"
+      },
+      "siunit": "Depends on the quantities involved",
+      "specialcases": [
+        "\\mathbf{u} \\times \\mathbf{v} is perpendicular to both \\mathbf{u} and \\mathbf{v}, and its orientation is determined by the right-hand rule"
+      ]
+    },
+    {
+      "name": "Area of a Parallelogram (Base and Altitude Form)",
+      "expression": "A = |\\mathbf{u} \\times \\mathbf{v}| = |\\mathbf{u}||\\mathbf{v}|\\sin\\theta",
+      "Variables": {
+        "A": "Area of the parallelogram",
+        "\\mathbf{u}": "Vector along the base; base length is |\\mathbf{u}|",
+        "\\mathbf{v}": "Second adjacent side; altitude is |\\mathbf{v}|\\sin\\theta",
+        "\\theta": "Angle between \\mathbf{u} and \\mathbf{v}"
+      },
+      "siunit": "Square units"
+    },
+    {
+      "name": "Angle Between Two Vectors (Section 5.4)",
+      "expression": "\\cos\\theta = \\frac{\\mathbf{u} \\cdot \\mathbf{v}}{|\\mathbf{u}||\\mathbf{v}|}, \\quad \\theta = \\cos^{-1}\\left(\\frac{\\mathbf{u} \\cdot \\mathbf{v}}{|\\mathbf{u}||\\mathbf{v}|}\\right)",
+      "Variables": {
+        "\\theta": "Angle between \\mathbf{u} and \\mathbf{v}",
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "\\mathbf{u} \\cdot \\mathbf{v}": "Dot (scalar) product of \\mathbf{u} and \\mathbf{v}",
+        "|\\mathbf{u}|, |\\mathbf{v}|": "Magnitudes of \\mathbf{u} and \\mathbf{v}"
+      },
+      "siunit": "Degrees (°)"
+    },
+    {
+      "name": "Work Done by a Force",
+      "expression": "W = \\mathbf{F} \\cdot \\mathbf{S} = |\\mathbf{F}||\\mathbf{S}|\\cos\\theta",
+      "Variables": {
+        "W": "Work done by the force",
+        "\\mathbf{F}": "Force vector",
+        "\\mathbf{S}": "Displacement vector",
+        "\\theta": "Angle between the force and the line of motion"
+      },
+      "siunit": "J"
+    },
+    {
+      "name": "Area of a Triangle Using the Cross Product",
+      "expression": "A = \\frac{1}{2}\\left|\\overrightarrow{PQ} \\times \\overrightarrow{PR}\\right|",
+      "Variables": {
+        "A": "Area of triangle PQR",
+        "\\overrightarrow{PQ}, \\overrightarrow{PR}": "Vectors along two sides of the triangle from vertex P (adjacent sides of the parallelogram)"
+      },
+      "siunit": "Square units",
+      "specialcases": [
+        "The area of the triangle is half the area of the parallelogram with adjacent sides \\overrightarrow{PQ} and \\overrightarrow{PR}"
+      ]
+    },
+    {
+      "name": "Torque",
+      "expression": "\\boldsymbol{\\tau} = \\mathbf{r} \\times \\mathbf{F}, \\quad |\\boldsymbol{\\tau}| = |\\mathbf{r} \\times \\mathbf{F}| = |\\mathbf{r}||\\mathbf{F}|\\sin\\theta, \\quad \\boldsymbol{\\tau} = |\\boldsymbol{\\tau}|\\,\\mathbf{n}",
+      "Variables": {
+        "\\boldsymbol{\\tau}": "Torque vector",
+        "\\mathbf{r}": "Position vector (from the centre of the bolt to the point where the force is applied)",
+        "\\mathbf{F}": "Force vector",
+        "\\theta": "Angle between \\mathbf{r} and \\mathbf{F}",
+        "\\mathbf{n}": "Unit vector along the axis of the torque"
+      },
+      "siunit": "N·m",
+      "specialcases": [
+        "For a right-threaded bolt, \\mathbf{n} is directed down into the page (the direction in which the bolt is tightened)"
+      ]
+    },
+    {
+      "name": "Direction Vector of a Line Through Two Points",
+      "expression": "\\mathbf{v} = \\overrightarrow{r_1} - \\overrightarrow{r_0} = (x_1 - x_0,\\; y_1 - y_0)",
+      "Variables": {
+        "\\mathbf{v}": "Direction vector of the line L (parallel to L)",
+        "\\overrightarrow{r_0}": "Position vector of R_0(x_0, y_0)",
+        "\\overrightarrow{r_1}": "Position vector of R_1(x_1, y_1)",
+        "x_0, y_0": "Coordinates of R_0",
+        "x_1, y_1": "Coordinates of R_1"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Vector Equation of a Line",
+      "expression": "\\overrightarrow{r} = \\overrightarrow{r_0} + t\\mathbf{v}, \\quad (x, y) = (x_0, y_0) + t(p, q) = (x_0 + tp,\\; y_0 + tq)",
+      "Variables": {
+        "\\overrightarrow{r}": "Position vector of any point R(x, y) on the line L",
+        "\\overrightarrow{r_0}": "Position vector of the given point R_0(x_0, y_0) on L",
+        "t": "Scalar parameter, t \\in \\mathbb{R}",
+        "\\mathbf{v}": "Direction vector of the line, \\mathbf{v} = (p, q)",
+        "p, q": "Components of the direction vector"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "t \\in \\mathbb{R} and \\mathbf{v} \\neq \\mathbf{0}"
+      ]
+    },
+    {
+      "name": "Parametric Equations of a Line",
+      "expression": "x = x_0 + tp, \\quad y = y_0 + tq",
+      "Variables": {
+        "x, y": "Coordinates of any point on the line",
+        "x_0, y_0": "Coordinates of the given point R_0 on the line",
+        "p, q": "Components of the direction vector \\mathbf{v} = (p, q)",
+        "t": "Parameter, t \\in \\mathbb{R}"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "t \\in \\mathbb{R} and (p, q) \\neq (0, 0)"
+      ]
+    },
+    {
+      "name": "Standard Equations of a Line",
+      "expression": "\\frac{x - x_0}{p} = \\frac{y - y_0}{q}",
+      "Variables": {
+        "x, y": "Coordinates of any point on the line",
+        "x_0, y_0": "Coordinates of the given point R_0 on the line",
+        "p, q": "Components of the direction vector \\mathbf{v} = (p, q)"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Defined only when p and q are both different from 0 (obtained by eliminating t from t = \\frac{x - x_0}{p} and t = \\frac{y - y_0}{q})"
+      ]
+    },
+    {
+      "name": "Equation of a Circle in Position-Vector Form",
+      "expression": "|\\overrightarrow{r} - \\overrightarrow{c}| = r \\;\\Rightarrow\\; (\\overrightarrow{r} - \\overrightarrow{c}) \\cdot (\\overrightarrow{r} - \\overrightarrow{c}) = r^2 \\;\\Rightarrow\\; \\overrightarrow{r} \\cdot \\overrightarrow{r} - 2\\overrightarrow{r} \\cdot \\overrightarrow{c} + \\overrightarrow{c} \\cdot \\overrightarrow{c} = r^2",
+      "Variables": {
+        "\\overrightarrow{r}": "Position vector of any point R(x, y) on the circle",
+        "\\overrightarrow{c}": "Position vector of the centre C(x_0, y_0)",
+        "r": "Radius of the circle, r > 0"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Component form: (x, y) \\cdot (x, y) - 2(x, y) \\cdot (x_0, y_0) + (x_0, y_0) \\cdot (x_0, y_0) = r^2"
+      ]
+    },
+    {
+      "name": "Standard Equation of a Circle",
+      "expression": "(x - x_0)^2 + (y - y_0)^2 = r^2",
+      "Variables": {
+        "x, y": "Coordinates of any point on the circle",
+        "x_0, y_0": "Coordinates of the centre",
+        "r": "Radius of the circle, r > 0"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "General Form of the Equation of a Circle",
+      "expression": "x^2 + y^2 + Ax + By + C = 0, \\quad A = -2x_0, \\; B = -2y_0, \\; C = x_0^2 + y_0^2 - r^2",
+      "Variables": {
+        "x, y": "Coordinates of any point on the circle",
+        "A": "Coefficient of x, A = -2x_0",
+        "B": "Coefficient of y, B = -2y_0",
+        "C": "Constant term, C = x_0^2 + y_0^2 - r^2",
+        "x_0, y_0": "Coordinates of the centre",
+        "r": "Radius of the circle"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Equation of the Tangent Line to a Circle",
+      "expression": "\\overrightarrow{R_1 R} \\cdot \\overrightarrow{C R_1} = 0 \\;\\Rightarrow\\; (x - x_1,\\; y - y_1) \\cdot (x_1 - x_0,\\; y_1 - y_0) = 0 \\;\\Rightarrow\\; (x - x_0)(x_1 - x_0) + (y - y_0)(y_1 - y_0) = r^2",
+      "Variables": {
+        "x, y": "Coordinates of any point R(x, y) on the tangent line L",
+        "x_0, y_0": "Coordinates of the centre C of the circle",
+        "x_1, y_1": "Coordinates of the point of tangency R_1",
+        "r": "Radius of the circle, r > 0"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The radius CR_1 is perpendicular (orthogonal) to the tangent L at the point of tangency R_1",
+        "R_1(x_1, y_1) must lie on the circle: (x_1 - x_0)^2 + (y_1 - y_0)^2 = r^2"
+      ]
+    },
+    {
+      "name": "Tangent Line to a Circle Centred at the Origin",
+      "expression": "x x_1 + y y_1 = r^2",
+      "Variables": {
+        "x, y": "Coordinates of any point on the tangent line",
+        "x_1, y_1": "Coordinates of the point of tangency",
+        "r": "Radius of the circle"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Applies only when the circle is centred at the origin"
+      ]
+    },
+    {
+      "name": "Diagonals of a Parallelogram and the Rhombus Condition",
+      "expression": "\\overrightarrow{OC} \\cdot \\overrightarrow{AB} = (\\mathbf{u} + \\mathbf{v}) \\cdot (\\mathbf{v} - \\mathbf{u}) = |\\mathbf{v}|^2 - |\\mathbf{u}|^2",
+      "Variables": {
+        "\\overrightarrow{OC}": "Diagonal from O, \\overrightarrow{OC} = \\mathbf{u} + \\mathbf{v}",
+        "\\overrightarrow{AB}": "Other diagonal, \\overrightarrow{AB} = \\mathbf{v} - \\mathbf{u}",
+        "\\mathbf{u}": "Side vector \\overrightarrow{OA}",
+        "\\mathbf{v}": "Side vector \\overrightarrow{OB}"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "The diagonals meet at right angles (scalar product 0) if and only if |\\mathbf{u}| = |\\mathbf{v}|, that is, the parallelogram is a rhombus"
+      ]
+    },
+    {
+      "name": "Components of a Vector from its Magnitude and Angle",
+      "expression": "\\mathbf{v} = |\\mathbf{v}|\\cos\\theta\\,\\mathbf{i} + |\\mathbf{v}|\\sin\\theta\\,\\mathbf{j}",
+      "Variables": {
+        "\\mathbf{v}": "Vector (for example a velocity)",
+        "|\\mathbf{v}|": "Magnitude of \\mathbf{v}",
+        "\\theta": "Angle of \\mathbf{v} measured from the horizontal",
+        "\\mathbf{i}, \\mathbf{j}": "Unit vectors in the horizontal and vertical directions"
+      },
+      "siunit": "Depends on the quantities involved",
+      "specialcases": [
+        "|\\mathbf{v}|\\cos\\theta is the horizontal component and |\\mathbf{v}|\\sin\\theta is the vertical component"
+      ]
+    },
+    {
+      "name": "Summary 1(d): Zero Vector",
+      "expression": "|\\mathbf{0}| = 0",
+      "Variables": {
+        "\\mathbf{0}": "Zero (null) vector, whose direction is indeterminate"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 1(e): Unit Vector",
+      "expression": "|\\mathbf{u}| = 1",
+      "Variables": {
+        "\\mathbf{u}": "Unit vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 2(a): Commutativity of Vector Addition",
+      "expression": "\\mathbf{u} + \\mathbf{v} = \\mathbf{v} + \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 2(b): Associativity of Vector Addition",
+      "expression": "(\\mathbf{u} + \\mathbf{v}) + \\mathbf{w} = \\mathbf{u} + (\\mathbf{v} + \\mathbf{w})",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 2(c): Additive Identity",
+      "expression": "\\mathbf{u} + \\mathbf{0} = \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 2(d): Additive Inverse",
+      "expression": "\\mathbf{u} + (-\\mathbf{u}) = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "-\\mathbf{u}": "Negative of \\mathbf{u}",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 2(e): Transitivity of Equality of Vectors",
+      "expression": "\\text{if } \\mathbf{u} = \\mathbf{v} \\text{ and } \\mathbf{v} = \\mathbf{w}, \\text{ then } \\mathbf{u} = \\mathbf{w}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 3(a): Magnitude of a Scalar Multiple",
+      "expression": "|k_1\\mathbf{u}| = |k_1||\\mathbf{u}|",
+      "Variables": {
+        "k_1": "Scalar",
+        "\\mathbf{u}": "Vector"
+      },
+      "siunit": "Depends on the quantities involved"
+    },
+    {
+      "name": "Summary 3(b): Associative Property of Scalar Multiplication",
+      "expression": "k_1(k_2\\mathbf{u}) = (k_1 k_2)\\mathbf{u}",
+      "Variables": {
+        "k_1, k_2": "Scalars",
+        "\\mathbf{u}": "Vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 3(c): Distributive Property of Scalar Multiplication",
+      "expression": "(k_1 + k_2)\\mathbf{u} = k_1\\mathbf{u} + k_2\\mathbf{u}, \\quad k_1(\\mathbf{u} + \\mathbf{v}) = k_1\\mathbf{u} + k_1\\mathbf{v}",
+      "Variables": {
+        "k_1, k_2": "Scalars",
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 3(d): Identity Property of Scalar Multiplication",
+      "expression": "1\\mathbf{u} = \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}": "Vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 3(e): Multiplicative Property of Zero",
+      "expression": "0\\mathbf{u} = \\mathbf{0}",
+      "Variables": {
+        "\\mathbf{u}": "Vector",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 4: Scalar (Dot) Product",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = |\\mathbf{u}||\\mathbf{v}|\\cos\\theta",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "\\theta": "Angle between \\mathbf{u} and \\mathbf{v}"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 4(a): Commutativity of the Scalar Product",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = \\mathbf{v} \\cdot \\mathbf{u}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 4(b): Scalar Multiplication and the Scalar Product",
+      "expression": "k(\\mathbf{u} \\cdot \\mathbf{v}) = (k\\mathbf{u}) \\cdot \\mathbf{v} = \\mathbf{u} \\cdot (k\\mathbf{v})",
+      "Variables": {
+        "k": "Scalar",
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 4(c): Distributivity of the Scalar Product",
+      "expression": "\\mathbf{u} \\cdot (\\mathbf{v} + \\mathbf{w}) = \\mathbf{u} \\cdot \\mathbf{v} + \\mathbf{u} \\cdot \\mathbf{w}",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}, \\mathbf{w}": "Vectors"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 4(d): Scalar Product with the Zero Vector",
+      "expression": "\\text{if } \\mathbf{u} = \\mathbf{0} \\text{ or } \\mathbf{v} = \\mathbf{0}, \\text{ then } \\mathbf{u} \\cdot \\mathbf{v} = 0",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors",
+        "\\mathbf{0}": "Zero vector"
+      },
+      "siunit": "Dimensionless"
+    },
+    {
+      "name": "Summary 4(e): Condition for Orthogonal Vectors",
+      "expression": "\\mathbf{u} \\perp \\mathbf{v} \\iff \\mathbf{u} \\cdot \\mathbf{v} = 0",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors"
+      },
+      "siunit": "Dimensionless",
+      "specialcases": [
+        "Two vectors are orthogonal if their scalar product is 0"
+      ]
+    },
+    {
+      "name": "Summary 4(f): Scalar Product in Component Form (Plane)",
+      "expression": "\\mathbf{u} \\cdot \\mathbf{v} = u_1 v_1 + u_2 v_2, \\quad \\mathbf{u} = (u_1, u_2), \\; \\mathbf{v} = (v_1, v_2)",
+      "Variables": {
+        "\\mathbf{u}, \\mathbf{v}": "Vectors in the plane",
+        "u_1, u_2": "Components of \\mathbf{u}",
+        "v_1, v_2": "Components of \\mathbf{v}"
+      },
+      "siunit": "Dimensionless"
+    }
             ]
         },
         {
@@ -96,16 +2590,209 @@
             "title": "Transformations of the Plane",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Translation of a point by a vector T=(a,b)",
+                    "expression": "P'(x', y') = (x + a, y + b)",
+                    "Variables": {
+                        "P'(x', y')": "Coordinates of the image point P'",
+                        "x": "x-coordinate of the original point P",
+                        "y": "y-coordinate of the original point P",
+                        "a": "Horizontal component of the translation vector T",
+                        "b": "Vertical component of the translation vector T"
+                    },
+                    "siunit": "dimensionless coordinate point",
+                    "specialcases": [
+                        "The origin (0,0) is translated to (a, b)"
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Translation of a point by a vector defined by two points P(a,b) and Q(c,d)",
+                    "expression": "R'(x', y') = (x + c - a, y + d - b)",
+                    "Variables": {
+                        "R'(x', y')": "Coordinates of the image point R'",
+                        "x": "x-coordinate of the original point R",
+                        "y": "y-coordinate of the original point R",
+                        "a": "x-coordinate of the initial point P of vector PQ",
+                        "b": "y-coordinate of the initial point P of vector PQ",
+                        "c": "x-coordinate of the terminal point Q of vector PQ",
+                        "d": "y-coordinate of the terminal point Q of vector PQ"
+                    },
+                    "siunit": "dimensionless coordinate point",
+                    "specialcases": [
+                        "The origin (0,0) is translated to (c - a, d - b)"
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Reflection in the x-axis",
+                    "expression": "M(x, y) = (x, -y)",
+                    "Variables": {
+                        "x": "x-coordinate of original point",
+                        "y": "y-coordinate of original point"
+                    },
+                    "siunit": "unitless (coordinates of a point)"
+                },
+                {
+                    "name": "Reflection in the y-axis",
+                    "expression": "M(x, y) = (-x, y)",
+                    "Variables": {
+                        "x": "x-coordinate of original point",
+                        "y": "y-coordinate of original point"
+                    },
+                    "siunit": "unitless (coordinates of a point)"
+                },
+                {
+                    "name": "Reflection in the line y = x",
+                    "expression": "M(x, y) = (y, x)",
+                    "Variables": {
+                        "x": "x-coordinate of original point",
+                        "y": "y-coordinate of original point"
+                    },
+                    "siunit": "unitless (coordinates of a point)"
+                },
+                {
+                    "name": "Reflection in the line y = -x",
+                    "expression": "M(x, y) = (-y, -x)",
+                    "Variables": {
+                        "x": "x-coordinate of original point",
+                        "y": "y-coordinate of original point"
+                    },
+                    "siunit": "unitless (coordinates of a point)"
+                },
+                {
+                    "name": "Equation and Slope of Line of Reflection through Origin",
+                    "expression": "m = \\tan \\theta, \\quad y = mx",
+                    "Variables": {
+                        "m": "Slope of line L",
+                        "\\theta": "Angle of inclination of line L with positive x-axis",
+                        "x": "x-coordinate",
+                        "y": "y-coordinate"
+                    },
+                    "siunit": "unitless (equation of a line / slope)"
+                },
+                {
+                    "name": "Polar Coordinates of Point and Image under Reflection",
+                    "expression": "x = r \\cos \\alpha, \\quad y = r \\sin \\alpha, \\quad x' = r \\cos(2\\theta - \\alpha), \\quad y' = r \\sin(2\\theta - \\alpha)",
+                    "Variables": {
+                        "r": "Distance from origin to point A or image A'",
+                        "\\alpha": "Angle measured counter-clockwise from positive x-axis to vector OA",
+                        "\\theta": "Angle of inclination of the reflection line L with positive x-axis",
+                        "x": "x-coordinate of point A",
+                        "y": "y-coordinate of point A",
+                        "x'": "x-coordinate of image A'",
+                        "y'": "y-coordinate of image A'"
+                    },
+                    "siunit": "unitless (coordinates of points)"
+                },
+                {
+                    "name": "Trigonometric Identities for Sum and Difference of Angles",
+                    "expression": "\\sin(\\alpha \\pm \\beta) = \\sin \\alpha \\cos \\beta \\pm \\cos \\alpha \\sin \\beta, \\quad \\cos(\\alpha \\pm \\beta) = \\cos \\alpha \\cos \\beta \\mp \\sin \\alpha \\sin \\beta",
+                    "Variables": {
+                        "\\alpha": "First angle",
+                        "\\beta": "Second angle"
+                    },
+                    "siunit": "unitless (trigonometric identities)"
+                },
+                {
+                    "name": "Coordinates of Image reflected about y = mx",
+                    "expression": "x' = x \\cos 2\\theta + y \\sin 2\\theta = (r \\cos \\alpha) \\cos 2\\theta + (r \\sin \\alpha) \\sin 2\\theta, \\quad y' = x \\sin 2\\theta - y \\cos 2\\theta = (r \\cos \\alpha) \\sin 2\\theta - (r \\sin \\alpha) \\cos 2\\theta",
+                    "Variables": {
+                        "x'": "x-coordinate of reflected point P'",
+                        "y'": "y-coordinate of reflected point P'",
+                        "x": "x-coordinate of original point P",
+                        "y": "y-coordinate of original point P",
+                        "\\theta": "Angle of inclination of the line L: y = mx",
+                        "r": "Distance from origin to point P",
+                        "\\alpha": "Angle from positive x-axis to vector OP"
+                    },
+                    "siunit": "unitless (coordinates of a point)"
+                },
+                {
+                    "name": "Slope of Perpendicular Line in Reflection",
+                    "expression": "m_{\\perp} = -\\frac{1}{m}",
+                    "Variables": {
+                        "m_{\\perp}": "Slope of the line segment joining a point and its reflected image",
+                        "m": "Slope of the reflection line L"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Rotation about the Origin",
+                    "expression": "R_{\\theta}(x,y) = (x', y') = (x\\cos\\theta - y\\sin\\theta, x\\sin\\theta + y\\cos\\theta)",
+                    "Variables": {
+                        "x": "Original x-coordinate",
+                        "y": "Original y-coordinate",
+                        "\\theta": "Angle of rotation",
+                        "x'": "Image x-coordinate, x' = x\\cos\\theta - y\\sin\\theta",
+                        "y'": "Image y-coordinate, y' = x\\sin\\theta + y\\cos\\theta"
+                    },
+                    "siunit": "dimensionless coordinate pair"
+                },
+                {
+                    "name": "Rotation through 90 degrees (pi/2) about the Origin",
+                    "expression": "R_{\\frac{\\pi}{2}}(x,y) = (-y, x)",
+                    "Variables": {
+                        "x": "Original x-coordinate",
+                        "y": "Original y-coordinate"
+                    },
+                    "siunit": "dimensionless coordinate pair",
+                    "specialcases": [
+                        "Counter-clockwise rotation through an angle theta = pi/2 (90 degrees) about the origin"
+                    ]
+                },
+                {
+                    "name": "Rotation through 180 degrees (pi) about the Origin",
+                    "expression": "R_{\\pi}(x,y) = (-x, -y)",
+                    "Variables": {
+                        "x": "Original x-coordinate",
+                        "y": "Original y-coordinate"
+                    },
+                    "siunit": "dimensionless coordinate pair",
+                    "specialcases": [
+                        "Rotation through an angle theta = pi (180 degrees) about the origin"
+                    ]
+                },
+                {
+                    "name": "Rotation through 270 degrees (3pi/2) about the Origin",
+                    "expression": "R_{\\frac{3\\pi}{2}}(x,y) = (y, -x)",
+                    "Variables": {
+                        "x": "Original x-coordinate",
+                        "y": "Original y-coordinate"
+                    },
+                    "siunit": "dimensionless coordinate pair",
+                    "specialcases": [
+                        "Rotation through an angle theta = 3pi/2 (270 degrees) about the origin"
+                    ]
+                },
+                {
+                    "name": "Rotation about an Arbitrary Point (a, b)",
+                    "expression": "x_3' = a + x_2' = a + x_1'\\cos\\theta - y_1'\\sin\\theta = a + (x - a)\\cos\\theta - (y - b)\\sin\\theta",
+                    "Variables": {
+                        "x": "Original x-coordinate",
+                        "y": "Original y-coordinate",
+                        "a": "x-coordinate of the center of rotation",
+                        "b": "y-coordinate of the center of rotation",
+                        "\\theta": "Angle of rotation",
+                        "x_1'": "x-coordinate after initial translation, x_1' = x - a",
+                        "y_1'": "y-coordinate after initial translation, y_1' = y - b",
+                        "x_2'": "x-coordinate after rotation about origin, x_2' = x_1'\\cos\\theta - y_1'\\sin\\theta",
+                        "x_3'": "Final image x-coordinate"
+                    },
+                    "siunit": "dimensionless coordinate"
+                },
+                {
+                    "name": "y-coordinate for Rotation about an Arbitrary Point (a, b)",
+                    "expression": "y_3' = b + y_2' = b + x_1'\\sin\\theta + y_1'\\cos\\theta = b + (x - a)\\sin\\theta + (y - b)\\cos\\theta",
+                    "Variables": {
+                        "x": "Original x-coordinate",
+                        "y": "Original y-coordinate",
+                        "a": "x-coordinate of the center of rotation",
+                        "b": "y-coordinate of the center of rotation",
+                        "\\theta": "Angle of rotation",
+                        "x_1'": "x-coordinate after initial translation, x_1' = x - a",
+                        "y_1'": "y-coordinate after initial translation, y_1' = y - b",
+                        "y_2'": "y-coordinate after rotation about origin, y_2' = x_1'\\sin\\theta + y_1'\\cos\\theta",
+                        "y_3'": "Final image y-coordinate"
+                    },
+                    "siunit": "dimensionless coordinate"
                 }
             ]
         },
@@ -114,16 +2801,319 @@
             "title": "Statistics",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Class width",
+                    "expression": "w = \\frac{\\text{Largest Value in ungrouped data} - \\text{Smallest Value in ungrouped data}}{\\text{number of classes required}}",
+                    "Variables": {
+                        "w": "Class width",
+                        "\\text{Largest Value in ungrouped data}": "Maximum value in the dataset",
+                        "\\text{Smallest Value in ungrouped data}": "Minimum value in the dataset",
+                        "\\text{number of classes required}": "Total number of desired classes"
+                    },
+                    "siunit": "Same unit as the data values"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Class mark (Midpoint)",
+                    "expression": "m_{i} = \\frac{\\text{lower class boundary} + \\text{upper class boundary}}{2}",
+                    "Variables": {
+                        "m_{i}": "Class mark (midpoint) of a class"
+                    },
+                    "siunit": "Same unit as the data variable"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Class width",
+                    "expression": "\\text{Class width} = \\frac{\\text{Largest Value in ungrouped data} - \\text{Smallest Value in ungrouped data}}{\\text{number of classes required}}",
+                    "Variables": {
+                        "\\text{Class width}": "Width or interval of each class"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Mean for Ungrouped Data (Individual Values)",
+                    "expression": "\\overline{X} = \\frac{x_{1} + x_{2} + x_{3} + \\dots + x_{n}}{n}",
+                    "Variables": {
+                        "\\overline{X}": "Mean of a set of data",
+                        "x_{1}, x_{2}, \\dots, x_{n}": "Data items",
+                        "n": "Number of items contained in the data set"
+                    },
+                    "siunit": "Same unit as the data items"
+                },
+                {
+                    "name": "Mean for Ungrouped Data (with Frequencies)",
+                    "expression": "\\overline{X} = \\frac{f_{1}x_{1} + f_{2}x_{2} + \\dots + f_{n}x_{n}}{f_{1} + f_{2} + \\dots + f_{n}}",
+                    "Variables": {
+                        "\\overline{X}": "Mean of a set of data",
+                        "x_{1}, x_{2}, \\dots, x_{n}": "Data items",
+                        "f_{1}, f_{2}, \\dots, f_{n}": "Frequencies of the data items"
+                    },
+                    "siunit": "Same unit as the data items"
+                },
+                {
+                    "name": "Mean for Grouped Data",
+                    "expression": "\\overline{X} = \\frac{f_{1}m_{1} + f_{2}m_{2} + f_{3}m_{3} + \\dots + f_{n}m_{n}}{f_{1} + f_{2} + \\dots + f_{n}}",
+                    "Variables": {
+                        "\\overline{X}": "Mean of the grouped data",
+                        "f_{i}": "Frequency of the i-th class",
+                        "m_{i}": "Midpoint (class mark) of the i-th class"
+                    },
+                    "siunit": "Same unit as the data items"
+                },
+                {
+                    "name": "Mean of Grouped Frequency Distribution",
+                    "expression": "\\overline{x} = \\frac{f_{1}m_{1} + f_{2}m_{2} + f_{3}m_{3} + \\dots + f_{i}m_{i}}{f_{1} + f_{2} + f_{3} + \\dots + f_{i}}",
+                    "Variables": {
+                        "\\overline{x}": "Mean of the grouped frequency distribution",
+                        "f_{i}": "Frequency of the i-th class",
+                        "m_{i}": "Class mark (midpoint) of the i-th class"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Class Mark (Midpoint)",
+                    "expression": "m_{i} = \\frac{\\text{lower class boundary} + \\text{upper class boundary}}{2}",
+                    "Variables": {
+                        "m_{i}": "Class mark (midpoint) of a class"
+                    },
+                    "siunit": "Same unit as the class boundaries"
+                },
+                {
+                    "name": "Median of Ungrouped Data (Odd Number of Observations)",
+                    "expression": "\\tilde{X} = \\left(\\frac{n+1}{2}\\right)^{\\text{th}}\\text{ observation}",
+                    "Variables": {
+                        "\\tilde{X}": "Median of ungrouped data",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "Same unit as the data observations",
+                    "specialcases": [
+                        "Used when the number of observations n is odd."
+                    ]
+                },
+                {
+                    "name": "Median of Ungrouped Data (Even Number of Observations)",
+                    "expression": "\\tilde{X} = \\frac{\\left(\\frac{n}{2}\\right)^{\\text{th}}\\text{ observation} + \\left(\\frac{n}{2}+1\\right)^{\\text{th}}\\text{ observation}}{2}",
+                    "Variables": {
+                        "\\tilde{X}": "Median of ungrouped data",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "Same unit as the data observations",
+                    "specialcases": [
+                        "Used when the number of observations n is even."
+                    ]
+                },
+                {
+                    "name": "Median of Grouped Frequency Distribution",
+                    "expression": "\\tilde{X} = B_{L} + \\left(\\frac{\\frac{n}{2} - cf_{B}}{fc}\\right)i",
+                    "Variables": {
+                        "\\tilde{X}": "Median of grouped data",
+                        "B_{L}": "Lower limit of the class containing the median (median class)",
+                        "n": "Total number of observations",
+                        "cf_{B}": "Cumulative frequency in the class preceding the class containing the median",
+                        "fc": "Number of observations (frequency) in the class containing the median",
+                        "i": "Size of the class interval (width of the median class)"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Interquartile Range",
+                    "expression": "IQR = Q_{3} - Q_{1}",
+                    "Variables": {
+                        "IQR": "Interquartile range",
+                        "Q_{3}": "Third quartile (upper quartile)",
+                        "Q_{1}": "First quartile (lower quartile)"
+                    },
+                    "siunit": "Same unit as the data values"
+                },
+                {
+                    "name": "Quartile for Ungrouped Data (Odd Number of Observations)",
+                    "expression": "Q_{k} = \\left(\\frac{k(n+1)}{4}\\right)^{\\text{th}}\\text{ item}",
+                    "Variables": {
+                        "Q_{k}": "k-th quartile, where k = 1, 2, 3",
+                        "k": "Quartile number (1 for lower quartile, 2 for median, 3 for upper quartile)",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "Same unit as the data values",
+                    "specialcases": [
+                        "Used when the number of observations n is odd."
+                    ]
+                },
+                {
+                    "name": "Quartile for Ungrouped Data (Even Number of Observations)",
+                    "expression": "Q_{k} = \\left(\\frac{\\left(\\frac{kn}{4}\\right) + \\left(\\frac{kn}{4}+1\\right)}{2}\\right)^{\\text{th}}\\text{ item}",
+                    "Variables": {
+                        "Q_{k}": "k-th quartile, where k = 1, 2, 3",
+                        "k": "Quartile number (1 for lower quartile, 2 for median, 3 for upper quartile)",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "Same unit as the data values",
+                    "specialcases": [
+                        "Used when the number of observations n is even."
+                    ]
+                },
+                {
+                    "name": "Decile for Ungrouped Data (Odd Number of Observations)",
+                    "expression": "D_{j} = \\left(\\frac{j(n+1)}{10}\\right)^{\\text{th}}\\text{ item}",
+                    "Variables": {
+                        "D_{j}": "j-th decile, where j = 1, 2, \\dots, 9",
+                        "j": "Decile number (j = 1, 2, 3, 4, 5, 6, 7, 8, 9)",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "Same unit as the data values",
+                    "specialcases": [
+                        "Used when the number of observations n is odd."
+                    ]
+                },
+                {
+                    "name": "Decile for Ungrouped Data (Even Number of Observations)",
+                    "expression": "D_{j} = \\left(\\frac{\\left(\\frac{jn}{10}\\right) + \\left(\\frac{jn}{10}+1\\right)}{2}\\right)^{\\text{th}}\\text{ item}",
+                    "Variables": {
+                        "D_{j}": "j-th decile, where j = 1, 2, \\dots, 9",
+                        "j": "Decile number (j = 1, 2, 3, 4, 5, 6, 7, 8, 9)",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "Same unit as the data values",
+                    "specialcases": [
+                        "Used when the number of observations n is even."
+                    ]
+                },
+                {
+                    "name": "Percentile for Ungrouped Data (Odd Number of Observations)",
+                    "expression": "P_j = \\left(\\frac{j(n+1)}{100}\\right)^{\\text{th}} \\text{ item}",
+                    "Variables": {
+                        "P_j": "j-th percentile",
+                        "j": "Percentile position (j = 1, 2, ..., 99)",
+                        "n": "Number of observations"
+                    },
+                    "siunit": "Item position / data value unit",
+                    "specialcases": [
+                        "The number of observations (n) is odd."
+                    ]
+                },
+                {
+                    "name": "Percentile for Ungrouped Data (Even Number of Observations)",
+                    "expression": "P_j = \\left(\\frac{\\left(\\frac{jn}{100}\\right)+\\left(\\frac{jn}{100}+1\\right)}{2}\\right)^{\\text{th}} \\text{ item}",
+                    "Variables": {
+                        "P_j": "j-th percentile",
+                        "j": "Percentile position (j = 1, 2, ..., 99)",
+                        "n": "Number of observations"
+                    },
+                    "siunit": "Item position / data value unit",
+                    "specialcases": [
+                        "The number of observations (n) is even."
+                    ]
+                },
+                {
+                    "name": "Quartile for Grouped Data",
+                    "expression": "Q_k = B_L + \\left(\\frac{\\frac{kn}{4} - cf_B}{f_c}\\right)i",
+                    "Variables": {
+                        "Q_k": "k-th quartile",
+                        "k": "Quartile number (k = 1, 2, 3)",
+                        "B_L": "Lower class limit of the k-th quartile class",
+                        "n": "Number of observations",
+                        "cf_B": "Cumulative frequency before the k-th quartile class",
+                        "f_c": "Number of observations (frequency) in the k-th quartile class",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Data value unit"
+                },
+                {
+                    "name": "Interquartile Range",
+                    "expression": "IQR = Q_3 - Q_1",
+                    "Variables": {
+                        "IQR": "Interquartile range",
+                        "Q_3": "Third quartile",
+                        "Q_1": "First quartile"
+                    },
+                    "siunit": "Data value unit"
+                },
+                {
+                    "name": "Decile for Grouped Data",
+                    "expression": "D_j = B_L + \\left(\\frac{\\frac{jn}{10} - cf_B}{f_c}\\right)i",
+                    "Variables": {
+                        "D_j": "j-th decile",
+                        "j": "Decile number (j = 1, 2, 3, ..., 9)",
+                        "B_L": "Lower class limit of the j-th decile class",
+                        "n": "Number of observations",
+                        "cf_B": "Cumulative frequency before the j-th decile class",
+                        "f_c": "Number of observations (frequency) in the j-th decile class",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Data value unit"
+                },
+                {
+                    "name": "Percentile for Grouped Data",
+                    "expression": "P_j = B_L + \\left(\\frac{\\frac{jn}{100} - cf_B}{f_c}\\right)i",
+                    "Variables": {
+                        "P_j": "j-th percentile",
+                        "j": "Percentile number (j = 1, 2, 3, ..., 99)",
+                        "B_L": "Lower class limit of the j-th percentile class",
+                        "n": "Number of observations",
+                        "cf_B": "Cumulative frequency before the j-th percentile class",
+                        "f_c": "Number of observations (frequency) in the j-th percentile class",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Data value unit"
+                },
+                {
+                    "name": "Mode for Grouped Data",
+                    "expression": "\\hat{X} = B_L + \\left(\\frac{d_1}{d_1 + d_2}\\right)i",
+                    "Variables": {
+                        "\\hat{X}": "Mode",
+                        "B_L": "Lower class limit of the modal class",
+                        "d_1": "Difference between the frequency of the modal class (f_{mo}) and the frequency of the preceding class (f_1), d_1 = f_{mo} - f_1",
+                        "d_2": "Difference between the frequency of the modal class (f_{mo}) and the frequency of the subsequent class (f_2), d_2 = f_{mo} - f_2",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Mean for Grouped Data",
+                    "expression": "\\bar{x} = \\frac{\\sum f_i m_i}{\\sum f_i}",
+                    "Variables": {
+                        "\\bar{x}": "Mean of grouped data",
+                        "f_i": "Frequency of the i-th class interval",
+                        "m_i": "Class midpoint (or mark) of the i-th class interval"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Median for Grouped Data",
+                    "expression": "\\tilde{X} = B_L + \\left(\\frac{\\frac{n}{2} - cf_B}{f_C}\\right)i",
+                    "Variables": {
+                        "\\tilde{X}": "Median of grouped data",
+                        "B_L": "Lower class limit of the median class",
+                        "n": "Total frequency (number of observations)",
+                        "cf_B": "Cumulative frequency of the class preceding (before) the median class",
+                        "f_C": "Frequency of the median class",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Decile for Grouped Data",
+                    "expression": "D_k = B_L + \\left(\\frac{\\frac{k n}{10} - cf_B}{f_C}\\right)i",
+                    "Variables": {
+                        "D_k": "k-th decile",
+                        "k": "Decile rank number (1, 2, ..., 9)",
+                        "B_L": "Lower class limit of the decile class",
+                        "n": "Total frequency (number of observations)",
+                        "cf_B": "Cumulative frequency of the class preceding the decile class",
+                        "f_C": "Frequency of the decile class",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Same unit as the data variable"
+                },
+                {
+                    "name": "Percentile for Grouped Data",
+                    "expression": "P_k = B_L + \\left(\\frac{\\frac{k n}{100} - cf_B}{f_C}\\right)i",
+                    "Variables": {
+                        "P_k": "k-th percentile",
+                        "k": "Percentile rank number (1, 2, ..., 99)",
+                        "B_L": "Lower class limit of the percentile class",
+                        "n": "Total frequency (number of observations)",
+                        "cf_B": "Cumulative frequency of the class preceding the percentile class",
+                        "f_C": "Frequency of the percentile class",
+                        "i": "Size of the class interval"
+                    },
+                    "siunit": "Same unit as the data variable"
                 }
             ]
         },
@@ -132,16 +3122,254 @@
             "title": "Probability",
             "formulas": [
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Multiplication Principle of Counting",
+                    "expression": "N = m \\times n",
+                    "Variables": {
+                        "m": "Number of ways a first event can occur",
+                        "n": "Number of ways a second event can occur",
+                        "N": "Total number of ways both events can occur in the given order"
+                    },
+                    "siunit": "dimensionless"
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Addition Principle of Counting",
+                    "expression": "N = n + m",
+                    "Variables": {
+                        "n": "Number of ways a first event A can happen",
+                        "m": "Number of ways a second event B can happen",
+                        "N": "Total number of outcomes for the event A or B"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "A and B are mutually exclusive events (both cannot occur simultaneously)"
+                    ]
                 },
                 {
-                    "name": "formula 1",
-                    "expression": "b = a^2c"
+                    "name": "Factorial of a Number",
+                    "expression": "n! = n \\times (n-1) \\times (n-2) \\times (n-3) \\dots 3 \\times 2 \\times 1",
+                    "Variables": {
+                        "n": "A non-negative integer"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "0! = 1",
+                        "1! = 1"
+                    ]
+                },
+                {
+                    "name": "Multiplication Principle of Counting",
+                    "expression": "N = m \\times n",
+                    "Variables": {
+                        "m": "Number of ways a first event can occur",
+                        "n": "Number of ways a second event can occur",
+                        "N": "Total number of ways both events can occur in the given order"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Addition Principle of Counting",
+                    "expression": "N = n + m",
+                    "Variables": {
+                        "n": "Number of ways event A can happen",
+                        "m": "Number of ways event B can happen",
+                        "N": "Total number of outcomes for event A or B"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "A and B are mutually exclusive events (both cannot occur simultaneously)"
+                    ]
+                },
+                {
+                    "name": "Factorial of a Number",
+                    "expression": "n! = n \\times (n-1) \\times (n-2) \\times (n-3) \\dots 3 \\times 2 \\times 1",
+                    "Variables": {
+                        "n": "A positive integer"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "0! = 1",
+                        "1! = 1"
+                    ]
+                },
+                {
+                    "name": "Permutation Formula",
+                    "expression": "nPr = P(n,r) = \\frac{n!}{(n-r)!}",
+                    "Variables": {
+                        "n": "Total number of objects",
+                        "r": "Number of objects taken at a time",
+                        "nPr": "Number of permutations of n objects taking r objects at a time"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "0 < r \\le n",
+                        "When r = n, P(n,n) = nPn = n!"
+                    ]
+                },
+                {
+                    "name": "Permutations with Repetition",
+                    "expression": "P = \\frac{n!}{n_{1}! \\times n_{2}! \\times \\dots \\times n_{r}!}",
+                    "Variables": {
+                        "n": "Total number of objects",
+                        "n_{1}": "Number of alike objects of the first type",
+                        "n_{2}": "Number of alike objects of the second type",
+                        "n_{r}": "Number of alike objects of the r-th type",
+                        "P": "Number of distinct arrangements of n objects"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "n_{1} + n_{2} + \\dots + n_{r} = n",
+                        "0 < r \\le n"
+                    ]
+                },
+                {
+                    "name": "Circular Permutation",
+                    "expression": "P_{circular} = \\frac{n!}{n} = (n-1)!",
+                    "Variables": {
+                        "n": "Number of elements arranged in a circle",
+                        "P_{circular}": "Number of permutations of n elements in a circle"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Combination Formula",
+                    "expression": "C(n,r) = {}_nC_r = \\binom{n}{r} = C_r^n = \\frac{P(n,r)}{r!} = \\frac{n!}{(n-r)!r!}",
+                    "Variables": {
+                        "C(n,r)": "Number of combinations of r objects selected from n objects without considering order",
+                        "n": "Total number of objects",
+                        "r": "Number of objects selected at a time",
+                        "P(n,r)": "Number of permutations of n objects taken r at a time"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "0 < r \\le n"
+                    ]
+                },
+                {
+                    "name": "Binomial Theorem",
+                    "expression": "(a+b)^n = \\binom{n}{0}a^n + \\binom{n}{1}a^{n-1}b + \\binom{n}{2}a^{n-2}b^2 + ... + \\binom{n}{r}a^{n-r}b^r + ... + \\binom{n}{n}b^n",
+                    "Variables": {
+                        "a": "First term of the binomial expression",
+                        "b": "Second term of the binomial expression",
+                        "n": "Positive integer exponent",
+                        "r": "Index of the term in the expansion"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Number of Possible Events for a Sample Space",
+                    "expression": "2^m",
+                    "Variables": {
+                        "m": "Number of elements in the sample space S"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Complement of an Event",
+                    "expression": "E' = S - E",
+                    "Variables": {
+                        "E'": "Complement of event E",
+                        "S": "Sample space",
+                        "E": "Event E"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Exhaustive Events Condition",
+                    "expression": "E_1 \\cup E_2 \\cup ... \\cup E_n = S",
+                    "Variables": {
+                        "E_1, E_2, ..., E_n": "Events associated with the sample space",
+                        "S": "Sample space"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Mutually Exclusive Events Condition",
+                    "expression": "E_1 \\cap E_2 = \\emptyset",
+                    "Variables": {
+                        "E_1, E_2": "Events",
+                        "\\emptyset": "Empty set or impossible event"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Mutually Exclusive and Exhaustive Events Conditions",
+                    "expression": "E_1 \\cup E_2 \\cup ... \\cup E_n = S",
+                    "Variables": {
+                        "E_i, E_j": "Events",
+                        "S": "Sample space",
+                        "\\emptyset": "Empty set"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "E_i \\cap E_j = \\emptyset \\text{ for all } i \\neq j"
+                    ]
+                },
+                {
+                    "name": "Classical (Mathematical) Approach to Probability",
+                    "expression": "P(E) = \\frac{\\text{Number of outcomes favourable to } E}{\\text{Total number of outcomes}} = \\frac{n(E)}{n(S)}",
+                    "Variables": {
+                        "P(E)": "Probability of an event E occurring",
+                        "n(E)": "Number of elements of the sample space included in the event E",
+                        "n(S)": "Total number of elements in the sample space S"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Empirical (Relative Frequency) Approach to Probability",
+                    "expression": "P(E) = \\frac{\\text{frequency of } E}{\\text{total number of observations}} = \\frac{f_E}{n}",
+                    "Variables": {
+                        "P(E)": "Empirical probability of event E",
+                        "f_E": "Frequency of event E",
+                        "n": "Total number of observations"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Axiom of Probability for Mutually Exclusive Events",
+                    "expression": "P(E_1 \\cup E_2) = P(E_1) + P(E_2)",
+                    "Variables": {
+                        "P(E_1 \\cup E_2)": "Probability of occurrence of event E_1 or E_2",
+                        "P(E_1)": "Probability of event E_1",
+                        "P(E_2)": "Probability of event E_2"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "E_1 and E_2 are mutually exclusive events"
+                    ]
+                },
+                {
+                    "name": "Complementary Event Probability",
+                    "expression": "P(E') = 1 - P(E)",
+                    "Variables": {
+                        "P(E')": "Probability of non-occurrence of event E (not E)",
+                        "P(E)": "Probability of occurrence of event E"
+                    },
+                    "siunit": "dimensionless",
+                    "specialcases": [
+                        "E' = S - E and E \\cup E' = S"
+                    ]
+                },
+                {
+                    "name": "Odds in Favour of an Event",
+                    "expression": "\\text{Odds in favour} = P : P' = \\frac{P}{P'} = \\frac{n(E)}{n(E')}",
+                    "Variables": {
+                        "P": "Probability of occurrence of an event E, P = P(E)",
+                        "P'": "Probability of non-occurrence of an event E, P' = P(E')",
+                        "n(E)": "Number of outcomes favorable to event E",
+                        "n(E')": "Number of outcomes not favorable to event E"
+                    },
+                    "siunit": "dimensionless"
+                },
+                {
+                    "name": "Odds Against an Event",
+                    "expression": "\\text{Odds against} = P' : P = \\frac{P'}{P} = \\frac{n(E')}{n(E)}",
+                    "Variables": {
+                        "P'": "Probability of non-occurrence of an event E, P' = P(E')",
+                        "P": "Probability of occurrence of an event E, P = P(E)",
+                        "n(E')": "Number of outcomes not favorable to event E",
+                        "n(E)": "Number of outcomes favorable to event E"
+                    },
+                    "siunit": "dimensionless"
                 }
             ]
         }

@@ -19,7 +19,7 @@
                     "name": "Speed of an electromagnetic wave",
                     "expression": "c = \\nu \\lambda",
                     "Variables": {
-                        "c": "Speed of electromagnetic waves, including light (approximately 3.0 \\times 10^8 m/s)",
+                        "c": "Speed of electromagnetic waves, including light (approximately 3.0 \\times 10^{8} m/s)",
                         "\\nu": "Frequency of the wave",
                         "\\lambda": "Wavelength of the wave"
                     },
@@ -32,7 +32,7 @@
                         "E": "Energy of a quantum or photon",
                         "h": "Planck's constant, h = 6.63 \\times 10^{-34} J\\cdot s",
                         "\\nu": "Frequency of radiation",
-                        "c": "Speed of electromagnetic waves, including light (approximately 3.0 \\times 10^8 m/s)",
+                        "c": "Speed of electromagnetic waves, including light (approximately 3.0 \\times 10^{8} m/s)",
                         "\\lambda": "Wavelength of radiation"
                     },
                     "siunit": "J"
@@ -49,7 +49,7 @@
                 },
                 {
                     "name": "Kinetic energy of an ejected photoelectron",
-                    "expression": "KE_e = \\frac{1}{2}mv^2 = h\\nu - h\\nu_o",
+                    "expression": "KE_e = \\frac{1}{2}mv^{2} = h\\nu - h\\nu_o",
                     "Variables": {
                         "KE_e": "Kinetic energy of an electron",
                         "m": "Mass of an electron",
@@ -65,7 +65,7 @@
                 },
                 {
                     "name": "Einstein mass-energy equivalence",
-                    "expression": "E = mc^2",
+                    "expression": "E = mc^{2}",
                     "Variables": {
                         "E": "Energy",
                         "m": "Mass",
@@ -75,7 +75,7 @@
                 },
                 {
                     "name": "Apparent mass of a photon",
-                    "expression": "m = \\frac{E}{c^2} = \\frac{\\frac{hc}{\\lambda}}{c^2} = \\frac{h}{c\\lambda}",
+                    "expression": "m = \\frac{E}{c^{2}} = \\frac{\\frac{hc}{\\lambda}}{c^{2}} = \\frac{h}{c\\lambda}",
                     "Variables": {
                         "m": "Apparent mass of a photon",
                         "E": "Energy of the photon",
@@ -99,7 +99,7 @@
                 },
                 {
                     "name": "Total energy of an electron in an orbit",
-                    "expression": "E = \\frac{1}{2}mv^2 + \\frac{e^2}{r}",
+                    "expression": "E = \\frac{1}{2}mv^{2} + \\frac{e^{2}}{r}",
                     "Variables": {
                         "E": "Total energy of the electron",
                         "m": "Mass of the electron",
@@ -111,7 +111,7 @@
                 },
                 {
                     "name": "Force balance condition for stable orbit",
-                    "expression": "\\frac{e^2}{r^2} = \\frac{mv^2}{r}",
+                    "expression": "\\frac{e^{2}}{r^{2}} = \\frac{mv^{2}}{r}",
                     "Variables": {
                         "e": "Charge of the electron",
                         "r": "Radius of the orbit",
@@ -133,7 +133,7 @@
                         "n": "Principal quantum number (positive integer: 1, 2, 3, ...)",
                         "h": "Planck's constant"
                     },
-                    "siunit": "kg*m^2/s"
+                    "siunit": "kg*m^{2}/s"
                 },
                 {
                     "name": "Bohr electron velocity",
@@ -149,23 +149,24 @@
                 },
                 {
                     "name": "Bohr radius equation",
-                    "expression": "r = \\frac{n^2 h^2}{4\\pi m e^2} = n^2 \\left(\\frac{h^2}{4\\pi m e^2}\\right) = n^2 a_o = (0.53\\text{ \\AA})n^2",
+                    "expression": "r = \\frac{\\varepsilon_0 n^{2} h^{2}}{\\pi m e^{2}} = n^{2}\\left(\\frac{\\varepsilon_0 h^{2}}{\\pi m e^{2}}\\right) = n^{2}a_0 = (0.53\\,\\text{Å})n^{2}",
                     "Variables": {
                         "r": "Radius of the permitted orbit",
                         "n": "Principal quantum number",
                         "h": "Planck's constant",
                         "m": "Mass of the electron",
                         "e": "Charge of the electron",
-                        "a_o": "First Bohr radius (0.53 Å)"
+                        "a_o": "First Bohr radius (0.53 Å)",
+                        "\\varepsilon_0": "Permittivity of free space "
                     },
                     "siunit": "m"
                 },
                 {
                     "name": "Bohr energy of electron in hydrogen atom",
-                    "expression": "E_n = -\\frac{R_H}{n^2} = -\\frac{2.18 \\times 10^{-18} \\text{ J}}{n^2}",
+                    "expression": "E_n = -\\frac{R_H}{n^{2}} = -\\frac{2.18 \\times 10^{-18} \\text{ J}}{n^{2}}",
                     "Variables": {
                         "E_n": "Energy of the electron in energy level n",
-                        "R_H": "Rydberg constant for the hydrogen atom (2.18 x 10^-18 J)",
+                        "R_H": "Rydberg constant for the hydrogen atom (2.18 x 10^{-18} J)",
                         "n": "Principal quantum number"
                     },
                     "siunit": "J",
@@ -175,12 +176,12 @@
                 },
                 {
                     "name": "Bohr energy change for electron transition",
-                    "expression": "\\Delta E = E_f - E_i = -R_H \\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right) = -2.18 \\times 10^{-18} \\text{ J} \\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right)",
+                    "expression": "\\Delta E = E_f - E_i = -R_H \\left(\\frac{1}{n_f^{2}} - \\frac{1}{n_i^{2}}\\right) = -2.18 \\times 10^{-18} \\text{ J} \\left(\\frac{1}{n_f^{2}} - \\frac{1}{n_i^{2}}\\right)",
                     "Variables": {
                         "\\Delta E": "Energy change during transition",
                         "E_f": "Energy of the final state",
                         "E_i": "Energy of the initial state",
-                        "R_H": "Rydberg constant (2.18 x 10^-18 J)",
+                        "R_H": "Rydberg constant (2.18 x 10^{-18} J)",
                         "n_f": "Final principal quantum number",
                         "n_i": "Initial principal quantum number"
                     },
@@ -224,7 +225,7 @@
                 },
                 {
                     "name": "Total number of orbitals in a shell",
-                    "expression": "Total\\ orbitals = n^2",
+                    "expression": "Total\\ orbitals = n^{2}",
                     "Variables": {
                         "n": "Principal quantum number"
                     },
@@ -248,7 +249,7 @@
                 },
                 {
                     "name": "Electron capacity of a shell",
-                    "expression": "Electron\\ capacity = 2n^2",
+                    "expression": "Electron\\ capacity = 2n^{2}",
                     "Variables": {
                         "n": "Principal quantum number"
                     },
@@ -364,7 +365,7 @@
         },
         {
             "number": 2,
-            "title": "Organic chemistry",
+            "title": "Chemical Bonding",
             "formulas": [
                 {
                     "name": "Hess's Law of Heat Summation",
@@ -435,7 +436,7 @@
             "formulas": [
                 {
                     "name": "Kinetic Energy",
-                    "expression": "KE = \\frac{1}{2}mv^2",
+                    "expression": "KE = \\frac{1}{2}mv^{2}",
                     "Variables": {
                         "KE": "Kinetic energy",
                         "m": "Mass",
@@ -482,43 +483,16 @@
                 },
                 {
                     "name": "Boyle's Law",
-                    "expression": "V \\propto \\frac{1}{P}, V = k\\left(\\frac{1}{P}\\right)",
-                    "Variables": {
-                        "V": "Volume of the gas",
-                        "P": "Pressure of the gas",
-                        "k": "Constant at a specific temperature for a given sample of gas"
-                    },
-                    "siunit": "m^3",
-                    "specialcases": [
-                        "Fixed mass of gas at constant temperature"
-                    ]
-                },
-                {
-                    "name": "Boyle's Law (Two Conditions)",
-                    "expression": "P_1V_1 = k = P_2V_2",
+                    "expression": "P_1V_1 = P_2V_2",
                     "Variables": {
                         "P_1": "Initial pressure",
                         "V_1": "Initial volume",
                         "P_2": "Final pressure",
-                        "V_2": "Final volume",
-                        "k": "Constant"
+                        "V_2": "Final volume"
                     },
-                    "siunit": "Pa\\cdot m^3",
+                    "siunit": "Pa\\cdot m^{3}",
                     "specialcases": [
                         "Fixed mass of gas at constant temperature"
-                    ]
-                },
-                {
-                    "name": "Charles' Law",
-                    "expression": "V \\propto T, k = \\frac{V}{T}",
-                    "Variables": {
-                        "V": "Volume of the gas",
-                        "T": "Kelvin temperature of the gas",
-                        "k": "Constant depending only on quantity of gas and pressure"
-                    },
-                    "siunit": "m^3/K",
-                    "specialcases": [
-                        "Fixed mass of gas at constant pressure"
                     ]
                 },
                 {
@@ -530,26 +504,13 @@
                         "V_2": "Final volume",
                         "T_2": "Final temperature in Kelvin"
                     },
-                    "siunit": "m^3",
+                    "siunit": "m^{3}",
                     "specialcases": [
                         "Fixed mass of gas at constant pressure"
                     ]
                 },
                 {
                     "name": "Gay-Lussac's Law",
-                    "expression": "k = \\frac{P}{T}",
-                    "Variables": {
-                        "k": "Proportionality constant",
-                        "P": "Pressure",
-                        "T": "Absolute temperature"
-                    },
-                    "siunit": "Pa/K",
-                    "specialcases": [
-                        "Applies at constant volume for a fixed amount of gas"
-                    ]
-                },
-                {
-                    "name": "Gay-Lussac's Law (Two-state form)",
                     "expression": "\\frac{P_{1}}{T_{1}} = \\frac{P_{2}}{T_{2}}",
                     "Variables": {
                         "P_1": "Initial pressure",
@@ -564,20 +525,6 @@
                 },
                 {
                     "name": "The Combined Gas Law",
-                    "expression": "\\frac{PV}{T} = k",
-                    "Variables": {
-                        "P": "Pressure",
-                        "V": "Volume",
-                        "T": "Absolute temperature",
-                        "k": "Proportionality constant"
-                    },
-                    "siunit": "J/K",
-                    "specialcases": [
-                        "Applies to a fixed amount of gas"
-                    ]
-                },
-                {
-                    "name": "The Combined Gas Law (Two-state form)",
                     "expression": "\\frac{P_{1}V_{1}}{T_{1}} = \\frac{P_{2}V_{2}}{T_{2}}",
                     "Variables": {
                         "P_1": "Initial pressure",
@@ -590,19 +537,6 @@
                     "siunit": "Dimensionless (Ratio)",
                     "specialcases": [
                         "Applies to a fixed amount of gas undergoing simultaneous changes in pressure, volume, and temperature"
-                    ]
-                },
-                {
-                    "name": "Avogadro's Law",
-                    "expression": "V = kn",
-                    "Variables": {
-                        "V": "Volume of the gas",
-                        "n": "Number of moles of gas particles",
-                        "k": "Proportionality constant"
-                    },
-                    "siunit": "m^3/mol",
-                    "specialcases": [
-                        "Applies at constant temperature and pressure"
                     ]
                 },
                 {
@@ -620,121 +554,33 @@
                     ]
                 },
                 {
-                    "name": "Proportionality of Ideal Gas Variables",
-                    "expression": "V \\propto n\\frac{T}{P}",
-                    "Variables": {
-                        "V": "Volume of gas",
-                        "n": "Number of moles of gas",
-                        "T": "Absolute temperature",
-                        "P": "Pressure"
-                    },
-                    "siunit": "m^3"
-                },
-                {
                     "name": "Ideal Gas Equation",
-                    "expression": "V = Rn\\frac{T}{P} = \\frac{nRT}{P}",
-                    "Variables": {
-                        "V": "Volume",
-                        "R": "Universal gas constant, R = 0.082 atm·L/(mol·K)",
-                        "n": "Number of moles",
-                        "T": "Absolute temperature",
-                        "P": "Pressure"
-                    },
-                    "siunit": "m^3",
-                    "specialcases": [
-                        "At STP: n = 1 mol, V = 22.4 L, T = 273 K (0 °C), and P = 1 atm"
-                    ]
-                },
-                {
-                    "name": "Ideal Gas Equation in Rearranged Forms",
-                    "expression": "VP = nRT = R\\frac{mT}{M}",
+                    "expression": "VP = nRT ",
                     "Variables": {
                         "V": "Volume",
                         "P": "Pressure",
-                        "n": "Number of moles",
+                        "n": "Number of moles (= \\frac{Given mass}{Molar mass})",
                         "R": "Universal gas constant, R = 0.082 atm·L/(mol·K)",
-                        "T": "Absolute temperature",
-                        "m": "Given mass of the substance",
-                        "M": "Molar mass of the substance"
+                        "T": "Absolute temperature"
                     },
                     "siunit": "J"
                 },
                 {
-                    "name": "Pressure from Mass and Molar Mass",
-                    "expression": "P = Rn\\frac{T}{V} = R\\frac{mT}{MV}",
-                    "Variables": {
-                        "P": "Pressure",
-                        "R": "Universal gas constant, R = 0.082 atm·L/(mol·K)",
-                        "n": "Number of moles",
-                        "T": "Absolute temperature",
-                        "V": "Volume",
-                        "m": "Given mass",
-                        "M": "Molar mass"
-                    },
-                    "siunit": "Pa"
-                },
-                {
-                    "name": "Molar Mass from Ideal Gas Law",
-                    "expression": "M = R\\frac{mT}{VP}",
-                    "Variables": {
-                        "M": "Molar mass of the gas",
-                        "R": "Universal gas constant, R = 0.082 atm·L/(mol·K)",
-                        "m": "Given mass",
-                        "T": "Absolute temperature",
-                        "V": "Volume",
-                        "P": "Pressure"
-                    },
-                    "siunit": "kg/mol"
-                },
-                {
                     "name": "Graham's Law of Diffusion",
-                    "expression": "r \\propto \\sqrt{\\frac{1}{d}}, r = \\sqrt{\\frac{1}{M}}",
-                    "Variables": {
-                        "r": "Rate of diffusion of a gas",
-                        "d": "Density of the gas",
-                        "M": "Molar mass (or molecular mass) of the gas"
-                    },
-                    "siunit": "mol/s",
-                    "specialcases": [
-                        "Valid at constant temperature and pressure"
-                    ]
-                },
-                {
-                    "name": "Graham's Law of Diffusion for Two Gases",
-                    "expression": "\\frac{r_1}{r_2} = \\sqrt{\\frac{d_2}{d_1}} = \\sqrt{\\frac{M_2}{M_1}}",
+                    "expression": "\\frac{r_1}{r_2} = \\sqrt{\\frac{d_2}{d_1}} = \\sqrt{\\frac{M_2}{M_1}} = \\frac{t_2}{t_1}",
                     "Variables": {
                         "r_1": "Rate of diffusion of gas 1",
                         "r_2": "Rate of diffusion of gas 2",
                         "d_1": "Density of gas 1",
                         "d_2": "Density of gas 2",
-                        "M_1": "Molecular mass (or molar mass) of gas 1",
-                        "M_2": "Molecular mass (or molar mass) of gas 2"
-                    },
-                    "siunit": "Dimensionless ratio"
-                },
-                {
-                    "name": "Relationship Between Rate of Diffusion and Time",
-                    "expression": "r \\propto \\frac{1}{t}",
-                    "Variables": {
-                        "r": "Rate of diffusion of a gas",
-                        "t": "Time taken to move a certain distance"
-                    },
-                    "siunit": "mol/s"
-                },
-                {
-                    "name": "Graham's Law of Diffusion in Terms of Time",
-                    "expression": "\\frac{r_1}{r_2} = \\frac{t_2}{t_1} = \\sqrt{\\frac{M_2}{M_1}}",
-                    "Variables": {
-                        "r_1": "Rate of diffusion of gas 1",
-                        "r_2": "Rate of diffusion of gas 2",
+                        "M_1": "Molar mass of gas 1",
+                        "M_2": "Molar mass of gas 2",
                         "t_1": "Time taken for gas 1 to diffuse",
-                        "t_2": "Time taken for gas 2 to diffuse",
-                        "M_1": "Molecular mass of gas 1",
-                        "M_2": "Molecular mass of gas 2"
+                        "t_2": "Time taken for gas 2 to diffuse"
                     },
                     "siunit": "Dimensionless ratio",
-                    "specialcases": [
-                        "Under the same conditions of temperature and pressure"
+                    "specialcases":[
+                        "The rate of diffusion of a gas is inversely proportional to the time taken, r \\propto \\frac{1}{t}"
                     ]
                 }
             ]
@@ -787,36 +633,6 @@
                         "\\Delta t": "Change in time"
                     },
                     "siunit": "mol L^{-1} s^{-1}"
-                },
-                {
-                    "name": "Rate of Formation of Oxygen",
-                    "expression": "Rate\\ of\\ formation\\ of\\ O_2 = \\frac{\\Delta[O_2]}{\\Delta t} = \\frac{\\text{Conc. of } O_2 \\text{ at time } t_2 - \\text{Conc. of } O_2 \\text{ at time } t_1}{t_2 - t_1}",
-                    "Variables": {
-                        "\\Delta[O_2]": "Change in concentration of oxygen",
-                        "\\Delta t": "Time interval between t_2 and t_1",
-                        "t_1": "Initial time of interval",
-                        "t_2": "Final time of interval"
-                    },
-                    "siunit": "mol L^{-1} s^{-1}"
-                },
-                {
-                    "name": "Molarity of Reacted Species",
-                    "expression": "\\text{Molarity of } N_2O_5(g) \\text{ reacted} = [N_2O_5]_0 - [N_2O_5]",
-                    "Variables": {
-                        "[N_2O_5]_0": "Initial molarity of N_2O_5",
-                        "[N_2O_5]": "Molarity of N_2O_5 at time t"
-                    },
-                    "siunit": "mol L^{-1}"
-                },
-                {
-                    "name": "Rate of Collision",
-                    "expression": "\\text{Rate} \\propto \\frac{\\text{number of collisions}}{\\text{second}}",
-                    "Variables": {
-                        "\\text{Rate}": "Reaction rate",
-                        "\\text{number of collisions}": "Number of molecular collisions",
-                        "\\text{second}": "Time interval in seconds"
-                    },
-                    "siunit": "collisions per second"
                 }
             ]
         },
