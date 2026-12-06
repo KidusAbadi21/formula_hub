@@ -1,3 +1,4 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import '../theme/app_colors.dart';
 import '../models/formula.dart';
@@ -9,7 +10,7 @@ bool _containsLatex(String text) {
       .hasMatch(text);
 }
 
-class FormulaDetailScreen extends StatelessWidget {
+class FormulaDetailScreen extends StatefulWidget {
 
   final Formula formula;
 
@@ -20,8 +21,27 @@ class FormulaDetailScreen extends StatelessWidget {
   });
 
   @override
+  State<FormulaDetailScreen> createState() => _FormulaDetailScreenState();
+}
+
+class _FormulaDetailScreenState extends State<FormulaDetailScreen> {
+  final Set<int> _formulaPointers = {};
+
+  void _onFormulaPointerDown(PointerDownEvent event) {
+    if (_formulaPointers.add(event.pointer)) {
+      setState(() {});
+    }
+  }
+
+  void _onFormulaPointerEnd(PointerEvent event) {
+    if (_formulaPointers.remove(event.pointer)) {
+      setState(() {});
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final formula = this.formula;
+    final formula = widget.formula;
     final siUnitHasLatex = _containsLatex(formula.siUnit);
 
     return Scaffold(
@@ -31,39 +51,75 @@ class FormulaDetailScreen extends StatelessWidget {
         title: Text(formula.name)    
       ),
       body: ListView(
+        physics: _formulaPointers.isEmpty
+            ? null
+            : const NeverScrollableScrollPhysics(),
         children: [
           Container(
             margin: const EdgeInsets.symmetric(
               horizontal: 24,
               vertical: 20,
             ),
-            padding: const EdgeInsets.symmetric(
-              horizontal: 20,
-              vertical: 60,
-            ),
+            padding: EdgeInsets.zero,
             decoration: BoxDecoration(
               color: AppColors.formulaDetail,
               borderRadius: BorderRadius.circular(20),
             ),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                LayoutBuilder(
-                  builder: (context, constraints) => InteractiveViewer(
-                    minScale: 0.5,
-                    maxScale: 4,
-                    boundaryMargin: const EdgeInsets.all(20),
-                    child: SizedBox(
-                      width: constraints.maxWidth,
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        alignment: Alignment.center,
-                        child: Math.tex(
-                          formula.expression,
-                          textStyle: const TextStyle(fontSize: 30),
+            child: Listener(
+              behavior: HitTestBehavior.opaque,
+              onPointerDown: _onFormulaPointerDown,
+              onPointerUp: _onFormulaPointerEnd,
+              onPointerCancel: _onFormulaPointerEnd,
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  return MediaQuery(
+                    data: MediaQuery.of(context).copyWith(
+                      gestureSettings: const DeviceGestureSettings(
+                        touchSlop: 4,
+                      ),
+                    ),
+                    child: InteractiveViewer(
+                      minScale: 0.5,
+                      maxScale: 4,
+                      boundaryMargin: const EdgeInsets.all(20),
+                      child: SizedBox(
+                        width: constraints.maxWidth,
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 20,
+                            vertical: 60,
+                          ),
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: Alignment.center,
+                            child: Math.tex(
+                              formula.expression,
+                              textStyle: const TextStyle(fontSize: 30),
+                            ),
+                          ),
                         ),
                       ),
                     ),
+                  );
+                },
+              ),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 24),
+            child: Row(
+              children: [
+                Icon(
+                  Icons.pinch,
+                  size: 18,
+                  color: AppColors.subtitle,
+                ),
+                const SizedBox(width: 6),
+                Text(
+                  'Pinch to zoom the above expression',
+                  style: TextStyle(
+                    fontSize: 13,
+                    color: AppColors.subtitle,
                   ),
                 ),
               ],
@@ -141,7 +197,7 @@ class FormulaDetailScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Si unit: ',
+                  'Si Unit: ',
                   style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                 ),
                 Expanded(

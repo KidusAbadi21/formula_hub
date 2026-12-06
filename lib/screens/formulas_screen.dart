@@ -64,6 +64,12 @@ class FormulaScreen extends StatelessWidget{
           if (snapshot.hasData){
             List<Formula> formulas = snapshot.data!;
 
+            if (formulas.isEmpty) {
+              return Center(
+                child: Text("This chapter has no formulas yet."),
+              );
+            }
+
             return ListView.builder(
               itemCount: formulas.length,
               itemBuilder: (context, index) {
