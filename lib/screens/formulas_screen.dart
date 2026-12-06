@@ -82,7 +82,12 @@ class FormulaScreen extends StatelessWidget{
                     Navigator.push(
                       context, 
                       MaterialPageRoute(
-                        builder: (context) => FormulaDetailScreen(formula: formulas[index])
+                        builder: (context) => FormulaDetailScreen(
+                          formula: formulas[index],
+                          subject: subjectName,
+                          chapterNumber: chapterNumber,
+                          chapterName: chapterName,
+                        )
                       )
                     );
                   },

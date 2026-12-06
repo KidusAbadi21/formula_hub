@@ -476,6 +476,15 @@ class _BookmarkScreenState extends State<BookmarkScreen> {
                             formula:
                                 chapterFormulas[index]
                                     .formula,
+                            subject:
+                                chapterFormulas[index]
+                                    .subject,
+                            chapterNumber:
+                                chapterFormulas[index]
+                                    .chapterNumber,
+                            chapterName:
+                                chapterFormulas[index]
+                                    .chapterName,
                           ),
                         ),
                       );
