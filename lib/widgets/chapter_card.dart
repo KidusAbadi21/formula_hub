@@ -21,7 +21,7 @@ class ChapterCard extends StatelessWidget {
         boxShadow: [BoxShadow(
           color:AppColors.shadow,
           offset: Offset(-3, 3),
-          blurRadius: 15,
+          blurRadius: 2,
           spreadRadius: 2.0
       ),],
         borderRadius: BorderRadius.circular(10)
