@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import 'package:formula_hub/models/formula.dart';
@@ -89,75 +88,79 @@ class _FormulaCardState extends State<FormulaCard> {
     return Container(
       decoration: BoxDecoration(
         color: AppColors.card,
-
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: AppColors.primary.withValues(alpha: 0.10)),
         boxShadow: [
           BoxShadow(
-            color: AppColors.shadow,
-            offset: Offset(-3, 3),
-            blurRadius: 15,
-            spreadRadius: 2.0,
+            color: AppColors.primary.withValues(alpha: 0.08),
+            offset: const Offset(0, 5),
+            blurRadius: 16,
           ),
         ],
-
-        borderRadius: BorderRadius.circular(10),
       ),
-
-      margin: EdgeInsets.fromLTRB(20, 20, 20, 10),
+      margin: const EdgeInsets.fromLTRB(16, 9, 16, 7),
 
       child: Material(
-        borderRadius: BorderRadius.circular(10),
-
+        borderRadius: BorderRadius.circular(18),
         color: Colors.transparent,
-
         child: InkWell(
           splashColor: AppColors.splashColorlor,
-
-          borderRadius: BorderRadius.circular(10),
-
+          borderRadius: BorderRadius.circular(18),
           onTap: widget.onTap,
-
-          child: Container(
-            constraints: BoxConstraints(
-              minHeight: 68.0,
-            ),
-
-            width: 320.0,
-
-            padding: EdgeInsets.fromLTRB(
-              16,
-              12,
-              18,
-              13,
-            ),
-
-            alignment: Alignment.centerLeft,
-
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
             child: Row(
               children: [
-                SizedBox(
-                  width: 12.0,
+                Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    if (widget.formula.specialCases.isNotEmpty) ...[
+                      const Tooltip(
+                        message: 'This formula has key information',
+                        child: Icon(
+                          Icons.info_outline_rounded,
+                          color: AppColors.specialCase,
+                          size: 16,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                    ],
+                    Container(
+                      width: 38,
+                      height: 38,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        color: AppColors.primary.withValues(alpha: 0.09),
+                        borderRadius: BorderRadius.circular(11),
+                      ),
+                      child: Text(
+                        '${widget.sequence}',
+                        style: const TextStyle(
+                          color: AppColors.primary,
+                          fontSize: 13,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
-
+                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
-                    mainAxisAlignment:
-                        MainAxisAlignment.spaceBetween,
-                    crossAxisAlignment:
-                        CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        "${widget.sequence}. "
-                        "${widget.formula.name}",
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
+                        widget.formula.name,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: AppColors.text,
+                          fontWeight: FontWeight.w700,
                           fontSize: 14.5,
                         ),
                       ),
-
-                      SizedBox(
-                        height: 2,
-                      ),
-
+                      const SizedBox(height: 6),
                       SizedBox(
                         width: double.infinity,
                         child: FittedBox(
@@ -165,31 +168,40 @@ class _FormulaCardState extends State<FormulaCard> {
                           alignment: Alignment.centerLeft,
                           child: Math.tex(
                             widget.formula.expression,
-                            textStyle: TextStyle(
-                              color: AppColors.subtitle,
-                            ),
+                            textStyle: TextStyle(color: AppColors.subtitle),
                           ),
                         ),
                       ),
                     ],
                   ),
                 ),
-
-                IconButton(
-                  onPressed: toggleBookmark,
-
-                  icon: Icon(
-                    isBookmarked
-                        ? Icons.bookmark
-                        : Icons.bookmark_border,
-                  color: AppColors.primary,
+                const SizedBox(width: 6),
+                Container(
+                  width: 38,
+                  height: 38,
+                  decoration: BoxDecoration(
+                    color: AppColors.primary.withValues(alpha: 0.07),
+                    shape: BoxShape.circle,
                   ),
-                  
+                  child: IconButton(
+                    tooltip: isBookmarked ? 'Remove bookmark' : 'Add bookmark',
+                    onPressed: toggleBookmark,
+                    icon: Icon(
+                      isBookmarked
+                          ? Icons.bookmark_rounded
+                          : Icons.bookmark_border_rounded,
+                      color: AppColors.primary,
+                    ),
+                    iconSize: 20,
+                    padding: EdgeInsets.zero,
+                    splashRadius: 20,
+                  ),
                 ),
-
+                const SizedBox(width: 8),
                 Icon(
-                  Icons.arrow_forward_ios,
-                  size: 18.0,
+                  Icons.arrow_forward_ios_rounded,
+                  size: 16,
+                  color: AppColors.subtitle,
                 ),
               ],
             ),

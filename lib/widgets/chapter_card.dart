@@ -1,76 +1,95 @@
 import 'package:flutter/material.dart';
-import '../theme/app_colors.dart';
+
 import '../models/chapter.dart';
+import '../theme/app_colors.dart';
 
 class ChapterCard extends StatelessWidget {
   final Chapter chapter;
   final VoidCallback onTap;
 
-
-  const ChapterCard({
-    super.key, 
-    required this.chapter,
-    required this.onTap
-  });
+  const ChapterCard({super.key, required this.chapter, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
     return Container(
+      margin: const EdgeInsets.symmetric(vertical: 7),
       decoration: BoxDecoration(
-      color: AppColors.card,
-        boxShadow: [BoxShadow(
-          color:AppColors.shadow,
-          offset: Offset(-3, 3),
-          blurRadius: 2,
-          spreadRadius: 2.0
-      ),],
-        borderRadius: BorderRadius.circular(10)
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: AppColors.primary.withValues(alpha: 0.08)),
+        boxShadow: [
+          BoxShadow(
+            color: AppColors.primary.withValues(alpha: 0.07),
+            offset: const Offset(0, 4),
+            blurRadius: 14,
+          ),
+        ],
       ),
-      margin: EdgeInsets.fromLTRB(20, 20, 20, 10),
       child: Material(
-        borderRadius: BorderRadius.circular(10), 
         color: Colors.transparent,
+        borderRadius: BorderRadius.circular(18),
         child: InkWell(
-          splashColor: AppColors.splashColorlor,
-          borderRadius: BorderRadius.circular(10), 
           onTap: onTap,
-          child: Container(
-            constraints: BoxConstraints(
-              minHeight: 68.0,
-            ),
-            width: 320.0,
-            padding: EdgeInsets.fromLTRB(16, 12, 18, 13),
-            alignment: Alignment.centerLeft,
+          borderRadius: BorderRadius.circular(18),
+          splashColor: AppColors.splashColorlor,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
             child: Row(
               children: [
-                SizedBox(width: 12.0,),
+                Container(
+                  width: 44,
+                  height: 44,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: AppColors.primary.withValues(alpha: 0.09),
+                    borderRadius: BorderRadius.circular(14),
+                  ),
+                  child: Text(
+                    '${chapter.number}',
+                    style: const TextStyle(
+                      color: AppColors.primary,
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 14),
                 Expanded(
                   child: Column(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      "Chapter ${chapter.number}",
-                      style: TextStyle(
-                        fontWeight: FontWeight.bold,
-                        fontSize: 14.5,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        chapter.title,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: AppColors.text,
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
-                    ),
-                    SizedBox(height: 2),
-                    Text(chapter.title, 
-                      // overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          color: AppColors.subtitle 
-                        )
+                      const SizedBox(height: 4),
+                      Text(
+                        'Chapter ${chapter.number}',
+                        style: const TextStyle(
+                          color: AppColors.subtitle,
+                          fontSize: 13,
+                        ),
                       ),
-                  ],),
+                    ],
+                  ),
                 ),
-                Icon(Icons.arrow_forward_ios, size: 18.0,)
-              ],       
+                const SizedBox(width: 10),
+                const Icon(
+                  Icons.arrow_forward_ios_rounded,
+                  color: AppColors.subtitle,
+                  size: 16,
+                ),
+              ],
             ),
           ),
         ),
       ),
-    );  
+    );
   }
 }

@@ -5,6 +5,8 @@ class AppColors {
   static const primary = Color(0xFF1565C0);
   static const primaryButotns = Color(0xFF1976D2);
   static const accent = Color(0xFF00ACC1);
+  static const specialCase = Color.fromARGB(255, 12, 85, 194);
+  static const specialCaseBackground = Color(0xFFFFF3E0);
   static const card = Colors.white;
   static const expandableCard = Color(0xFFEAF3FF);
   static const expandableCardExpanded = Color(0xFFF5F9FF);

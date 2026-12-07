@@ -1,14 +1,11 @@
 import 'package:flutter/material.dart';
-import "../models/chapter.dart";
 import "../models/formula.dart";
 import '../widgets/formula_card.dart';
 import '../theme/app_colors.dart';
 import '../services/loadjson_formulas.dart';
 import 'formula_detail_screen.dart';
 
-
-class FormulaScreen extends StatelessWidget{
-
+class FormulaScreen extends StatefulWidget {
   final String subjectName;
   final int chapterNumber;
   final String chapterName;
@@ -22,56 +19,100 @@ class FormulaScreen extends StatelessWidget{
     required this.chapterName,
     required this.path,
     required this.chapterIndex,
-    });
+  });
+
+  @override
+  State<FormulaScreen> createState() => _FormulaScreenState();
+}
+
+class _FormulaScreenState extends State<FormulaScreen> {
+  late final Future<List<Formula>> _formulasFuture;
+
+  @override
+  void initState() {
+    super.initState();
+    _formulasFuture = Loadjson.loadJson(widget.path, widget.chapterIndex);
+  }
 
   @override
   Widget build(BuildContext context) {
+    final subjectName = widget.subjectName;
+    final chapterNumber = widget.chapterNumber;
+    final chapterName = widget.chapterName;
+
     return Scaffold(
-      backgroundColor:AppColors.background,
+      backgroundColor: AppColors.background,
       appBar: AppBar(
-        backgroundColor: AppColors.primary,
+        toolbarHeight: 76,
+        elevation: 0,
+        scrolledUnderElevation: 0,
+        foregroundColor: Colors.white,
+        flexibleSpace: Container(
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF0D47A1), AppColors.primary, Color(0xFF1976D2)],
+            ),
+          ),
+        ),
         title: Column(
+          mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text("Chapter ${chapterNumber}",
-            style: TextStyle(
-              color: AppColors.textForInsidePrimaryColoLikeAppBarr,
-              fontSize: 20,
+            Text(
+              "CHAPTER $chapterNumber",
+              style: const TextStyle(
+                color: Colors.white70,
+                fontSize: 11,
+                fontWeight: FontWeight.w700,
+                letterSpacing: 1.1,
+              ),
             ),
+            const SizedBox(height: 2),
+            Text(
+              chapterName,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 19,
+                fontWeight: FontWeight.w700,
+              ),
             ),
-            Text("${subjectName} • ${chapterName}",
-            style: TextStyle(
-              color: AppColors.textForInsideofInsidePrimaryColoLikeAppBarr,
-              fontSize: 15,
-            ),
+            Text(
+              subjectName,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(color: Colors.white70, fontSize: 12),
             ),
           ],
         ),
       ),
       body: FutureBuilder<List<Formula>>(
-        future: Loadjson.loadJson(path, chapterIndex),
-        builder:(context, snapshot) {
-          if (snapshot.connectionState == ConnectionState.waiting){
-            return Center(
-              child: CircularProgressIndicator(),
-            );
+        future: _formulasFuture,
+        builder: (context, snapshot) {
+          if (snapshot.connectionState == ConnectionState.waiting) {
+            return Center(child: CircularProgressIndicator());
           }
-          if (snapshot.hasError){
+          if (snapshot.hasError) {
             return Center(
               child: Text("Error loading formulas ${snapshot.error}"),
             );
           }
-          if (snapshot.hasData){
+          if (snapshot.hasData) {
             List<Formula> formulas = snapshot.data!;
 
             if (formulas.isEmpty) {
-              return Center(
-                child: Text("This chapter has no formulas yet."),
-              );
+              return Center(child: Text("This chapter has no formulas yet."));
             }
 
             return ListView.builder(
+              key: PageStorageKey<String>(
+                'formulas-$subjectName-$chapterNumber',
+              ),
               itemCount: formulas.length,
+              padding: const EdgeInsets.only(top: 5, bottom: 24),
               itemBuilder: (context, index) {
                 return FormulaCard(
                   formula: formulas[index],
@@ -80,26 +121,24 @@ class FormulaScreen extends StatelessWidget{
                   chapterNumber: chapterNumber,
                   onTap: () {
                     Navigator.push(
-                      context, 
+                      context,
                       MaterialPageRoute(
                         builder: (context) => FormulaDetailScreen(
                           formula: formulas[index],
                           subject: subjectName,
                           chapterNumber: chapterNumber,
                           chapterName: chapterName,
-                        )
-                      )
+                        ),
+                      ),
                     );
                   },
                 );
               },
             );
-          } 
-          return Center(
-            child: Text("This chapter has no formulas yet."),
-          );
-        }
-      )
+          }
+          return Center(child: Text("This chapter has no formulas yet."));
+        },
+      ),
     );
   }
 }

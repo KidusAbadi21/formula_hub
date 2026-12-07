@@ -11,6 +11,11 @@ class MainScreen extends StatefulWidget {
 }
 
 class _MainScreenState extends State<MainScreen> {
+  final List<GlobalKey<NavigatorState>> _tabNavigatorKeys = List.generate(
+    _destinations.length,
+    (_) => GlobalKey<NavigatorState>(),
+  );
+
   int selectedIndex = 0;
   int bookmarkRefreshToken = 0;
 
@@ -32,21 +37,48 @@ class _MainScreenState extends State<MainScreen> {
     ),
   ];
 
+  Widget _screenForIndex(int index) {
+    switch (index) {
+      case 1:
+        return BookmarkScreen(refreshToken: bookmarkRefreshToken);
+      case 2:
+        return const _ComingSoonScreen(
+          title: 'Search',
+          icon: Icons.search_rounded,
+        );
+      default:
+        return const HomeScreen();
+    }
+  }
+
+  void _selectTab(int index) {
+    setState(() {
+      selectedIndex = index;
+      if (index == 1) {
+        bookmarkRefreshToken++;
+      }
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.background,
-      extendBody: true, // Key fix: allows body content to render beneath the floating bar
       body: IndexedStack(
         index: selectedIndex,
-        children: [
-          const HomeScreen(),
-          BookmarkScreen(refreshToken: bookmarkRefreshToken),
-          const _ComingSoonScreen(
-            title: 'Search',
-            icon: Icons.search_rounded,
-          ),
-        ],
+        children: List.generate(_destinations.length, (index) {
+          return NavigatorPopHandler(
+            enabled: selectedIndex == index,
+            onPop: () => _tabNavigatorKeys[index].currentState?.pop(),
+            child: Navigator(
+              key: _tabNavigatorKeys[index],
+              onGenerateRoute: (settings) => MaterialPageRoute<void>(
+                settings: settings,
+                builder: (_) => _screenForIndex(index),
+              ),
+            ),
+          );
+        }),
       ),
       bottomNavigationBar: SafeArea(
         minimum: const EdgeInsets.fromLTRB(20, 0, 20, 12),
@@ -81,14 +113,7 @@ class _MainScreenState extends State<MainScreen> {
                 child: _NavBarItem(
                   destination: destination,
                   selected: selected,
-                  onTap: () {
-                    setState(() {
-                      selectedIndex = index;
-                      if (index == 1) {
-                        bookmarkRefreshToken++;
-                      }
-                    });
-                  },
+                  onTap: () => _selectTab(index),
                 ),
               );
             }),

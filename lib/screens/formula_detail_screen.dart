@@ -120,6 +120,7 @@ class _FormulaDetailScreenState extends State<FormulaDetailScreen> {
               subtitle: _subtitle,
               isBookmarked: _isBookmarked,
               showBookmark: _canBookmark,
+              hasSpecialCases: formula.specialCases.isNotEmpty,
               onBack: () => Navigator.of(context).maybePop(),
               onBookmark: _toggleBookmark,
             ),
@@ -139,11 +140,7 @@ class _FormulaDetailScreenState extends State<FormulaDetailScreen> {
                     padding: EdgeInsets.symmetric(horizontal: 28),
                     child: Row(
                       children: [
-                        Icon(
-                          Icons.pinch,
-                          size: 16,
-                          color: AppColors.subtitle,
-                        ),
+                        Icon(Icons.pinch, size: 16, color: AppColors.subtitle),
                         SizedBox(width: 6),
                         Text(
                           'Pinch to zoom the expression',
@@ -156,10 +153,7 @@ class _FormulaDetailScreenState extends State<FormulaDetailScreen> {
                     ),
                   ),
                   const SizedBox(height: 28),
-                  _SectionHeading(
-                    icon: Icons.tune_rounded,
-                    title: 'Where',
-                  ),
+                  _SectionHeading(icon: Icons.tune_rounded, title: 'Where'),
                   const SizedBox(height: 12),
                   ...formula.variables.entries.map(
                     (entry) => _VariableCard(
@@ -170,8 +164,8 @@ class _FormulaDetailScreenState extends State<FormulaDetailScreen> {
                   if (formula.specialCases.isNotEmpty) ...[
                     const SizedBox(height: 16),
                     _SectionHeading(
-                      icon: Icons.auto_awesome_rounded,
-                      title: 'Special cases',
+                      icon: Icons.info_outline_rounded,
+                      title: 'Key Information/ Special Case',
                     ),
                     const SizedBox(height: 12),
                     _SpecialCasesCard(cases: formula.specialCases),
@@ -199,6 +193,7 @@ class _DetailHeader extends StatelessWidget {
   final String? subtitle;
   final bool isBookmarked;
   final bool showBookmark;
+  final bool hasSpecialCases;
   final VoidCallback onBack;
   final VoidCallback onBookmark;
 
@@ -207,6 +202,7 @@ class _DetailHeader extends StatelessWidget {
     required this.subtitle,
     required this.isBookmarked,
     required this.showBookmark,
+    required this.hasSpecialCases,
     required this.onBack,
     required this.onBookmark,
   });
@@ -219,11 +215,7 @@ class _DetailHeader extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [
-            Color(0xFF1565C0),
-            Color(0xFF0D47A1),
-            Color(0xFF0277BD),
-          ],
+          colors: [Color(0xFF1565C0), Color(0xFF0D47A1), Color(0xFF0277BD)],
         ),
       ),
       child: Stack(
@@ -284,24 +276,63 @@ class _DetailHeader extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 10,
-                            vertical: 4,
-                          ),
-                          decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: 0.16),
-                            borderRadius: BorderRadius.circular(20),
-                          ),
-                          child: const Text(
-                            'FORMULA',
-                            style: TextStyle(
-                              color: Colors.white,
-                              fontSize: 11,
-                              fontWeight: FontWeight.w600,
-                              letterSpacing: 1.4,
+                        Row(
+                          children: [
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 4,
+                              ),
+                              decoration: BoxDecoration(
+                                color: Colors.white.withValues(alpha: 0.16),
+                                borderRadius: BorderRadius.circular(20),
+                              ),
+                              child: const Text(
+                                'FORMULA',
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w600,
+                                  letterSpacing: 1.4,
+                                ),
+                              ),
                             ),
-                          ),
+                            if (hasSpecialCases) ...[
+                              const SizedBox(width: 8),
+                              Expanded(
+                                child: Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 8,
+                                    vertical: 5,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: AppColors.specialCaseBackground,
+                                    borderRadius: BorderRadius.circular(16),
+                                  ),
+                                  child: Row(
+                                    children: [
+                                      const Icon(
+                                        Icons.info_outline_rounded,
+                                        color: AppColors.specialCase,
+                                        size: 16,
+                                      ),
+                                      const SizedBox(width: 5),
+                                      const Expanded(
+                                        child: Text(
+                                          'This formula has key information',
+                                          style: TextStyle(
+                                            color: AppColors.specialCase,
+                                            fontSize: 11,
+                                            fontWeight: FontWeight.w700,
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ],
                         ),
                         const SizedBox(height: 12),
                         Text(
@@ -373,10 +404,7 @@ class _ExpressionCard extends StatelessWidget {
               height: 6,
               decoration: const BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [
-                    AppColors.accent,
-                    AppColors.primary,
-                  ],
+                  colors: [AppColors.accent, AppColors.primary],
                 ),
               ),
             ),
@@ -430,10 +458,7 @@ class _SectionHeading extends StatelessWidget {
   final IconData icon;
   final String title;
 
-  const _SectionHeading({
-    required this.icon,
-    required this.title,
-  });
+  const _SectionHeading({required this.icon, required this.title});
 
   @override
   Widget build(BuildContext context) {
@@ -448,11 +473,7 @@ class _SectionHeading extends StatelessWidget {
               color: AppColors.expandableCard,
               borderRadius: BorderRadius.circular(10),
             ),
-            child: Icon(
-              icon,
-              size: 18,
-              color: AppColors.primary,
-            ),
+            child: Icon(icon, size: 18, color: AppColors.primary),
           ),
           const SizedBox(width: 10),
           Text(
@@ -473,10 +494,7 @@ class _VariableCard extends StatelessWidget {
   final String symbol;
   final String description;
 
-  const _VariableCard({
-    required this.symbol,
-    required this.description,
-  });
+  const _VariableCard({required this.symbol, required this.description});
 
   @override
   Widget build(BuildContext context) {
@@ -494,28 +512,43 @@ class _VariableCard extends StatelessWidget {
           ),
         ],
       ),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          Container(
-            constraints: const BoxConstraints(minWidth: 58),
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-            decoration: BoxDecoration(
-              color: AppColors.expandableCard,
-              borderRadius: BorderRadius.circular(12),
-            ),
-            child: Center(
-              child: Math.tex(
-                symbol,
-                textStyle: const TextStyle(fontSize: 18),
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final symbolMaxWidth = (constraints.maxWidth * 0.75)
+              .clamp(58.0, 120.0)
+              .toDouble();
+
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              ConstrainedBox(
+                constraints: BoxConstraints(
+                  minWidth: 58,
+                  maxWidth: symbolMaxWidth,
+                ),
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 10,
+                  ),
+                  decoration: BoxDecoration(
+                    color: AppColors.expandableCard,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Math.tex(
+                      symbol,
+                      textStyle: const TextStyle(fontSize: 18),
+                    ),
+                  ),
+                ),
               ),
-            ),
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: MixedText(text: description),
-          ),
-        ],
+              const SizedBox(width: 14),
+              Expanded(child: MixedText(text: description)),
+            ],
+          );
+        },
       ),
     );
   }
@@ -583,9 +616,7 @@ class _SiUnitCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: AppColors.expandableCard,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(
-          color: AppColors.primary.withValues(alpha: 0.12),
-        ),
+        border: Border.all(color: AppColors.primary.withValues(alpha: 0.12)),
       ),
       child: MixedText(text: unit),
     );
