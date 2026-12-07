@@ -178,7 +178,7 @@ class Loadjson {
 
     List<String> paths = [
       'assets/data/physics.json',
-      'assets/data/mathematics.json',
+      'assets/data/maths.json',
       'assets/data/chemistry.json',
     ];
 
