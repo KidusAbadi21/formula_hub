@@ -19,7 +19,7 @@
             "|\\vec{B}|": "Magnitude of the second vector"
           },
           "siunit": "Depends on the quantities involved",
-          "specialcase": [
+          "specialcases": [
             "The direction of the resultant vector will be as the direction of one of the vectors being added."
           ]
         },
@@ -32,7 +32,7 @@
             "|\\vec{B}|": "Magnitude of the second vector"
           },
           "siunit": "Depends on the quantities involved",
-          "specialcase": [
+          "specialcases": [
             "The resultant has the same direction as the vector with the larger magnitude",
             "If |A| = |B|, the resultant is the zero vector (magnitude 0, no defined direction)"
           ]
