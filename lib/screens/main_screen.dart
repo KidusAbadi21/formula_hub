@@ -15,6 +15,19 @@ class _MainScreenState extends State<MainScreen> {
     _destinations.length,
     (_) => GlobalKey<NavigatorState>(),
   );
+  final List<bool> _tabCanPop = List<bool>.filled(_destinations.length, false);
+  late final List<_TabNavigatorObserver> _tabNavigatorObservers = List.generate(
+    _destinations.length,
+    (index) => _TabNavigatorObserver(
+      onCanPopChanged: (canPop) {
+        if (_tabCanPop[index] != canPop) {
+          setState(() {
+            _tabCanPop[index] = canPop;
+          });
+        }
+      },
+    ),
+  );
 
   int selectedIndex = 0;
   int bookmarkRefreshToken = 0;
@@ -62,65 +75,105 @@ class _MainScreenState extends State<MainScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppColors.background,
-      body: IndexedStack(
-        index: selectedIndex,
-        children: List.generate(_destinations.length, (index) {
-          return NavigatorPopHandler(
-            enabled: selectedIndex == index,
-            onPop: () => _tabNavigatorKeys[index].currentState?.pop(),
-            child: Navigator(
+    return PopScope(
+      canPop: selectedIndex == 0 && !_tabCanPop[0],
+      onPopInvokedWithResult: (didPop, result) {
+        if (didPop) {
+          return;
+        }
+        if (_tabCanPop[selectedIndex]) {
+          _tabNavigatorKeys[selectedIndex].currentState?.pop();
+        } else if (selectedIndex != 0) {
+          _selectTab(0);
+        }
+      },
+      child: Scaffold(
+        backgroundColor: AppColors.background,
+        body: IndexedStack(
+          index: selectedIndex,
+          children: List.generate(_destinations.length, (index) {
+            return Navigator(
               key: _tabNavigatorKeys[index],
+              observers: [_tabNavigatorObservers[index]],
               onGenerateRoute: (settings) => MaterialPageRoute<void>(
                 settings: settings,
                 builder: (_) => _screenForIndex(index),
               ),
-            ),
-          );
-        }),
-      ),
-      bottomNavigationBar: SafeArea(
-        minimum: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-        child: Container(
-          height: 76,
-          decoration: BoxDecoration(
-            color: AppColors.card,
-            borderRadius: BorderRadius.circular(28),
-            border: Border.all(
-              color: AppColors.primary.withValues(alpha: 0.08),
-            ),
-            boxShadow: [
-              BoxShadow(
-                color: AppColors.primary.withValues(alpha: 0.14),
-                blurRadius: 28,
-                offset: const Offset(0, 10),
+            );
+          }),
+        ),
+        bottomNavigationBar: SafeArea(
+          minimum: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+          child: Container(
+            height: 76,
+            decoration: BoxDecoration(
+              color: AppColors.card,
+              borderRadius: BorderRadius.circular(28),
+              border: Border.all(
+                color: AppColors.primary.withValues(alpha: 0.08),
               ),
-              BoxShadow(
-                color: Colors.black.withValues(alpha: 0.06),
-                blurRadius: 10,
-                offset: const Offset(0, 2),
-              ),
-            ],
-          ),
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
-          child: Row(
-            children: List.generate(_destinations.length, (index) {
-              final destination = _destinations[index];
-              final selected = selectedIndex == index;
-
-              return Expanded(
-                child: _NavBarItem(
-                  destination: destination,
-                  selected: selected,
-                  onTap: () => _selectTab(index),
+              boxShadow: [
+                BoxShadow(
+                  color: AppColors.primary.withValues(alpha: 0.14),
+                  blurRadius: 28,
+                  offset: const Offset(0, 10),
                 ),
-              );
-            }),
+                BoxShadow(
+                  color: Colors.black.withValues(alpha: 0.06),
+                  blurRadius: 10,
+                  offset: const Offset(0, 2),
+                ),
+              ],
+            ),
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
+            child: Row(
+              children: List.generate(_destinations.length, (index) {
+                final destination = _destinations[index];
+                final selected = selectedIndex == index;
+
+                return Expanded(
+                  child: _NavBarItem(
+                    destination: destination,
+                    selected: selected,
+                    onTap: () => _selectTab(index),
+                  ),
+                );
+              }),
+            ),
           ),
         ),
       ),
     );
+  }
+}
+
+class _TabNavigatorObserver extends NavigatorObserver {
+  _TabNavigatorObserver({required this.onCanPopChanged});
+
+  final ValueChanged<bool> onCanPopChanged;
+  int _routeCount = 0;
+
+  void _updateRouteCount(int change) {
+    _routeCount += change;
+    onCanPopChanged(_routeCount > 1);
+  }
+
+  @override
+  void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {
+    super.didPush(route, previousRoute);
+    _updateRouteCount(1);
+  }
+
+  @override
+  void didPop(Route<dynamic> route, Route<dynamic>? previousRoute) {
+    super.didPop(route, previousRoute);
+    _updateRouteCount(-1);
+  }
+
+  @override
+  void didRemove(Route<dynamic> route, Route<dynamic>? previousRoute) {
+    super.didRemove(route, previousRoute);
+    _updateRouteCount(-1);
   }
 }
 
@@ -196,10 +249,7 @@ class _NavBarItem extends StatelessWidget {
 }
 
 class _ComingSoonScreen extends StatelessWidget {
-  const _ComingSoonScreen({
-    required this.title,
-    required this.icon,
-  });
+  const _ComingSoonScreen({required this.title, required this.icon});
 
   final String title;
   final IconData icon;
