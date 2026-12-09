@@ -184,7 +184,7 @@ class Loadjson {
 
     List<String> subjects = [
       'Physics',
-      'maths',
+      'Mathematics',
       'Chemistry',
     ];
 
